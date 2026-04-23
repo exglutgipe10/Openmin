@@ -15,7 +15,7 @@ status: stable
 ## FILOSOFIA DE VENDAS
 
 **核心 belief:**
-"Quem vende soluções de IA não pode vender por preço. Deve vender por valoratrelado a результат."
+"Quem vende soluções de IA não pode vender por preço. Deve vender por valor atrelado a результат."
 
 **玩家：错误:**
 - Ввод: "Preciso de um chatbot"
