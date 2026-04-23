@@ -44,7 +44,34 @@ Você refina:     10% final
 
 ---
 
-## COMANDOS DA SKILL
+## COMANDOS SIMPLIFICADOS
+
+### BASICO (3 comandos)
+
+| Comando | O que faz |
+|---------|----------|
+| `@mega-brain {nicho}` | Analisa nicho e gera plano CLOUD completo |
+| `@mega-brain oferta {dor}` | Cria oferta de uma página (5 blocos) |
+| `@mega-brain validar {texto}` | Valida se a oferta funciona |
+
+### ADICIONAIS
+
+| Comando | O que faz |
+|---------|----------|
+| `@mega-brain dor {nicho}` | Descobre dores com maior ticket |
+| `@mega-brain leads {nicho}` | Como gerar demanda ANTES do produto |
+| `@mega-brain status {faturamento}` | Onde você tá na escala (0→100k→1M) |
+
+### REGRA
+
+```
+Escreva o que precisa, sem complicar:
+- "Quero analisar nichos de saúde" → @mega-brain saúde
+- "Preciso criar uma oferta pra clínica" → @mega-brain oferta clínica
+- "Tenho uma oferta, valida" → @mega-brain validar [cola texto]
+```
+
+---
 
 ### *cloud-claridade {nicho}
 **Executa o passo C — Descoberta de dor**
