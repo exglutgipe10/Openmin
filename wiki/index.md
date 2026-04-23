@@ -47,6 +47,9 @@ source_count: 0
 - [[wiki/sources/projetos/Agencia-Spartana]] — Metodologia da agência
 - [[wiki/sources/projetos/Caixa-Rapido]] — Workflow prospecção ópticas MG
 
+### Market Research
+- [[wiki/sources/Mercado-Optico-Analise]] — Análise completa do setor óptico Brasil (2026)
+
 ### Daily
 - [[wiki/sources/daily/2026-04-17]] — Daily 2026-04-17
 - [[wiki/sources/daily/2026-04-22]] — Daily 2026-04-22
