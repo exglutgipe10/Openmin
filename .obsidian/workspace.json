@@ -11,14 +11,10 @@
             "id": "efbee4f3d3d4edb7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "raw/Diário/2026-04-23.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-04-23"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ]
@@ -164,7 +160,6 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Diário/2026-04-23.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -192,7 +187,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-23"
+              "title": "Visualização em gráfico"
             }
           },
           {
@@ -201,13 +196,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "raw/Diário/2026-04-23.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de 2026-04-23"
+              "title": "Sumário"
             }
           },
           {
@@ -247,6 +241,16 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Diário/2026-04-23.md",
+    "wiki/concepts/Guia completo de Markdown no Obsidian.md",
+    "wiki/concepts/A Revolução do Seu Segundo Cérebro.md",
+    "wiki/concepts/Guia Completo para começar no Obsidian.md",
+    "wiki/concepts/O que é o Segundo Cérebro.md",
+    "wiki/concepts/O que é o Obsidian.md",
+    "wiki/concepts/Dominando as Tags.md",
+    "wiki/concepts/Guia completo da interface do Obsidian.md",
+    "raw/Recursos/Links-Referencia.md",
+    "docker-compose.yml",
     "raw/Recursos/Modelos/Nota.md",
     "raw/Recursos/Modelos/Nota Diária.md",
     "raw/Recursos/Modelos/Nota Diária (funcionando).md",
@@ -262,27 +266,17 @@
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS-V2.md",
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS.md",
     "raw/1. Projetos/IA/Automações/CitizenBot.md",
-    "raw/Diário/2026-04-23.md",
     "raw/1. Projetos/Agência Spartana",
     "wiki/sources/projetos/Agencia-Spartana/Ofertas-Servicos.md",
     "raw/1. Projetos/IA/ComfyUI/ComfyUI.md",
-    "raw/Diário/2026-04-22.md",
     "wiki/index.md.tmp.43204.1776941363539",
-    "wiki/sources/Mercado-Optico-Analise.md",
     "wiki/sources/Mercado-Optico-Analise.md.tmp.43204.1776941345235",
-    "wiki/entities/pessoas/kelvin-clone/03-HIGH-TICKET-SALES.md",
-    "raw/Recursos/Audiobook/Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS.md",
-    "raw/Recursos/Livros/A Bíblia de Vendas.md",
-    "CLAUDE.md",
-    "wiki/index.md",
-    "wiki/log.md",
     "Diário",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/04-Follow-Up.json",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/03-Mensagem-Envio.json",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/01-Pesquisa-Inteligente.json",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS",
     "wiki/sources/projetos/Caixa-Rapido",
-    "wiki/sources/projetos/Agencia-Spartana",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",

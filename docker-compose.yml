@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  # N8N - Automações
+  n8n:
+    image: n8nio/n8n:latest
+    container_name: n8n
+    ports:
+      - "5678:5678"
+    environment:
+      - N8N_BASIC_AUTH_ACTIVE=true
+      - N8N_HOST=localhost
+      - N8N_PORT=5678
+      - WEBHOOK_URL=http://localhost:5678
+      - TZ=America/Sao_Paulo
+      - EXECUTIONS_MODE=regular
+      - DB_POSTGRESDB_HOST=postgres
+      - DB_POSTGRESDB_PORT=5432
+      - DB_POSTGRESDB_USER=n8n
+      - DB_POSTGRESDB_PASSWORD=n8n123
+      - DB_POSTGRESDB_DATABASE=n8n
+    volumes:
+      - n8n_data:/home/node/.n8n
+    restart: unless-stopped
+    networks:
+      - spartana-net
+    depends_on:
+      - postgres
+
+  # PostgreSQL - Banco de Dados
+  postgres:
+    image: postgres:17-alpine
+    container_name: postgres
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=n8n
+      - POSTGRES_PASSWORD=n8n123
+      - POSTGRES_DB=n8n
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - spartana-net
+
+  # Redis - Cache
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+    networks:
+      - spartana-net
+
+  # Chatwoot - Caixa de Entrada
+  chatwoot:
+    image: chatwoot/chatwoot:latest
+    container_name: chatwoot
+    ports:
+      - "3000:3000"
+    environment:
+      - POSTGRES_HOST=postgres
+      - POSTGRES_USERNAME=n8n
+      - POSTGRES_PASSWORD=n8n123
+      - POSTGRES_DATABASE=chatwoot
+      - REDIS_URL=redis://redis:6379
+      - FRONTEND_URL=http://localhost:3000
+      - SECRET_KEY_BASE=changeme123456789
+      - INSTALLATION_ENV=linux
+      - TZ=America/Sao_Paulo
+    volumes:
+      - chatwoot_data:/app/storage
+    restart: unless-stopped
+    networks:
+      - spartana-net
+    depends_on:
+      - postgres
+      - redis
+
+networks:
+  spartana-net:
+    driver: bridge
+
+volumes:
+  n8n_data:
+  postgres_data:
+  redis_data:
+  chatwoot_data:
