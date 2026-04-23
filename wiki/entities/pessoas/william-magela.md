@@ -69,4 +69,4 @@ A [[wiki/entities/organizacoes/agencia-spartana]] tem posicionamento claro — f
 
 ## Tags
 
-#pessoa #william #sparspartana #growth #vitoria-da-conquista
+#pessoa #william #spartano #growth #vitoria-da-conquista
