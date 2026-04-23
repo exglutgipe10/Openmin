@@ -1,0 +1,171 @@
+---
+title: Wiki Log
+date_created: 2026-04-20
+date_updated: 2026-04-22
+source_count: 0
+---
+
+# Wiki Log
+
+## 2026-04-22 — batch 3 | 11 fontes processadas | 2 cursos | Kindle highlights
+
+### Fontes Processadas
+
+**Kindle Highlights (9):**
+- `wiki/sources/livros/mais-esperto-que-o-diabo.md` — Napoleon Hill
+- `wiki/sources/livros/como-viver-24-horas.md` — Arnold Bennett
+- `wiki/sources/livros/seja-foda.md` — Caio Carneiro
+- `wiki/sources/livros/poder-do-foco.md` — Louise Sallow
+- `wiki/sources/livros/penso-e-acontece.md` — Bob Proctor & Greg Reid
+- `wiki/sources/livros/me-poupe.md` — Nathalia Arcuri
+- `wiki/sources/livros/roube-como-artista.md` — Austin Kleon
+- `wiki/sources/livros/superacao-pessoal.md` — Steve Allen & Janeh Ribeiro
+- `wiki/sources/livros/procrastinacao.md` — Lilian Soares
+
+**Cursos (2):**
+- `wiki/sources/cursos/sinerg-ia.md` — IA aplicada a negócios (Lucas Félix)
+- `wiki/sources/cursos/comfyui.md` — Curso ComfyUI
+
+### Index Atualizado
+
+- `wiki/sources/livros/LIVROS/_index.md` — 13 livros
+- `wiki/index.md` — Livros + Cursos adicionados
+
+### Pendências Identificadas
+
+- Clientes/campanhas/produtos n8n: frontmatter vazio = dados reais faltam
+- 9 ACE transcripts sem processar
+- source_count nunca populado vault-wide
+
+---
+
+## 2026-04-22 — batch 2 | 12 new concept pages | 20 concepts connected
+
+### Conceitos Criados (batch 2)
+- `wiki/concepts/neuromarketing.md` — Neuromarketing
+- `wiki/concepts/lei-pareto-cubica.md` — Lei de Pareto ao Cubo
+- `wiki/concepts/product-market-fit.md` — Product-Market Fit
+- `wiki/concepts/proposta-unica-de-valor.md` — Proposta Única de Valor
+- `wiki/concepts/prova-social.md` — Prova Social
+- `wiki/concepts/crm.md` — CRM
+- `wiki/concepts/bots-whatsapp.md` — Bots de WhatsApp
+- `wiki/concepts/funil-de-vendas.md` — Funil de Vendas
+- `wiki/concepts/precificacao-estrategica.md` — Precificação Estratégica
+- `wiki/concepts/no-code-citizen-developer.md` — No-Code / Citizen Developer
+- `wiki/concepts/automacoes.md` — Automações
+
+### Cross-links criados (todos conectados bidirecionalmente)
+Todos os novos conceitos têm backlinks para e from conceitos relacionados.
+
+---
+
+## 2026-04-22 — concepts research | vault quality fixes | daily notes
+
+### 1. Conceitos Criados
+
+Páginas wiki criadas a partir de arquivos raw/ não processados:
+
+- `wiki/concepts/marketing-4-0.md` — Kotler, Kartajaya & Setiawan
+- `wiki/concepts/cinco-as-marketing.md` — 5 A's Kotler
+- `wiki/concepts/gestao-alta-performance.md` — Andrew S. Grove
+- `wiki/concepts/segundo-cerebro.md` — Tiago Forte / Obsidian
+- `wiki/concepts/karpathy-llm-wiki.md` — LLM Wiki Pattern (full page)
+- `wiki/concepts/metodo-pomodoro.md` — Técnica Pomodoro
+- `wiki/concepts/funil-inbound-vs-tradicional.md` — Funil Inbound vs Tradicional
+- `wiki/concepts/growth-advisor.md` — Growth Advisor framework
+
+### 2. Fixes de Quality
+
+**Frontmatter adicionado:**
+- `wiki/concepts/cross-session-protocol.md` — frontmatter completo
+- `wiki/concepts/squad-spartana.md` — frontmatter completo
+- `wiki/concepts/skills-spartanas-analise.md` — frontmatter completo
+- `wiki/entities/pessoas/william-magela.md` — frontmatter entity
+- `wiki/entities/organizacoes/evy.md` — frontmatter entity
+- `wiki/entities/pessoas/kelvin-clone/01-PERSONA.md` — frontmatter entity
+- `wiki/entities/pessoas/kelvin-clone/02-FRAMEWORKS.md` — frontmatter concept
+- `wiki/entities/pessoas/kelvin-clone/03-HIGH-TICKET-SALES.md` — frontmatter concept
+- `wiki/entities/pessoas/kelvin-clone/04-PITCH-DECK.md` — frontmatter concept
+
+**Correção de title mismatch:**
+- `blackbook-vendas.md` — `tipo` → `type`, `criado/atualizado` → `date_created/date_updated`, título correto
+
+**Arquivos criados:**
+- `wiki/sources/daily/2026-04-22.md` — daily note (G-1 resolvido)
+- `raw/MANIFEST.md` — índice de todas as fontes raw/ (G-11)
+
+**Duplicatas:** blackbook-vendas ≠ dupla-multidisciplinar — são conceitos diferentes (BlackBook = Jeb Blount, Dupla = estrutura de execução)
+
+### 3. Pendências Identificadas
+
+- Clientes/campanhas/produtos n8n: frontmatter vazio = templates não preenchidos (dados reais faltam)
+- 9 ACE transcripts sem frontmatter (não processados)
+- source_count nunca populado vault-wide
+- WVE transcript com path Windows local (não corrigível)
+
+---
+
+## 2026-04-20 — reorganization | LLM Wiki restructuring | link fixes
+
+### 1. Reorganização completa do Vault
+
+Estrutura anterior caótica migrada para o padrão LLM Wiki (Karpathy).
+
+**Diretórios criados:**
+- `wiki/sources/` — fontes documentais (BootCamp, campanhas, guias)
+- `wiki/entities/` — pessoas, organizações, clientes, produtos
+- `wiki/concepts/` — frameworks, métodos, MOCs
+- `wiki/questions/` — perguntas em aberto
+
+**Arquivos movidos:**
+- `LEARNING/BootCamp/*` → `wiki/sources/bootcamp/` (depois movido para `raw/Anotações/`)
+- `PERMANENT/Kelvin-Clone/*` → `wiki/entities/pessoas/kelvin-clone/`
+- `PERMANENT/*` → categorizado em `entities/` ou `concepts/`
+- `MAPS/*` (MOCs) → `wiki/concepts/`
+- `campanhas/*` → `wiki/sources/campanhas/`
+- `clientes/*` → `wiki/entities/clientes/`
+- `produtos/*` → `wiki/entities/produtos/`
+- `processos/*` → `wiki/concepts/`
+
+**Diretórios removidos:**
+- `LEARNING/`, `PERMANENT/`, `MAPS/`, `campanhas/`, `clientes/`, `produtos/`, `processos/`
+- `MAPS/` do root do projeto
+
+**Arquivos criados:**
+- `wiki/index.md` — catálogo categorizado
+- `wiki/log.md` — registro cronológico
+
+### 2. BootCamp movido para raw/
+
+- `wiki/sources/bootcamp/` (298 arquivos) → `raw/Anotações/`
+- Criado `wiki/sources/bootcamp/bootcamp-resumo.md` como stub com referências ao raw/
+
+### 3. Links corrigidos
+
+**Links quebrados corrigidos:**
+- `Agencia-Spartana` / `Agencia-Spartana` → `wiki/entities/organizacoes/agencia-spartana`
+- `Evy-Identidade` → `wiki/entities/organizacoes/evy`
+- `Squad-Spartana` → `wiki/concepts/squad-spartana`
+- `MOC-*` → `wiki/concepts/MOC-*`
+- `Metodo-4-Etapas` → `wiki/sources/Metodo-4-Etapas`
+- `Equacao-Persuasao-PIRE` → `wiki/sources/Equacao-Persuasao-PIRE`
+- `Gestao-de-Resultados` → `wiki/concepts/Gestao-de-Resultados`
+- `BlackBook-Vendas` → `wiki/concepts/blackbook-vendas`
+- `ICP-Cliente-Ideal` → `wiki/concepts/icp-cliente-ideal`
+- `Skills-Spartanas-Analise` → `wiki/concepts/skills-spartanas-analise`
+- `Servico-Gestao-Jornada-Compra` → `wiki/concepts/servico-gestao-jornada-compra`
+- `Follow-Up-Nao-Fechou` → `wiki/concepts/follow-up-nao-fechou`
+- `Cronograma-15-Dias` → `wiki/concepts/cronograma-15-dias`
+- `Dupla-Multidisciplinar` → `wiki/concepts/dupla-multidisciplinar`
+- `cross-session-protocol` → `wiki/concepts/cross-session-protocol`
+- `LLM-Wiki-Pattern` → `wiki/concepts/llm-wiki-pattern`
+- `dashboard-dataview` → `dashboard_dataview` (underscore)
+- `Caixa-Rapido`, `Prospeccao-Campanha`, `Cerebro-Spartano-Status` → stubs criados em `wiki/questions/`
+
+**Status:** Zero links quebrados.
+
+---
+
+## Histórico
+
+_(append-only — novas entradas acima)_

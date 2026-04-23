@@ -1,0 +1,62 @@
+---
+tags:
+  - Ciclo2
+  - Agência
+Curso: Bootcamp - Growth Advisor
+Módulo: Geração de Resultados
+Categoria: Guia
+Criado: 2025-05-20
+Atualizado: 2025-06-16T13:20
+---
+
+---
+## Notas Relacionadas 
+[[Módulo - Geração de Resultados]]
+[[BC - Ciclo 2]]
+
+---
+## Transcrição
+
+Agora, a gente vai começar o Ciclo 2 da formação. Este vai ser o ciclo mais denso em termos de conteúdo de todos eles – de todos os quatro ciclos que tu vais ter. Este é o que tem o maior volume de informação. O da caixa de ferramentas também tem bastante conteúdo, mas é um conteúdo mais pontual e de aprendizado de ferramentas, né? Falando em termos de conteúdo, de conceitos, de coisas que tu vais precisar aprender e entender com profundidade, este daqui é o ciclo mais complexo de todos.
+
+Então, é muito importante que tu realmente o estudes seguindo todas as recomendações, fazendo os exercícios práticos e também aquela recomendação que eu te dei lá no Ciclo 1 sobre estudar as aulas de verdade. Ou seja, não só assistir de maneira passiva, não só colocar a aula para rodar e ficar ouvindo, mas fazer resumos, escrever, utilizar aquelas coisas que tu utilizas pessoalmente e que te fazem aprender bem. Diferentes pessoas aprendem de diferentes maneiras.
+
+Uma coisa que funciona praticamente de maneira universal é tu tentares entender esse conceito e depois tentares explicar para outra pessoa. Isso é praticamente universal; todo mundo tende a aprender bem assim. Então, é uma coisa que eu sempre vou te recomendar a fazer. Assistiu ao módulo de Fluxo de Atendimento? Tenta explicar para alguém como funciona o fluxo de atendimento. Tenta explicar o que tu aprendeste sobre o que é a interação. Tenta explicar para alguém o que tu aprendeste sobre o que é análise SWOT (que é uma coisa que tu vais aprender lá no módulo da Reunião de Integração). Tenta explicar para outras pessoas os principais conceitos que tu aprendeste aqui, principalmente com a nossa linha do tempo do projeto como um todo. Tenta desenhar essa linha do projeto. Vais aprender no módulo da Caixa Preta em Gestão de Projetos que esse projeto do cliente – esse processo, na verdade, esse fluxo, porque projeto é uma coisa que tem início, meio e fim, então estamos falando na verdade de um fluxo contínuo – ele tem várias etapas. Tenta desenhar no papel essas etapas, tenta entender e criar a sua própria visão macro desse projeto, baseado no que tu aprendeste também no Ciclo 1, o Alicerce.
+
+Essas iniciativas práticas – é por isso que o ciclo ali está repleto dessas coisas, dessas sugestões – essas iniciativas práticas, essas reflexões, esses exercícios que vão te fazer pensar mais, eles são essenciais para tu aprenderes, fundamentais para que tu consigas realmente internalizar isto daqui. Eu digo e repito: só assistir às aulas não vai te levar ao objetivo que tu queres. Então, precisas fazer duas coisas: primeiro, refletir e internalizar de verdade este conteúdo; e segundo (especialmente no próximo ciclo, o Ciclo 3, mas também nesses exercícios práticos espontâneos que tu estás sendo convidado a fazer ao longo do Ciclo 2), colocar as coisas em prática. É a segunda coisa, e tão importante quanto a primeira (que é de fato refletir, entender profundamente os conceitos), colocar essas coisas em prática é extremamente importante também, especialmente no Ciclo 3, quando tu vais começar a prospectar, a ir atrás dos teus primeiros clientes.
+
+Mas agora vamos focar no Ciclo 2. Eu já te dei uma introdução com alguns conselhos aqui, com algumas coisas que considero importantes que tu saibas antes da gente começar. E agora vou te apresentar dia por dia aqui do nosso Ciclo 2, para tu entenderes exatamente como ele vai funcionar. Vou pular essa parte inicial e a introdução sobre como isto daqui funciona, porque já te expliquei isso lá no Ciclo 1. Então, para esta aula não ficar tão grande, vou direto para os tópicos.
+
+A primeira coisa que tu precisas saber sobre o nome do ciclo: "Excelência em Gestão e Geração de Resultados". Essa é uma maneira muito simples de tentar resumir uma série de coisas que tu vais aprender aqui, porque o ciclo, como eu te disse, será o mais denso em termos de conteúdo; ele é extremamente complexo. Então, isso é uma única frase que tenta resumir uma série de coisas, uma série de conceitos que tu vais precisar aprender.
+
+Os módulos que estão inseridos dentro deste ciclo são:
+*   Módulo de Copyright e Produto
+*   Módulo do Método de Quatro Etapas
+*   Módulo de Gestão de Projetos (que chamamos de Caixa Preta em Gestão de Projetos, porque nosso principal documento é nossa referência da operação interna, e tu vais ter acesso tanto ao documento quanto a aulas explicativas sobre cada tópico)
+*   Módulo de Fluxo de Atendimento
+*   Módulo da Reunião de Integração
+*   Módulo da Concepção e Apresentação de Planejamento
+
+São seis módulos, e nenhum deles é superficial. Nenhum tem conteúdo que tu possas dizer "esse é rápido de aprender, é muito simples". Talvez o Fluxo de Atendimento seja o módulo mais curto e com conceitos e ideias mais fáceis de assimilar. Tanto é que tem uma dica nele para que, quando o terminares, no mesmo dia, já partas para o próximo, para antecipar os estudos do Gestão de Projetos. Aqui eles não estão na ordem que tu vais consumir; é simplesmente uma lista dos módulos.
+
+Começamos com uma introdução e por que tu deves aprender isso. E vai ser bem rápido eu te dizer, porque imagino que tu já suponhas. Estamos falando de excelência em gestão e geração de resultados. Obviamente, essa não só é uma coisa que tu precisas aprender, mas é também a espinha dorsal da nossa formação. Tanto para que tu consigas vender os projetos, quanto também para que, obviamente, consigas entregar resultados para os seus clientes, é extremamente importante que atinjas o nível de excelência em gestão de projetos e geração de resultados. Entender isto aqui, dominar esses processos de ponta a ponta, é essencial.
+
+Tão essencial que posso te afirmar com absoluta certeza que qualquer curso de vendas de projetos de marketing digital – aqueles scripts de vendas, cursos de vendas, esse tipo de coisa – normalmente, na grande esmagadora maioria dos casos, esses cursos isolados não são capazes de te levar a um resultado realmente expressivo em vendas, a menos que tu já sejas alguém que domina o processo de ponta a ponta. Nossa premissa aqui é te formar independentemente do teu histórico. Então, não importa se tens experiência ou não com isso. Vou te formar para ser alguém capaz de gerir o projeto com excelência, entregar resultados para os seus clientes com excelência e conseguir vender projetos de alto valor, além de conseguir também reter esses clientes por um período realmente considerável de tempo.
+
+Para que tu consigas vender esses projetos – por que o Ciclo 3, que é o de vendas, vem depois deste? Porque para vender, tu precisas entender profundamente o processo responsável pela geração de resultados. Tu não vendes um projeto de marketing digital de alto valor, um contrato acima de R$ 3.000 mensais, com um conhecimento raso sobre como funciona a gestão desse projeto. Essa é uma coisa que aprendi na prática treinando pessoas, outros vendedores, fazendo com que outras pessoas da minha equipe conseguissem vender o projeto. Percebi com o tempo que profissionais que tinham experiência prática tinham uma tendência natural a serem melhores nas vendas do que aqueles que tinham puramente um histórico de vendedor. Porque para ser um vendedor de um produto realmente difícil de se vender, complexo, subjetivo, tu precisas entender profundamente aquilo que estás vendendo.
+
+Eu tenho um vídeo no Instagram – e vou indicar para tu assistires, talvez até já tenhas visto – que é "Seja um professor no lugar de ser um vendedor", ou algo assim. Tu precisas ser mais um professor e menos um vendedor quando estiveres tentando vender um projeto de marketing digital como este, porque teu principal papel é conseguir explicar tecnicamente para seu cliente por que aquilo funciona, de uma maneira que ele entenda.
+
+Partindo do princípio de que tu precisas ser alguém com capacidade de explicar tecnicamente para teu cliente por que isso funciona, por que outras estratégias eventualmente não funcionam, e por que tu és a melhor opção para ele, chegamos à conclusão de que, antes de aprender a vender o projeto, tu precisas ter excelência na gestão e na geração de resultados dentro desse projeto. Porque senão, tu não vais ser alguém capaz de vendê-lo, de explicar para o cliente uma coisa que tu ainda nem sabes como fazer.
+
+Então, segue aqui comigo, segue o guia certinho. Tu já fizeste um bom primeiro ciclo – espero que tenhas feito, que tenhas realmente construído o alicerce que vai te transformar em um profissional de alto valor, um dos mais bem pagos do mercado. Agora, tu vais ter acesso à base, à espinha dorsal, àquilo que realmente vai te levar para o próximo nível, que vai te tornar alguém capaz de gerenciar um projeto de alto valor, de gerar resultados de verdade para os seus clientes, de conseguir reter esses clientes por um tempo realmente considerável.
+
+Este vai ser o ciclo com o volume mais denso de conteúdo. Cada um dos módulos vai te entregar um conjunto específico e essencial de habilidades indispensáveis para a execução de um projeto com excelência. E ele precisa ser denso. Quero dar ênfase para isso: ele precisa ser denso. Marketing, por si só, não é simples; pelo contrário, é uma área complexa que envolve o domínio de muitas variáveis. Soma isso à complexidade das relações entre prestador de serviço e tomador de serviço, e você terá um grande desafio pela frente se não tiver um guia.
+
+Eu sei que, se tu entraste aqui, entendes que R$ 15.000 mensais são resultados expressivos, não é para todo mundo. Menos de 2% da população brasileira consegue ganhar mais de R$ 10.000 por mês. Nós, do mercado de marketing digital, estamos meio que dentro de uma bolha, expostos o tempo todo a números exorbitantes – alguém que faz R$ 1 milhão, outro R$ 1 bilhão. Acabamos nos desprendendo um pouco da realidade e esquecemos que ganhar R$ 10.000, R$ 15.000 mensais no Brasil nos coloca numa realidade completamente diferente de 98% da população. São pouquíssimas as pessoas que conseguem chegar nesse patamar. E não é um processo simples.
+
+Eu sei que tu estás aqui porque sabes que não é um processo simples. Sei que entraste aqui porque buscas profundidade. Sei que, muito provavelmente, já te deparaste com tanto conteúdo superficial e já tiveste muitas dores de cabeça tentando gerenciar projetos de cliente ou tentando ter resultado nisso, que entendeste que precisas realmente aprender a coisa com profundidade. E é exatamente por isso que este ciclo precisa ser denso. É exatamente por isso que vamos trazer toda a profundidade necessária para que tu sejas capaz de entender um método que funcione para gerar resultados, entender como gerenciar o projeto de forma inteligente, como identificar e vender um bom produto, realizar uma reunião inicial completa e suficiente para começar o projeto com altas taxas de sucesso, conceber e apresentar um planejamento com maestria, e conduzir a relação com seu cliente com um fluxo diário claro e à prova de dúvidas.
+
+Uma série de variáveis, uma série de coisas. Cada uma dessas coisinhas aqui é essencial para a gestão do projeto com excelência, para tu conseguires realmente entregar resultados. Cada uma foi descoberta ao longo de dificuldades, problemas, descobertas que tivemos durante todo este tempo da nossa operação. Aqui tu vais ter acesso ao que descobrimos depois de ter gerenciado mais de 100 projetos de diferentes clientes, de setores, com diferentes características e personalidades. Isto daqui é a base, tudo aquilo que construí de conhecimento depois de ter tido essa experiência do que funciona, do que não funciona, do que faz um cliente ficar, do que faz um cliente cair.
+
+Então, é complexo, dá trabalho. Estude com absoluta profundidade, com toda a atenção necessária, faça tudo o que tem que ser feito. Porque é complexo, dá trabalho, não é simples. Mas o mapa está aqui, o guia está aqui. Tu vais ter acesso a tudo que precisas para conseguir atingir excelência em gestão e geração de resultados, para conseguir atingir esse nível que pouquíssimos profissionais têm dentro do Brasil.

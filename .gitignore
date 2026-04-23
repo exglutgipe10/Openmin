@@ -1,0 +1,32 @@
+# Vídeos e mídia grande
+*.mp4
+*.ts
+*.webm
+*.mov
+*.avi
+*.mkv
+*.flv
+
+# Áudio
+*.mp3
+*.wav
+*.ogg
+*.m4a
+
+# Arquivos grandes
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependências
+node_modules/
+.env

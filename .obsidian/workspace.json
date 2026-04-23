@@ -1,0 +1,312 @@
+{
+  "main": {
+    "id": "afa466c0cec4ca06",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d6c3c2c8734d1b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "efbee4f3d3d4edb7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/2. Áreas/Pessoal/Planos e Metas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Planos e Metas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b7d420f37c377c7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "e7af725ec0eb033c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7c1f5aa8144dba8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "b08848c6cd2f88bf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "a4233943013dc59c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "76f10f0df9272bac",
+            "type": "leaf",
+            "state": {
+              "type": "notebook-navigator",
+              "state": {},
+              "icon": "notebook-navigator",
+              "title": "Notebook Navigator"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "cea76f378770624a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8f86f0ec609bdc4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b217d1fc488cd96",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "c2215db5cd4f54da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "raw/1. Projetos/IA/ComfyUI/ComfyUI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ComfyUI"
+            }
+          },
+          {
+            "id": "dcee33bc1dbe7e64",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "e4fa40b3fccaf54d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "65bfad35bfec9f04",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "f09d25578df01e02",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "raw/2. Áreas/Pessoal/Planos e Metas.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": false,
+                  "colorGroups": [],
+                  "collapse-display": false,
+                  "showArrow": true,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 1.0000000000000018,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Gráfico de Planos e Metas"
+            }
+          },
+          {
+            "id": "84e7bf316558314b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "raw/2. Áreas/Pessoal/Planos e Metas.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Planos e Metas"
+            }
+          },
+          {
+            "id": "e8d07c9214836f2f",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 690.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Abrir visualização em gráfico": false,
+      "switcher:Abrir a troca rápida": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "templater-obsidian:Templater": false,
+      "notebook-navigator:Notebook Navigator": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-kanban:Criar um novo quadro": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-book-search-plugin:Create new book note": false
+    }
+  },
+  "active": "efbee4f3d3d4edb7",
+  "lastOpenFiles": [
+    "raw/2. Áreas/Pessoal/Revolução/Ideias Revolução.md",
+    "raw/2. Áreas/Pessoal/Contrato CREDPago.md",
+    "raw/PROJECTS/backend/README.md",
+    "raw/PROJECTS/README.md",
+    "raw/Anotações/6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA (filosofia aplicada).md",
+    "raw/Diário/2026-04-22.md",
+    "raw/Diário/2025-06-25.md",
+    "raw/Diário/2025-05-23.md",
+    "raw/Diário/2025-06-05.md",
+    "raw/Diário/2025-04-21.md",
+    "raw/Diário/2025-04-20.md",
+    "raw/Diário/2025-04-19.md",
+    "raw/Diário/2025-04-18.md",
+    "raw/Diário/2025-04-17.md",
+    "raw/Diário/2025-04-16.md",
+    "raw/Diário/2025-04-15.md",
+    "raw/Diário/2025-04-14.md",
+    "raw/Diário/2025-04-13.md",
+    "raw/Diário/2025-04-12.md",
+    "raw/Diário/2025-04-11.md",
+    "raw/Diário/2025-04-10.md",
+    "raw/Diário/2025-04-09.md",
+    "raw/Diário/2025-04-08.md",
+    "raw/Diário/2025-04-07.md",
+    "raw/Diário/2024-10-03.md",
+    "raw/Diário/2025-05-21.md",
+    "Diário",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/04-Follow-Up.json",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/03-Mensagem-Envio.json",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/01-Pesquisa-Inteligente.json",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS",
+    "wiki/sources/projetos/Caixa-Rapido",
+    "wiki/sources/projetos/Agencia-Spartana",
+    "wiki/sources/projetos",
+    "raw/PROJECTS/Caixa-Rapido-docker-compose.yml",
+    "raw/PROJECTS/frontend/src/styles/globals.css",
+    "raw/Recursos/Sem título.canvas",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-038.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-037.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-036.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-035.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-034.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-033.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-032.jpg",
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-031.jpg"
+  ]
+}

@@ -1,0 +1,2 @@
+[[Persona com ChatGPT]]
+

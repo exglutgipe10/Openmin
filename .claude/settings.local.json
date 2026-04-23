@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv LEARNING/BootCamp/* sources/bootcamp/)",
+      "Bash(mv PERMANENT/Kelvin-Clone/* entities/pessoas/kelvin-clone/)",
+      "Bash(mv PERMANENT/William-Magela.md entities/pessoas/william-magela.md)",
+      "Bash(mv PERMANENT/Evy-Identidade.md entities/organizacoes/evy.md)",
+      "Bash(mv PERMANENT/Agencia-Spartana.md entities/organizacoes/agencia-spartana.md)",
+      "Bash(mkdir -p \"E:/AI/Spartano/Openmind/wiki/entities/pessoas/kelvin-clone\" \"E:/AI/Spartano/Openmind/wiki/entities/clientes\" \"E:/AI/Spartano/Openmind/wiki/sources/daily\")",
+      "Bash(mv PERMANENT/ICP-Cliente-Ideal.md concepts/icp-cliente-ideal.md)",
+      "Bash(mv PERMANENT/Servico-Gestao-Jornada-Compra.md concepts/servico-gestao-jornada-compra.md)",
+      "Bash(mv LEARNING/sources/* sources/)",
+      "Bash(mv PERMANENT/BlackBook-Vendas.md concepts/blackbook-vendas.md)",
+      "Bash(mv PERMANENT/Cross-Session-Protocol.md concepts/cross-session-protocol.md)",
+      "Bash(mv LEARNING/Agencia-Spartana-Compilacao.md sources/)",
+      "Bash(mv LEARNING/dashboard_dataview.md concepts/)",
+      "Bash(mv LEARNING/Equacao-Persuasao-PIRE.md sources/)",
+      "Bash(mv LEARNING/Gestao-de-Resultados.md concepts/)",
+      "Bash(mv LEARNING/Guia-Essencial-Growth-Advisor.md sources/)",
+      "Bash(cd:*)",
+      "Bash(mv MAPS/* concepts/)",
+      "Bash(rmdir MAPS)",
+      "Bash(rm campanhas/.gitkeep campanhas)",
+      "Bash(rm clientes/.gitkeep clientes)",
+      "Bash(rm processos/.gitkeep processos)",
+      "Bash(rm -f MAPS/Paperclip-Org-Spartana.md)",
+      "Bash(mv MAPS/Paperclip-Org-Spartana.md concepts/)",
+      "Bash(rm -f campanhas/.gitkeep)",
+      "Bash(rmdir campanhas:*)",
+      "Bash(find E:/AI/Spartano/Openmind -iname *cross-session* -o -iname *csp*)"
+    ]
+  }
+}
