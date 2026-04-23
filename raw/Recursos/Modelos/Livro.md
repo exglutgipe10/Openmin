@@ -65,6 +65,6 @@ Autor:  [[{{author}}]]
 
 ```dataview 
 Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliação 
-From "Recursos/Livros" 
+From "raw/Recursos/Livros" 
 WHERE contains(Autor, "{{author}}") 
 ```

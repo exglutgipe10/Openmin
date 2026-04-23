@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
+                "file": "raw/Diário/2026-04-23.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mais Esperto Que O Diabo"
+              "title": "2026-04-23"
             }
           }
         ]
@@ -164,7 +164,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
+                "file": "raw/Diário/2026-04-23.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -192,7 +192,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Mais Esperto Que O Diabo"
+              "title": "Gráfico de 2026-04-23"
             }
           },
           {
@@ -201,13 +201,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
+                "file": "raw/Diário/2026-04-23.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de Mais Esperto Que O Diabo"
+              "title": "Sumário de 2026-04-23"
             }
           },
           {
@@ -247,7 +247,17 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Recursos/Modelos/Nota.md",
+    "raw/Recursos/Modelos/Nota Diária.md",
+    "raw/Recursos/Modelos/Nota Diária (funcionando).md",
+    "raw/Recursos/Modelos/Livro.md",
+    "raw/Recursos/Modelos/Estudo Richard Feynman.md",
+    "raw/Recursos/Modelos/Checkpoint.md",
+    "raw/Recursos/Modelos/Autor.md",
+    "raw/Anotações/Napoleon Hill.md",
+    "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
     "Biblioteca/+ Lista Livros.md",
+    "raw/Recursos/Livros/A mágica de pensar grande.md",
     "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS-V2.md",
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS.md",
@@ -262,20 +272,10 @@
     "wiki/sources/Mercado-Optico-Analise.md.tmp.43204.1776941345235",
     "wiki/entities/pessoas/kelvin-clone/03-HIGH-TICKET-SALES.md",
     "raw/Recursos/Audiobook/Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS.md",
-    "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
-    "raw/Recursos/Livros/A mágica de pensar grande.md",
     "raw/Recursos/Livros/A Bíblia de Vendas.md",
     "CLAUDE.md",
     "wiki/index.md",
     "wiki/log.md",
-    "wiki/Prospeccao-Campanha.md",
-    "raw/MANIFEST.md",
-    "raw/2. Áreas/Pessoal/Planos e Metas.md",
-    "raw/2. Áreas/Pessoal/Revolução/Ideias Revolução.md",
-    "raw/2. Áreas/Pessoal/Contrato CREDPago.md",
-    "raw/PROJECTS/backend/README.md",
-    "raw/PROJECTS/README.md",
-    "raw/Anotações/6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA (filosofia aplicada).md",
     "Diário",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/04-Follow-Up.json",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/03-Mensagem-Envio.json",

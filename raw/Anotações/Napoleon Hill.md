@@ -40,7 +40,6 @@ Quais os 5 livros preferidos de Napoleon Hill? Os que ele mais cita.
 - **Aplicação prática:** Fé como ferramenta mental para alcançar objetivos.
 
 ---
-
 ### 2. **"Self-Help" de Samuel Smiles (1859)**
 
 - **Por que é importante:** Considerado o precursor da literatura de desenvolvimento pessoal. Hill menciona Smiles como uma influência na crença de que _"caráter, autodisciplina e esforço próprio moldam o destino."_
@@ -48,7 +47,6 @@ Quais os 5 livros preferidos de Napoleon Hill? Os que ele mais cita.
 - **Aplicação prática:** Cultivar autodisciplina e responsabilidade pessoal.
 
 ---
-
 ### 3. **"As Leis do Êxito" (_The Law of Success_, 1928) – do próprio Hill**
 
 - **Por que conta aqui:** Apesar de ser uma obra sua, ele constantemente se referia a ela como a base da metodologia do sucesso.
@@ -56,7 +54,6 @@ Quais os 5 livros preferidos de Napoleon Hill? Os que ele mais cita.
 - **Aplicação prática:** É como um “manual técnico” para transformar mentalidade em ação concreta.
 
 ---
-
 ### 4. **"Autobiografia de Benjamin Franklin"**
 
 - **Por que é importante:** Franklin é citado por Hill como um exemplo clássico de autodidata e alguém que usava planejamento, autodisciplina e metas.
@@ -64,7 +61,6 @@ Quais os 5 livros preferidos de Napoleon Hill? Os que ele mais cita.
 - **Aplicação prática:** Criar rotinas e sistemas de autodesenvolvimento contínuo.
 
 ---
-
 ### 5. **"A Ciência de Ficar Rico" (_The Science of Getting Rich_) – Wallace D. Wattles**
 
 - **Por que é importante:** Hill não só conhecia esta obra como vários de seus conceitos de pensamento criativo, gratidão e ação eficiente estão fortemente alinhados com Wattles.
@@ -155,7 +151,7 @@ Quais são os livros de autoria de Napoleon Hill?
 
 ```dataview 
 Table ("![|100](" + capa + ")") as Capa, total as Páginas, Nota as Avaliação  
-From "Recursos/Livros" 
+From "raw/Recursos/Livros" 
 WHERE contains(Autor, "Napoleon Hill") 
 ```
 

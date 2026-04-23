@@ -38,6 +38,6 @@ Quais são os livros de autoria de <%* tR += title %>?
 
 ```dataview 
 Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliação 
-From "Recursos/Livros" 
+From "raw/Recursos/Livros" 
 WHERE contains(Autor, "<%* tR += title %>") 
 ```
