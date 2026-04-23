@@ -2,7 +2,7 @@
 tipo: nota
 criado: 2026-04-16
 atualizado: 2026-04-16
-tags: [livro, copywriting, vendas, carta-de-vendas,Dan-Lok]
+tags: [livro, copywriting, vendas, carta-de-vendas, dan-lok]
 ---
 
 # The Ultimate Sales Letter — Dan Lok

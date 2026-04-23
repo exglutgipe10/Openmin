@@ -36,7 +36,7 @@ Este é o audiolivro completo e fiel ao texto original de Mais Esperto que o Dia
 📚 Obra original: Outwitting the Devil – Napoleon Hill  
 🎧 Narração completa e fiel ao texto que ficou oculto por mais de 70 anos.  
   
-#MaisEspertoQueODiabo #AudiolivroCompleto #NapoleãoHill #NapoleonHill #DesenvolvimentoPessoal #Autoconhecimento #Mentalidade #InteligênciaEmocional #Audiobook #LivrosDeAutoajuda #PoderDaMente #CrescimentoPessoal
+#mais-esperto-que-o-diabo #audiolivro-completo #napoleao-hill #napoleon-hill #desenvolvimento-pessoal #autoconhecimento #mentalidade #inteligencia-emocional #audiobook #livros-de-autoajuda #poder-da-mente #crescimento-pessoal
 
 ## Transcript
 
