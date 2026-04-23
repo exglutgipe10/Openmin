@@ -10,24 +10,34 @@ source_count: 0
 ## Sources (`wiki/sources/`)
 
 ### Bootcamp
+
+
 - [[wiki/sources/bootcamp/bootcamp-resumo]] — Resumo + referências para `raw/Anotações/`
 
 ### Sales & Persuasion
+
+
 - [[wiki/sources/Equacao-Persuasao-PIRE]] — Equação de persuasão e 4Ps de copywriting
 - [[wiki/sources/Livros-Vendas-Persuasao]] — Livros de vendas e persuasão
 - [[wiki/sources/WVE-Workshop-Vendas-Resumo]] — Workshop de vendas
 - [[wiki/sources/No-Show-Playbook]] — Playbook para casos de no-show
 
 ### Growth & Management
+
+
 - [[wiki/concepts/Gestao-de-Resultados]] — Gestão de resultados
 - [[wiki/sources/Guia-Essencial-Growth-Advisor]] — Guia essencial growth advisor
 - [[wiki/sources/Metodo-4-Etapas]] — Método das 4 etapas
 
 ### AI & Tools
+
+
 - [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]] — Video sobre LLM Wiki pattern
 - [[wiki/sources/Whisper-Local-Tutorial-2026]] — Tutorial Whisper local
 
 ### Livros
+
+
 - [[wiki/sources/livros/LIVROS/_index]] — Índice de todos os livros (13 processados)
 - [[wiki/sources/livros/mais-esperto-que-o-diabo]] — Napoleon Hill
 - [[wiki/sources/livros/como-viver-24-horas]] — Arnold Bennett
@@ -40,32 +50,35 @@ source_count: 0
 - [[wiki/sources/livros/procrastinacao]] — Lilian Soares
 
 ### Cursos
+
+
 - [[wiki/sources/cursos/sinerg-ia]] — IA aplicada a negócios (Lucas Félix)
 - [[wiki/sources/cursos/comfyui]] — Curso ComfyUI (geração de imagens IA)
 
 ### Projetos Spartano
+
+
 - [[wiki/sources/projetos/Agencia-Spartana]] — Metodologia da agência
 - [[wiki/sources/projetos/Caixa-Rapido]] — Workflow prospecção ópticas MG
 
 ### Market Research
+
+
 - [[wiki/sources/Mercado-Optico-Analise]] — Análise completa do setor óptico Brasil (2026)
 
 ### Daily
+
+
 - [[wiki/sources/daily/2026-04-17]] — Daily 2026-04-17
 - [[wiki/sources/daily/2026-04-22]] — Daily 2026-04-22
 
 ---
 
-## Entities (`wiki/entities/`)
-
-### Especialistas
-- [[wiki/entities/rafael-melgaco]] — DNA Cognitivo completo (5 camadas) — Vibe Coding, TomikOS, Programa Elixir
-
----
 
 ## Concepts (`wiki/concepts/`)
 
 ### Frameworks & Methods
+
 - [[wiki/sources/Metodo-4-Etapas]] — Método das 4 etapas
 - [[wiki/concepts/llm-wiki-pattern]] — LLM Wiki pattern (Karpathy)
 - [[wiki/concepts/cross-session-protocol]] — Cross-session protocol
@@ -75,6 +88,8 @@ source_count: 0
 - [[wiki/concepts/gestao-alta-performance]] — Gestão Alta Performance (Grove)
 
 ### Sales & Business
+
+
 - [[wiki/concepts/blackbook-vendas]] — Black book de vendas
 - [[wiki/concepts/icp-cliente-ideal]] — ICP do cliente ideal
 - [[wiki/concepts/prospeccao-b2b-metodologia]] — Metodologia de prospecção B2B
@@ -100,6 +115,8 @@ source_count: 0
 - [[wiki/concepts/spartano-intelligence]] — Sistema de Prospecção Consultiva + Gestão de Clientes
 
 ### MOCs (Maps of Content)
+
+
 - [[wiki/concepts/MOC-Agencia-Spartana]] — Mapa da Agência Spartana
 - [[wiki/concepts/MOC-Clientes]] — Mapa de clientes
 - [[wiki/concepts/MOC-Gestao-Agencia]] — Mapa de gestão de agência
@@ -109,6 +126,8 @@ source_count: 0
 - [[wiki/concepts/MOC-Vendas-SDR]] — Mapa de vendas SDR
 
 ### Organization
+
+
 - [[wiki/concepts/skills-spartanas-analise]] — Skills Spartanas análise
 - [[wiki/concepts/squad-spartana]] — Squad Spartana
 - [[wiki/concepts/spartano-media-skill]] — Spartano media skill
@@ -120,7 +139,12 @@ source_count: 0
 
 ## Entities (`wiki/entities/`)
 
+### Especialistas
+
+- [[wiki/entities/rafael-melgaco]] — DNA Cognitivo completo (5 camadas) — Vibe Coding, TomikOS, Programa Elixir
+
 ### Pessoas
+
 - [[wiki/entities/pessoas/kelvin-clone]] — Kelvin Clone (clone de vendas high-ticket)
   - [[wiki/entities/pessoas/kelvin-clone/01-PERSONA]]
   - [[wiki/entities/pessoas/kelvin-clone/02-FRAMEWORKS]]
@@ -129,16 +153,22 @@ source_count: 0
 - [[wiki/entities/pessoas/william-magela]] — William Magela
 
 ### Organizações
+
+
 - [[wiki/entities/organizacoes/agencia-spartana]] — Agência Spartana
 - [[wiki/entities/organizacoes/evy]] — Evy (identidade)
 
 ### Clientes
+
+
 - [[wiki/entities/clientes/n8n-69b49ae12289]] — Cliente n8n
 - [[wiki/entities/clientes/n8n-6ead39ee887c]] — Cliente n8n
 - [[wiki/entities/clientes/n8n-79169d781768]] — Cliente n8n
 - [[wiki/entities/clientes/n8n-aca38000e5a6]] — Cliente n8n
 
 ### Produtos
+
+
 - [[wiki/entities/produtos/TPL_produto-armacao]] — Produto armação
 - [[wiki/entities/produtos/TPL_produto-lente-contato]] — Produto lente de contato
 - [[wiki/entities/produtos/TPL_produto-oculos-rayban]] — Produto óculos Rayban
@@ -146,6 +176,7 @@ source_count: 0
 - [[wiki/entities/produtos/n8n-48cd17a0adce]] — Produto n8n
 
 ---
+
 
 ## Questions (`wiki/questions/`)
 
