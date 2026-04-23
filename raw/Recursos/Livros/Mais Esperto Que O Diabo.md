@@ -8,7 +8,7 @@ Gênero: Self-Help
 Publicado: 2024-04-02
 Origen: "[[Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS]]"
 Capa: http://books.google.com/books/content?id=D_kCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api
-Nota: 0
+Nota: 5
 Leitura_Inico:
 Leitura_Término:
 Desccrição: O livro Mais Esperto que o Diabo foi escrito como uma sessão de perguntas e respostas entre Napoleon Hill e o próprio Diabo, que afirma influenciar 98% da população através de 6 grandes medos que a maioria das pessoas tem. Escondido desde 1938, este livro não somente é uma fonte de inspiração e coragem, mas também deve ser considerado um manual para todas aquelas pessoas que desejam ser mais espertas que seus medos, problemas e limitações.

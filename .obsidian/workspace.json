@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
+                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OFFER-OTICAS"
+              "title": "Mais Esperto Que O Diabo"
             }
           }
         ]
@@ -164,7 +164,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
+                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -192,7 +192,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de OFFER-OTICAS"
+              "title": "Gráfico de Mais Esperto Que O Diabo"
             }
           },
           {
@@ -201,13 +201,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
+                "file": "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de OFFER-OTICAS"
+              "title": "Sumário de Mais Esperto Que O Diabo"
             }
           },
           {
@@ -247,9 +247,10 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "Biblioteca/+ Lista Livros.md",
+    "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS-V2.md",
     "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS.md",
-    "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
     "raw/1. Projetos/IA/Automações/CitizenBot.md",
     "raw/Diário/2026-04-23.md",
     "raw/1. Projetos/Agência Spartana",
@@ -275,7 +276,6 @@
     "raw/PROJECTS/backend/README.md",
     "raw/PROJECTS/README.md",
     "raw/Anotações/6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA (filosofia aplicada).md",
-    "raw/Diário/2025-06-25.md",
     "Diário",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/04-Follow-Up.json",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/03-Mensagem-Envio.json",
