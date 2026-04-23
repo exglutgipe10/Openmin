@@ -4,7 +4,7 @@ title: "Kelvin Cleito — High-Ticket Sales"
 date_created: 2026-04-15
 date_updated: 2026-04-22
 source_count: 0
-tags: [kelvin, high-ticket-sales, vendas, metodologia, discovery, proposta, fechamento]
+tags: [vendas, metodologia, proposta, fechamento]
 status: stable
 ---
 

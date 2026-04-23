@@ -4,7 +4,7 @@ title: "William Magela"
 date_created: 2026-04-14
 date_updated: 2026-04-22
 source_count: 0
-tags: [pessoa, william, spartano, growth, empreendedor]
+tags: [pessoa, spartano, growth, empreendedor]
 status: stable
 ---
 

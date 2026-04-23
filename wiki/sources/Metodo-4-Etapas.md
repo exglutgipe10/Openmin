@@ -1,7 +1,7 @@
 ---
 tipo: conceito
 criado: 2025-05-15
-tags: [growth-advisor, metodo, exploracao, scalacao, extracao]
+tags: [growth-advisor, metodo, exploracao, escala, extracao]
 ---
 
 # Método de 4 Etapas: Exploração, Lapidação, Escala, Extração

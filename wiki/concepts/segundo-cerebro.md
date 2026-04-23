@@ -4,7 +4,7 @@ title: "Segundo Cérebro — Tiago Forte / Obsidian"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 3
-tags: [second-brain, pkm, obsidian, produtividade, conhecimento, zettelkasten, tiao-forte]
+tags: [second-brain, pkm, obsidian, produtividade, conhecimento, zettelkasten]
 status: draft
 ---
 

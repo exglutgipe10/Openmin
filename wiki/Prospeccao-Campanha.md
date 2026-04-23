@@ -1,7 +1,7 @@
 ---
 tipo: project
 criado: 2026-04-14
-tags: [prospeccao, campaign, b2b, local]
+tags: [prospeccao, b2b]
 ---
 
 # Prospecção — Campanha Ativa

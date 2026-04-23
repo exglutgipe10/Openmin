@@ -4,7 +4,7 @@ tipo: produto
 titulo: Armacao Dolabanya Classic
 criado: 2026-04-17
 status: active
-tags: [armacao, dolabanya, klasikusszemuveg]
+tags: [produto]
 fonte: Hermes Agent
 agente_criador: executor
 embedding_sync: false

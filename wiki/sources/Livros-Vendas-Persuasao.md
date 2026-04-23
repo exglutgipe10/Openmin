@@ -2,7 +2,7 @@
 tipo: learning
 titulo: Resumo Livros — Vendas e Persuasão
 criado: 2026-04-19
-tags: [livros, vendas, persuasao, copywriting]
+tags: [livros, vendas, copywriting]
 fonte: raw/sources/livros/
 status: draft
 ---

@@ -4,7 +4,7 @@ title: "Kelvin Cleito — Persona Completa"
 date_created: 2026-04-15
 date_updated: 2026-04-22
 source_count: 0
-tags: [entity, kelvin, kelvin-cleito, accelera360, vertical-ai, high-ticket-sales, ia]
+tags: [ia]
 status: stable
 ---
 

@@ -2,7 +2,7 @@
 tipo: learning
 criado: 2026-04-14
 atualizado: 2026-04-14
-tags: [aiox, dores, oticas, nicho, sales]
+tags: [aiox, dores, nicho, sales]
 origem: aiox
 ---
 

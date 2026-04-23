@@ -4,7 +4,7 @@ title: "ComfyUI — Curso e Anotações"
 date_created: 2025-04-13
 date_updated: 2026-04-22
 source_count: 3
-tags: [curso, ia, gacao-imagens, stable-diffusion, comfyui, runpod]
+tags: [curso, ia]
 status: draft
 source_file: raw/1. Projetos/IA/ComfyUI/ComfyUI.md
 ---

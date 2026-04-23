@@ -4,7 +4,7 @@ title: "LLM Wiki Pattern — Karpathy"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 2
-tags: [llm, wiki, karpathy, rag, knowledge-base, compiled-knowledge, ai]
+tags: [llm, wiki, rag, knowledge-base, compiled-knowledge, ai]
 status: stable
 ---
 

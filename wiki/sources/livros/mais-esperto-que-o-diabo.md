@@ -4,7 +4,7 @@ title: "Mais Esperto que o Diabo — Napoleon Hill"
 date_created: 2024-09-27
 date_updated: 2026-04-22
 source_count: 1
-tags: [livro, mindset, superacao, medos, napoleon-hill]
+tags: [livro, mindset, superacao]
 status: stable
 source_file: raw/Recursos/Highlights Kindle/Mais Esperto que o Diabo-Hill-Jr.md
 source_url: "https://www.amazon.com/dp/B0153SZLXO"

@@ -1,7 +1,7 @@
 ---
 tipo: programa
 criado: 2026-04-14
-tags: [blackcamp, mes1, 10k, prospeccao, vendas, fundamentos]
+tags: [blackcamp, prospeccao, vendas, fundamentos]
 ---
 
 # BlackCamp Mês 1 — Primeiros R$ 10K

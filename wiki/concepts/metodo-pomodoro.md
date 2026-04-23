@@ -4,7 +4,7 @@ title: "Método Pomodoro"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [produtividade, gestão-do-tempo, foco, técnica, pomodoro]
+tags: [produtividade, gestao-do-tempo, foco, tecnica, pomodoro]
 status: draft
 ---
 

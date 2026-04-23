@@ -4,7 +4,7 @@ title: "Procrastinação — Lilian Soares"
 date_created: 2024-09-27
 date_updated: 2026-04-22
 source_count: 1
-tags: [livro, procrastinacao, ciencia, lilian-soares]
+tags: [livro, procrastinacao, ciencia]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/PROCRASTINAÇÃO-Soares.md
 source_url: "https://www.amazon.com/dp/B075JMXJLH"

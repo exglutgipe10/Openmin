@@ -4,7 +4,7 @@ tipo: produto
 titulo: Oculos Ray-Ban Aviator Classic
 criado: 2026-04-17
 status: active
-tags: [oculos, rayban, aviador, szemuveg]
+tags: [produto]
 fonte: Hermes Agent
 agente_criador: executor
 embedding_sync: false

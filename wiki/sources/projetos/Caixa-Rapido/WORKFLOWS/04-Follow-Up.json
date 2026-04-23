@@ -21,7 +21,7 @@
     },
     {
       "parameters": {
-        "jsCode": "// Logica de follow-up\n// Verifica quantos dias desde ultimo envio e seleciona template\n\nconst lead = $('Buscar Pendentes').item.json;\nconst agora = new Date();\nconst ultimoEnvio = lead.ultimo_envio ? new Date(lead.ultimo_envio) : new Date(lead.created_at);\nconst diffDias = Math.floor((agora - ultimoEnvio) / (1000 * 60 * 60 * 24));\n\nconst templates = {\n  1: `Oi ${lead.nome}! Tudo bem?\n\nSo passando para lembrar do mensagem anterior.\nSei que voce deve estar com agenda cheia, mas sao apenas 5 minutos.\nQuer ver o que we percebi sobre a ${lead.empresa_nome}?\n\nAbraco,\nWilliam`,\n  2: `Oi ${lead.nome},\n\nWilliam aqui novamente. So passando para dizer que estou a disposicao.\nCaso nao tenha interesse, tudo bem. So quis contribuir com algumas ideias.\n\nAbs,\nWilliam`,\n  3: `Oi ${lead.nome},\n\nWilliam, da Spartana. So passando pela ultima vez.\n\nSe quiser trocar uma ideia sobre presenca digital para oticas, me aciona.\n\nOtherwise, wish you all the best!\n\nWilliam`\n};\n\nlet novoStatus = 'sem_resposta';\nlet templateIndex = 1;\n\n\nif (diffDias >= 14) {\n  novoStatus = 'inativo';\n  templateIndex = 3;\n} else if (diffDias >= 7) {\n  novoStatus = 'followup_3';\n  templateIndex = 3;\n} else if (diffDias >= 3) {\n  novoStatus = 'followup_2';\n  templateIndex = 2;\n}\n\nreturn [{\n  json: {\n    ...lead,\n    template: templates[templateIndex],\n    novo_status: novoStatus,\n    diff_dias: diffDias\n  }\n}];"
+        "jsCode": "// Logica de follow-up\n// Verifica quantos dias desde ultimo envio e seleciona template\n\nconst lead = $('Buscar Pendentes').item.json;\nconst agora = new Date();\nconst ultimoEnvio = lead.ultimo_envio ? new Date(lead.ultimo_envio) : new Date(lead.created_at);\nconst diffDias = Math.floor((agora - ultimoEnvio) / (1000 * 60 * 60 * 24));\n\nconst templates = {\n  1: `Oi ${lead.nome}! Tudo bem?\n\nSo passando para lembrar do mensagem anterior.\nSei que voce deve estar com agenda cheia, mas sao apenas 5 minutos.\nQuer ver o que we percebi sobre a ${lead.empresa_nome}?\n\nAbraco,\nWilliam`,\n  2: `Oi ${lead.nome},\n\n\nWilliam aqui novamente. So passando para dizer que estou a disposicao.\nCaso nao tenha interesse, tudo bem. So quis contribuir com algumas ideias.\n\nAbs,\nWilliam`,\n  3: `Oi ${lead.nome},\n\nWilliam, da Spartana. So passando pela ultima vez.\n\nSe quiser trocar uma ideia sobre presenca digital para oticas, me aciona.\n\nOtherwise, wish you all the best!\n\nWilliam`\n};\n\nlet novoStatus = 'sem_resposta';\nlet templateIndex = 1;\n\nif (diffDias >= 14) {\n  novoStatus = 'inativo';\n  templateIndex = 3;\n} else if (diffDias >= 7) {\n  novoStatus = 'followup_3';\n  templateIndex = 3;\n} else if (diffDias >= 3) {\n  novoStatus = 'followup_2';\n  templateIndex = 2;\n}\n\nreturn [{\n  json: {\n    ...lead,\n    template: templates[templateIndex],\n    novo_status: novoStatus,\n    diff_dias: diffDias\n  }\n}];"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -51,10 +51,10 @@
         "operation": "update",
         "table": "followups",
         "columns": {
-n          "status": "={{ $json.novo_status }}",
+          "status": "={{ $json.novo_status }}",
           "ultimo_envio": "NOW()",
           "proximo_envio": "CASE WHEN {{ $json.novo_status }} = 'inativo' THEN NULL ELSE NOW() + INTERVAL '3 days' END"
-          },
+        },
         "where": {
           "id": "={{ $json.id }}"
         },

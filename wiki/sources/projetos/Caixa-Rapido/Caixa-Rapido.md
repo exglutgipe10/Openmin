@@ -2,7 +2,7 @@
 tipo: project
 criado: 2026-04-14
 atualizado: 2026-04-15
-tags: [prospeccao, automacao, oticas, n8n, whatsapp]
+tags: [prospeccao, automacao, n8n, whatsapp]
 ---
 
 # Caixa-Rapido

@@ -4,7 +4,7 @@ title: "Roube como um Artista — Austin Kleon"
 date_created: 2024-09-27
 date_updated: 2026-04-22
 source_count: 1
-tags: [livro, criatividade, arte, austin-kleon]
+tags: [livro, criatividade, arte]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/Roube como um artista-Kleon-Villa-Forte.md
 source_url: "https://www.amazon.com/dp/B0073WICKA"

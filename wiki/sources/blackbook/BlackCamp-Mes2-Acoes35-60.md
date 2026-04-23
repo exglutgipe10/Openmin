@@ -1,7 +1,7 @@
 ---
 tipo: programa
 criado: 2026-04-14
-tags: [blackcamp, mes2, 15k, recorrencia, integracao, upsell]
+tags: [blackcamp, recorrencia, integracao, upsell]
 ---
 
 # BlackCamp Mês 2 — R$ 15K Recorrentes

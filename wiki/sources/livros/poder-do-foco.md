@@ -4,7 +4,7 @@ title: "O Poder do Foco — Louise Sallow"
 date_created: 2024-09-27
 date_updated: 2026-04-22
 source_count: 1
-tags: [livro, produtividade, foco, louise-sallow]
+tags: [livro, produtividade, foco]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/O Poder Do Foco-Sallow.md
 source_url: "https://www.amazon.com/dp/B089FLF7PJ"

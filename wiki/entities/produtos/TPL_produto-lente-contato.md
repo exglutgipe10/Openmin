@@ -4,7 +4,7 @@ tipo: produto
 titulo: Lente de Contato Mensal Acuvue
 criado: 2026-04-17
 status: active
-tags: [lente, contato, acuvue, szemuveg]
+tags: [produto]
 fonte: Hermes Agent
 agente_criador: executor
 embedding_sync: false

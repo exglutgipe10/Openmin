@@ -4,7 +4,7 @@ title: "Kelvin Cleito — 4 Frameworks Core"
 date_created: 2026-04-15
 date_updated: 2026-04-22
 source_count: 0
-tags: [kelvin, frameworks, sell-before-you-build, vertical-ai, ai-first-os, equity, modelo-negocio]
+tags: [frameworks, modelo-negocio]
 status: stable
 ---
 

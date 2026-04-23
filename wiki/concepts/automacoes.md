@@ -4,7 +4,7 @@ title: "Automações"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [automacao, workflows, eficiencia, n8n, procesos, escala]
+tags: [automacao, workflow, eficiencia, n8n, processos, escala]
 status: draft
 ---
 
