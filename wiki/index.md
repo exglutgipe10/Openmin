@@ -57,9 +57,15 @@ source_count: 0
 
 ### Projetos Spartano
 
-
 - [[wiki/sources/projetos/Agencia-Spartana]] — Metodologia da agência
 - [[wiki/sources/projetos/Caixa-Rapido]] — Workflow prospecção ópticas MG
+- `raw/1. Projetos/Agência Spartana/OFFER-OTICAS` — Oferta Hormozi-style para ópticas
+- `raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS-V2` — Portfólio de projetos fechados
+
+### Skills & Agentes
+
+- `.claude/skills/mega-brain-planner/` — Skill @mega-brain (Método CLOUD)
+- `.agents/mega-brain-planner/` — Agente @mega-brain (planejamento estratégico)
 
 ### Market Research
 
