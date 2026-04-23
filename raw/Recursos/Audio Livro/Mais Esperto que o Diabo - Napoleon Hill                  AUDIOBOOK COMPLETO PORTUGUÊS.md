@@ -13,17 +13,7 @@ tags:
 ---
 ![](https://www.youtube.com/watch?v=v-x416Awbvw)
 
-O YouTube decidiu não monetizar este canal, alegando que o conteúdo é "reutilizado" e não segue suas políticas de monetização, ignorando completamente as dezenas de horas de trabalho, estudo e dedicação que coloco na criação de cada roteiro e edição visual.  
-  
-Porém, como este canal fala exatamente sobre resiliência e inteligência, não vou parar. Vou usar isso a meu favor.  
-  
-Se o meu conteúdo te ajudou de alguma forma, tem elogiado os vídeos e deseja apoiar o meu trabalho, convido você a conhecer o meu negócio real. Sou desenvolvedor web e crio soluções premium para empresas.  
-  
-🚀 Precisa de um site, automação para o seu negócio ou um sistema sob medida?  
-👉 Conheça os meus projetos: https://www.automacaoprojetos360.com.br/  
-📱 Fale diretamente comigo pelo WhatsApp: https://wa.me/5551989574626  
-  
-Um forte abraço,  
+
 Ricardo Hillesheim 🎧 Audiolivro Completo – Mais Esperto que o Diabo | Napoleão Hill  
 💡 O livro proibido que ficou escondido por mais de 70 anos. Agora, você pode ouvir a obra na íntegra.  
   
