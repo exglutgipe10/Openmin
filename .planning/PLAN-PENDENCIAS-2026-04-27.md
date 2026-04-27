@@ -27,7 +27,7 @@
 |---|------|-----------|--------|
 | 1 | Phase 5 RNA (Research Neural Agent) | 🟡 Alta | ✅ COMPLETE |
 | 2 | GitHub remote conectado | 🟡 Média | ✅ COMPLETE |
-| 3 | NotebookLM autenticação | 🟡 Média | Pending |
+| 3 | NotebookLM autenticação | 🟡 Média | ⚠️ REQUER LOGIN MANUAL |
 | 4 | Backlog: source_count vault-wide | 🔴 Backlog | Pending |
 | 5 | Backlog: date_updated inconsistente | 🔴 Backlog | Pending |
 
@@ -180,8 +180,8 @@ source_count e date_updated inconsistentes vault-wide.
 
 ## Checkpoint Final
 
-- [ ] Phase 5 RNA implementado + testado com 3 leads
-- [ ] GitHub remote conectado + push realizado
+- [x] Phase 5 RNA implementado + testado com 3 leads
+- [x] GitHub remote conectado + push realizado
 - [ ] NotebookLM autenticado + notebooks listados
 - [ ] source_count populado vault-wide
 - [ ] date_updated corrigido em arquivos críticos
