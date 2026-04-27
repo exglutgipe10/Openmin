@@ -1,17 +1,17 @@
 ---
 tags:
-  - CRM
+  - aprofundamento
   - conceito
-  - Integração
-  - Jornada-Cliente
-  - Gestão
-  - Relacionamento
-  - Aprofundamento
+  - crm
+  - gestao
+  - integracao
+  - jornada
+  - relacionamento
 criado: 2025-04-29T14:13:07-03:00
 atualizado: 2026-04-27
 Atualizado: 2026-04-27
-Criado: 2025-04-29T14:13:07-03:00
----
+Criado: 2025-04-29T14:13:07-03:00---
+
 ## 🤔 O que é?
 
 CRM (Customer Relationship Management) é uma **estratégia e também uma ferramenta** para **gerenciar o relacionamento com clientes**, centralizando todas as informações, interações e histórico em um só lugar.

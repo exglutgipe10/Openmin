@@ -1,12 +1,12 @@
 ---
 tags:
-  - IA
-  - ComfyUI
+  - comfyui
+  - ia
 criado: 2025-04-13T18:01:24-03:00
 atualizado: 2025-04-14T12:35:59-03:00
 Atualizado: 2025-04-14T12:35
-Criado: 2025-04-13T18:01:24-03:00
----
+Criado: 2025-04-13T18:01:24-03:00---
+
 ### 🧠 O que é **CLIP**?
 
 **CLIP** significa:  

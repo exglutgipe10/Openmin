@@ -1,17 +1,17 @@
 ---
 tags:
+  - agencia
+  - ciclo2
   - marketing
-  - vendas
-  - Agência
-  - Ciclo2
-  - Repertório
+  - repertorio
+  - venda
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-05-27
 Atualizado: 2026-04-27
-
 ---
+
 
 ## Conexões
 

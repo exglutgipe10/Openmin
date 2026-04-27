@@ -1,10 +1,10 @@
 ---
 tags:
-  - Obsidian
+  - obsidian
 Curso: Dominando o Obsidian
 Criado: 2025-04-20T09:03:32-03:00
-Atualizado: 2025-05-28T08:46
----
+Atualizado: 2025-05-28T08:46---
+
 ![[Dominando o Obsidian]]
 
 ---

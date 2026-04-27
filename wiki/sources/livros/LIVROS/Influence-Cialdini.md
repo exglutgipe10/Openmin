@@ -2,8 +2,13 @@
 tipo: nota
 criado: 2026-04-16
 atualizado: 2026-04-16
-tags: [livro, vendas, copywriting, persuasão, framework]
----
+tags:
+  - copywriting
+  - framework
+  - livro
+  - persuasao
+  - venda---
+
 
 # Influence — Robert Cialdini
 

@@ -1,13 +1,13 @@
 ---
 tags:
-  - Aida
-  - Storytalling
+  - aida
+  - storytalling
 Curso: Manual do Marketing
 Módulo: AIDA e Storytalling
 Categoria:
 Criado: 2025-08-11
-Atualizado: 2026-04-27T07:19
----
+Atualizado: 2026-04-27T07:19---
+
 
 ## Conexões
 

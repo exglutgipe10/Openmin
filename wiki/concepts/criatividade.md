@@ -5,9 +5,17 @@ aliases: [criativo, criatividade em marketing, processo criativo, design, criati
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 4
-tags: [criatividade, marketing, design, criativos, anúncios, processo-criativo, Adobe, Photoshop]
-status: draft
----
+tags:
+  - adobe
+  - anuncios
+  - criatividade
+  - criativos
+  - design
+  - marketing
+  - photoshop
+  - processo-criativo
+status: draft---
+
 
 # Criatividade
 

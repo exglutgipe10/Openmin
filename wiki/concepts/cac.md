@@ -4,9 +4,14 @@ title: "CAC"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [cac, custo-aquisicao, cliente, marketing, vendas]
-status: draft
----
+tags:
+  - cac
+  - cliente
+  - custo-aquisicao
+  - marketing
+  - venda
+status: draft---
+
 
 # CAC
 

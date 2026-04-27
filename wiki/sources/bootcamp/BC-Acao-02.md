@@ -4,14 +4,19 @@ title: "BC - Ação 02. Construindo o Alicerce"
 date_created: 2025-04-27
 date_updated: 2025-04-27
 source_count: 0
-tags: [bootcamp, acao, ciclo1, fundamentos, jornada-consumidor]
+tags:
+  - acao
+  - bootcamp
+  - ciclo1
+  - fundamentos
+  - jornada
 status: draft
 source_file: "raw/Anotações/BC - Ação 02.md"
 source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2024-10-14
-date_ingested: 2026-04-27
----
+date_ingested: 2026-04-27---
+
 
 ## TL;DR
 

@@ -1,13 +1,13 @@
 ---
 tags:
-  - Funil-de-vendas
-  - vendas
   - conceito
+  - funil
+  - venda
 criado: 2025-04-26T00:12:47-03:00
 atualizado: 2025-05-14T17:29:40-03:00
 Atualizado: 2026-04-27
-Criado: 2025-04-26T00:12:47-03:00
----
+Criado: 2025-04-26T00:12:47-03:00---
+
 ## 🤔 O que é?
 
 É uma representação visual do caminho que uma pessoa percorre desde o primeiro contato com uma marca até a compra. Mostra as etapas do processo de convencimento e decisão do cliente.

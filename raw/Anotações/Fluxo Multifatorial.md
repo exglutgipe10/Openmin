@@ -2,12 +2,12 @@
 criado: 2025-04-26T12:28:21-03:00
 atualizado: 2025-04-29T14:22:17-03:00
 tags:
+  - aprofundamento
   - conceito
-  - Jornada-Cliente
-  - Aprofundamento
+  - jornada
 Atualizado: 2025-04-29T14:22
-Criado: 2025-04-26T12:28:21-03:00
----
+Criado: 2025-04-26T12:28:21-03:00---
+
 # 📌 Fluxo Multifatorial
 
 ## 💡 Explicação Simplificada

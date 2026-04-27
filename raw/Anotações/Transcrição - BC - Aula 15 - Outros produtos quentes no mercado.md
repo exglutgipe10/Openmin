@@ -1,15 +1,15 @@
 ---
 tags:
-  - Ciclo2
-  - Copywriting
-  - Oferta
-  - Agência
+  - agencia
+  - ciclo2
+  - copywriting
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Transcrição
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:30
----
+Atualizado: 2025-06-16T13:30---
+
 
 ---
 ## Notas Relacionadas 

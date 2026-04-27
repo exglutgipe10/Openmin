@@ -1,12 +1,12 @@
 ---
 tags:
-  - Sinergia
-  - introdução
+  - introducao
+  - sinergia
 criado: 2025-05-02T14:37:25-03:00
 atualizado: 2025-05-02T14:37:41-03:00
 Atualizado: 2025-05-02T14:38
-Criado: 2025-05-02T14:37:25-03:00
----
+Criado: 2025-05-02T14:37:25-03:00---
+
 Nesta aula, Lucas Félix apresenta suas credenciais e experiências para justificar por que os alunos podem confiar nele como instrutor do curso Sinergia. Ele destaca:
 
 - Sua experiência empreendedora em diversos setores

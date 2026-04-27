@@ -1,15 +1,14 @@
 ---
 tags:
-  - Agência
-  - Atendimento
-  - Ciclo2
-  - flashcards
+  - agencia
+  - atendimento
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Aula
 Criado: 2025-05-29
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## 🤔 O que é?

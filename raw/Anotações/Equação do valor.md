@@ -1,13 +1,13 @@
 ---
 tags:
-  - vendas
-  - Agência
+  - agencia
+  - venda
 Curso: Bootcamp - Growth Advisor
 Módulo:
 Categoria: Workshop
 Criado: 2025-09-28
-Atualizado: 2025-09-28T11:21
----
+Atualizado: 2025-09-28T11:21---
+
 
 ---
 

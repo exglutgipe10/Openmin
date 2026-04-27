@@ -1,12 +1,12 @@
 ---
 tags:
-  - Gestão
+  - agencia
   - conceito
-  - Agência
+  - gestao
 Curso: Bootcamp - Growth Advisor
 Criado: 2024-09-24T16:31:24-03:00
-Atualizado: 2025-05-14T15:43
----
+Atualizado: 2025-05-14T15:43---
+
 
 ## Conexões
 

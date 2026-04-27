@@ -1,14 +1,14 @@
 ---
 tags:
-  - Agência
-  - Atendimento
-  - Ciclo2
+  - agencia
+  - atendimento
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-06-14
-Atualizado: 2025-06-18T02:49
----
+Atualizado: 2025-06-18T02:49---
+
 
 ---
 ## CI + VA + AC + RI = Projeto de alto valor bem sucedido.

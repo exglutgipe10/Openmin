@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Gestão
+  - agencia
+  - gestao
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Checkpoint
 Criado: 2025-06-16
-Atualizado: 2025-06-16T16:32
----
+Atualizado: 2025-06-16T16:32---
+
 
 ---
 # ✅ Checkpoint de Conhecimento 032: Gestão de Tempo Intencional

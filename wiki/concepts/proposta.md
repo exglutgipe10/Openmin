@@ -5,9 +5,15 @@ aliases: [proposta, proposta commercial, commercial proposal, proposta de servic
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [proposta, vendas, servico, documentacao, proposta commercial, commercial]
-status: draft
----
+tags:
+  - documentacao
+  - proposta
+  - proposta-commercial
+  - servico
+  - venda
+  - vendas
+status: draft---
+
 
 # Proposta
 

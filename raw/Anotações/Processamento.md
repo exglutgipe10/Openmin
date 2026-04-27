@@ -2,11 +2,11 @@
 criado: 2025-04-14T11:49:33-03:00
 atualizado: 2025-04-14T12:14:07-03:00
 tags:
-  - IA
-  - ComfyUI
+  - comfyui
+  - ia
 Atualizado: 2025-04-14T12:14
-Criado: 2025-04-14T11:49:33-03:00
----
+Criado: 2025-04-14T11:49:33-03:00---
+
 ![[Pasted image 20250414114935.png]]
 
 ## Node FluxGuidance

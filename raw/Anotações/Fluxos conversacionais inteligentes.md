@@ -1,14 +1,14 @@
 ---
 tags:
+  - aprofundamento
+  - automacao
   - conceito
-  - Automação
-  - Workflow
-  - Aprofundamento
+  - workflow
 criado: 2025-04-29T13:01:39-03:00
 atualizado: 2025-05-14T17:30:48-03:00
 Atualizado: 2025-05-14T17:30
-Criado: 2025-04-29T13:01:39-03:00
----
+Criado: 2025-04-29T13:01:39-03:00---
+
 ## 🤔 O que é?
 
 São **estruturas de diálogo planejadas** para que bots ou assistentes virtuais **conduzam conversas de forma natural, eficiente e personalizada** com os usuários.

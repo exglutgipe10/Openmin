@@ -1,13 +1,13 @@
 ---
 tags:
+  - aprofundamento
   - conceito
-  - vendas
-  - Aprofundamento
+  - venda
 criado: 2025-04-26T00:19:39-03:00
 atualizado: 2025-04-29T14:22:43-03:00
 Atualizado: 2025-04-29T14:22
-Criado: 2025-04-26T00:19:39-03:00
----
+Criado: 2025-04-26T00:19:39-03:00---
+
 O **Processo Comercial Consultivo** é uma abordagem de vendas onde o vendedor atua mais como um **consultor especialista** do que como um simples tirador de pedidos. O foco principal não é empurrar um produto ou serviço, mas sim **entender profundamente as necessidades, desafios e objetivos do cliente** para, então, co-criar ou recomendar a melhor solução possível.
 
 Pense na diferença entre:

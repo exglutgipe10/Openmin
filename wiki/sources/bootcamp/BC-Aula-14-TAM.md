@@ -9,9 +9,15 @@ author: "Growth Advisor"
 date_published: 2025-05-18
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, mercado, tam, escalabilidade, produto]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo2
+  - escala
+  - mercado
+  - produto
+  - tam
+status: draft---
+
 
 # BC - Aula 14 — Total Addressable Market (TAM)
 

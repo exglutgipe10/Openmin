@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Exercício
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:21
----
+Atualizado: 2025-06-16T13:21---
+
 
 ---
 Ótimo! Vamos aplicar os 8 pilares de um produto/modelo de negócio perfeito (baseados nos seus arquivos) para criar uma oferta irresistível e de alto valor para uma barbearia. Chamaremos nossa barbearia fictícia de **"Barbearia Winchester"** para facilitar.

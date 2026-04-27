@@ -4,9 +4,16 @@ title: "Gestão de Alta Performance — Andrew S. Grove"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [gestão, liderança, performance, andrew-grove, intel, equipe, motivação]
-status: draft
----
+tags:
+  - andrew-grove
+  - equipe
+  - gestao
+  - intel
+  - lideranca
+  - motivacao
+  - performance
+status: draft---
+
 
 # Gestão de Alta Performance — Andrew S. Grove
 

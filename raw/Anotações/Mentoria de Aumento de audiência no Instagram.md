@@ -1,13 +1,12 @@
 ---
 tags:
-  - Resumo
-  - Tráfego
-  - Instagram
+  - instagram
+  - trafego
 criado: 2024-10-02T19:48:37-03:00
 atualizado: 2025-04-29T12:12:19-03:00
 Atualizado: 2025-04-29T12:13
-Criado: 2024-10-02T19:48:37-03:00
----
+Criado: 2024-10-02T19:48:37-03:00---
+
 
 ## Conexões
 

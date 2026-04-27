@@ -1,13 +1,13 @@
 ---
 tags:
-  - vendas
-  - Objeções
+  - objecoes
+  - venda
 Curso: ACE - Acelerador de
 Módulo: 
 Categoria: 
 Criado: 2025-06-15
-Atualizado: 2025-06-20T22:43
----
+Atualizado: 2025-06-20T22:43---
+
 
 ---
 

@@ -5,9 +5,15 @@ aliases: [proposta comercial, proposta de serviços, proposta de valor B2B, comm
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [proposta-comercial, vendas B2B, comercial, proposta de serviços, orçamento, fechamento]
-status: draft
----
+tags:
+  - fechamento
+  - orcamento
+  - proposta-comercial
+  - proposta-de-servicos
+  - vendas
+  - vendas-b2b
+status: draft---
+
 
 # Proposta Comercial
 

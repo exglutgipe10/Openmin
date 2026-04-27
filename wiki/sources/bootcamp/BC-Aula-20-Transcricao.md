@@ -9,9 +9,16 @@ author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, copywriting, oferta-produtos, diferenciação, muro-concorrentes, incopiavel]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo2
+  - copywriting
+  - diferenciacao
+  - incopiavel
+  - muro-concorrentes
+  - oferta-produtos
+status: draft---
+
 
 # Transcrição - BC - Aula 20 — Criando um Muro para os Concorrentes
 

@@ -5,9 +5,13 @@ aliases: [positioning, diferenciação, USP]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 94
-tags: [posicionamento, diferenciação, marca, USP]
-status: stub
----
+tags:
+  - diferenciacao
+  - marca
+  - posicionamento
+  - usp
+status: stub---
+
 
 ## Resumo
 

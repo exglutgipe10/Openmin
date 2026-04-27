@@ -9,9 +9,15 @@ author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo1, pre-venda, bant, qualificacao, leads]
-status: draft
----
+tags:
+  - bant
+  - bootcamp
+  - ciclo1
+  - lead
+  - pre-venda
+  - qualificacao
+status: draft---
+
 
 # BC - Aula 08 — Pré-venda (BANT)
 

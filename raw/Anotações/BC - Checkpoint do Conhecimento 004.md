@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Atualizado: 2026-04-27
 Criado: 2025-04-26T00:28:34-03:00
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
-Categoria: Checkpoint
----
+Categoria: Checkpoint---
+
 ## Checkpoint de Conhecimento 004: Classificação dos Negócios pela Complexidade do Funil
 
 ## 🧠 Perguntas de Profundidade

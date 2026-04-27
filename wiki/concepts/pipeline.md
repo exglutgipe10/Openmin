@@ -4,9 +4,15 @@ title: "Pipeline"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [pipeline, vendas, gestao, oportunidades, etapas, crm]
-status: draft
----
+tags:
+  - crm
+  - etapas
+  - gestao
+  - oportunidades
+  - pipeline
+  - venda
+status: draft---
+
 
 # Pipeline
 

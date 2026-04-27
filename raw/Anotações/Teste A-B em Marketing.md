@@ -2,11 +2,11 @@
 tags:
   - conceito
   - marketing
-  - Tráfego
+  - trafego
 Categoria: Conceito
 Criado: 2025-05-20
-Atualizado: 2025-05-20T17:38
----
+Atualizado: 2025-05-20T17:38---
+
 
 ## Conexões
 

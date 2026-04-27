@@ -1,8 +1,11 @@
 ---
 tipo: conceito
 criado: 2025-05-15
-tags: [copywriting, oferta, persuasão, produto]
----
+tags:
+  - copywriting
+  - persuasao
+  - produto---
+
 
 # Equação de Persuasão PIRE (Bencivenga)
 

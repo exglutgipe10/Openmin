@@ -4,9 +4,17 @@ title: "CRM — Customer Relationship Management"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [crm, cliente, relacionamento, gestão, vendas, automacao, hub, pipeline]
-status: draft
----
+tags:
+  - automacao
+  - cliente
+  - crm
+  - gestao
+  - hub
+  - pipeline
+  - relacionamento
+  - venda
+status: draft---
+
 
 # CRM — Customer Relationship Management
 

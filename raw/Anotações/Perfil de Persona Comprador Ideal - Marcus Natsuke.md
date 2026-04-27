@@ -1,12 +1,12 @@
 ---
 tags:
-  - Persona
-  - Aprofundamento
+  - aprofundamento
+  - persona
 criado: 2025-05-07T12:27:21-03:00
 atualizado: 2025-05-07T21:32:26-03:00
 Atualizado: 2025-05-07T21:32
-Criado: 2025-05-07T12:27:21-03:00
----
+Criado: 2025-05-07T12:27:21-03:00---
+
 #### **1. Perfil Geral & Contexto Financeiro**
 
 - **Nome:** Marcus Natsuke

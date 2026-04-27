@@ -1,15 +1,15 @@
 ---
 tags:
-  - Aprofundamento
-  - Growth-Advisor
-  - Ciclo1
-  - Agência
+  - agencia
+  - aprofundamento
+  - ciclo1
+  - growth-advisor
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Estudo
 Criado: 2025-05-15T19:52:53-03:00
-Atualizado: 2025-06-16T13:33
----
+Atualizado: 2025-06-16T13:33---
+
 O conhecimento prático de negócios é absolutamente fundamental para um growth advisor e representa o principal diferencial entre um mero executor de marketing digital e um verdadeiro parceiro estratégico de crescimento. Sem ele, o profissional corre o risco de operar em um vácuo, aplicando técnicas de marketing que, embora tecnicamente corretas, podem não gerar os resultados reais que o cliente – um empresário – de fato necessita.
 
 Veja por que esse conhecimento é crucial e como ele influencia a capacidade de gerar resultados:

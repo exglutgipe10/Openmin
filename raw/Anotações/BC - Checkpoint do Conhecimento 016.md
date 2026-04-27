@@ -1,15 +1,15 @@
 ---
 tags:
-  - Copywriting
-  - Oferta
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
+  - copywriting
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Checkpoint
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
----
+Atualizado: 2025-06-16T13:26---
+
 
 ---
 # ✅Checkpoint de Conhecimento 016: Produtos Quentes no Mercado

@@ -1,12 +1,12 @@
 ---
 tags:
-  - Growth-Advisor
+  - growth-advisor
 Curso: Manual do Marketing
 Módulo:
 Categoria: Livro
 Criado: 2025-08-15
-Atualizado: 2026-04-27T07:50
----
+Atualizado: 2026-04-27T07:50---
+
 
 ## Conexões
 

@@ -1,12 +1,12 @@
 ---
 tags:
-  - Neuromarketing
   - marketing
-  - vendas
+  - neuromarketing
+  - venda
 Categoria: História
 Criado: 2025-05-21
-Atualizado: 2025-05-21T16:59
----
+Atualizado: 2025-05-21T16:59---
+
 
 ---
 ## Página 1 – O Encontro no Café

@@ -1,11 +1,11 @@
 ---
 tags:
-  - vendas
+  - venda
 Curso: Bootcamp - Growth Advisor
 Categoria: Workshop
 Criado: 2025-06-14
-Atualizado: 2025-06-20T19:41
----
+Atualizado: 2025-06-20T19:41---
+
 
 ---
 ## Teoria dos Artefatos em Vendas.

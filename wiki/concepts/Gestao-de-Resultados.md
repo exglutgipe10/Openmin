@@ -1,8 +1,12 @@
 ---
 tipo: conceito
 criado: 2025-05-15
-tags: [gestão, resultados, cliente-ideal, first-value]
----
+tags:
+  - first-value
+  - gestao
+  - icp
+  - resultados---
+
 
 # Gestão de Resultados e Equação do Projeto de Alto Valor
 

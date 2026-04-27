@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 **Dia 14: Semelhante ao Ciclo 1.**
 

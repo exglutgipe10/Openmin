@@ -5,9 +5,12 @@ aliases: [copywriting, texto persuasivo]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 88
-tags: [copy, copywriting, persuasão, texto]
-status: stub
----
+tags:
+  - copywriting
+  - persuasao
+  - texto
+status: stub---
+
 
 ## Resumo
 

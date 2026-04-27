@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:21
----
+Atualizado: 2025-06-16T13:21---
+
 
 ---
 ## 🧠 Ideia Central

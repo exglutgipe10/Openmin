@@ -4,9 +4,13 @@ title: "KPIs"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [kpis, metricas, indicadores, performance, negocio]
-status: draft
----
+tags:
+  - indicadores
+  - metricas
+  - negocio
+  - performance
+status: draft---
+
 
 # KPIs
 

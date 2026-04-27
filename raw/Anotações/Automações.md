@@ -1,13 +1,13 @@
 ---
 tags:
-  - Automação
+  - automacao
   - conceito
-  - Funil-de-vendas
+  - funil
 criado: 2025-05-03T12:13:15-03:00
 atualizado: 2025-05-14T17:30:59-03:00
 Atualizado: 2026-04-27
-Criado: 2025-05-03T12:13:15-03:00
----
+Criado: 2025-05-03T12:13:15-03:00---
+
 ## 🤔 O que é?
 
 São processos realizados por sistemas ou softwares sem intervenção humana, com o objetivo de economizar tempo, evitar erros e tornar rotinas mais eficientes.

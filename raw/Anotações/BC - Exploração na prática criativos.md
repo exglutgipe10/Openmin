@@ -1,12 +1,12 @@
 ---
 tags:
-  - Agência
+  - agencia
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Estudo
 Criado: 2025-05-20
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ![[Exploração na prática criativos 1.ts]]
 

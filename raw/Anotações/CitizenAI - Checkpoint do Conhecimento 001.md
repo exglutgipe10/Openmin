@@ -1,10 +1,10 @@
 ---
 tags:
-  - Automação
-  - IA
+  - automacao
+  - ia
 Atualizado: 2025-05-19T00:43
-Criado: 2025-04-29T02:09:38-03:00
----
+Criado: 2025-04-29T02:09:38-03:00---
+
 ## ✅Checkpoint de Conhecimento 001: Introdução ao Projeto CitizenAI
 
 > [!Perguntas]

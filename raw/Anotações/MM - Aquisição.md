@@ -1,12 +1,12 @@
 ---
 tags:
-  - vendas
+  - venda
 Curso: Manual do Marketing
 Módulo: Aquisição
 Categoria: Livro
 Criado: 2025-08-14
-Atualizado: 2025-08-14T06:42
----
+Atualizado: 2025-08-14T06:42---
+
 
 ## Conexões
 

@@ -1,13 +1,12 @@
 ---
 tags:
-  - vendas
-  - Estudo
-  - Aprofundamento
+  - aprofundamento
+  - venda
 criado: 2025-05-14T17:56:54-03:00
 atualizado: 2025-05-14T17:58:02-03:00
 Atualizado: 2025-05-14T17:58
-Criado: 2025-05-14T17:56:54-03:00
----
+Criado: 2025-05-14T17:56:54-03:00---
+
 
 ## Conexões
 

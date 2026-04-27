@@ -1,12 +1,12 @@
 ---
 tags:
-  - Sinergia
-  - introdução
+  - introducao
+  - sinergia
 criado: 2025-05-02T15:02:01-03:00
 atualizado: 2025-05-02T15:16:10-03:00
 Atualizado: 2025-05-02T15:16
-Criado: 2025-05-02T15:02:01-03:00
----
+Criado: 2025-05-02T15:02:01-03:00---
+
 A aula destaca que estamos vivendo um momento sem precedentes para geração de riqueza na era da informação. O instrutor enfatiza que poucas pessoas realmente entendem o tamanho dessa oportunidade.
 
 Pontos principais:

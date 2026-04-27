@@ -2,14 +2,14 @@
 tipo: blackbook
 criado: 2026-04-14
 tags:
-  - blackbook
-  - oferta
   - 100milhao
-  - Alex-Hormozi
-  - vendas
+  - alex-hormozi
+  - blackbook
+  - produto
+  - venda
 source: C:/Users/cloud/Downloads/Will/Blackbook/pdfcoffee.com_oferta-de-100m-3-pdf-free.pdf
-nota: 153 páginas — PDF completo extraído para /tmp/bb8_100m.txt
----
+nota: 153 páginas — PDF completo extraído para /tmp/bb8_100m.txt---
+
 # Oferta de 100 Milhão — Alex Hormozi (bb-8)
 
 

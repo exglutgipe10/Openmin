@@ -5,9 +5,15 @@ aliases: [objecao, objeccao, handle objection, objection-handling]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [objecao, vendas, fechamento, negociacao, handle, resposta]
-status: draft
----
+tags:
+  - fechamento
+  - handle
+  - negociacao
+  - objecao
+  - resposta
+  - venda
+status: draft---
+
 
 # Objeção
 

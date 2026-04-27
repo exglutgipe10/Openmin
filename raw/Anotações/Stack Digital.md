@@ -3,11 +3,11 @@ criado: 2025-05-14T14:42:10-03:00
 atualizado: 2026-04-27
 tags:
   - conceito
-  - Ferramentas
+  - ferramentas
   - marketing
 Atualizado: 2026-04-27
-Criado: 2025-05-14T14:42:10-03:00
----
+Criado: 2025-05-14T14:42:10-03:00---
+
 ## 🤔 O que é?
 
 É o **conjunto de ferramentas** escolhidas estrategicamente para atender às necessidades de marketing, vendas e operação de um projeto. Não é sobre “ter todas”, mas sim **saber quais usar e por quê**.

@@ -1,10 +1,10 @@
 ---
 tags:
+  - persona
   - prompt
-  - Persona
 Atualizado: 2024-12-12T18:24
-Criado: 2024-12-12T18:18:02-03:00
----
+Criado: 2024-12-12T18:18:02-03:00---
+
 você é um especialista em Marketing e psicologia de mercado com experiência de 30 anos e tem atenção meticulosa aos detalhes de cada pessoa que quer também trabalhar com isso de forma definitiva a atrair resultados. Quero que você crie um perfil de persona comprador ideal para um produto de Renda extra e ganhar dinheiro. Quero que você descreva o perfil de uma persona e inclua as maiores dores, transformações desejadas e possíveis objeções de compras. Inclua dados demográficos, psicográficos, principais desafios, valores e motivações da persona. Você precisa encontrar os principais impulsionadores emocionais. Dê um nome real a persona para que seja fácil nos referirmos a ela daqui para frente. Separe cada lista e item principal destacado com "###" na frente
 
 ---

@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Checkpoint
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:21
----
+Atualizado: 2025-06-16T13:21---
+
 
 ---
 # ✅Checkpoint de Conhecimento 022: Etapas do Contrato de R$ 3.000

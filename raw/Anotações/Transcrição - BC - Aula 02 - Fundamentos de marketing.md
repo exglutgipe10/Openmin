@@ -1,15 +1,15 @@
 ---
 tags:
+  - agencia
+  - ciclo1
+  - jornada
   - marketing
-  - Jornada-Cliente
-  - Ciclo1
-  - Agência
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 criado: 2025-05-16
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ## Notas Relacionadas
 [[BC - Aula 02 - Fundamentos de marketing]]

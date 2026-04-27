@@ -1,12 +1,12 @@
 ---
 tags:
   - conceito
-  - Neuromarketing
+  - neuromarketing
 criado: 2025-05-14T17:25:16-03:00
 atualizado: 2025-05-14T17:29:09-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-05-14T17:25:16-03:00
----
+Criado: 2025-05-14T17:25:16-03:00---
+
 ## 🤔 O que é?
 
 É a **opinião subjetiva** do cliente sobre o quanto algo **vale a pena** — ou seja, se o que ele está recebendo **justifica o que está pagando**.

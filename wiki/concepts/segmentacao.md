@@ -4,9 +4,14 @@ title: "Segmentação"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [segmentacao, audiencia, marketing, personalizacao, leads]
-status: draft
----
+tags:
+  - audiencia
+  - lead
+  - marketing
+  - personalizacao
+  - segmentacao
+status: draft---
+
 
 # Segmentação
 

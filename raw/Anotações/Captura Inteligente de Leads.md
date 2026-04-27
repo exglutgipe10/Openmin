@@ -1,14 +1,14 @@
 ---
 tags:
+  - aprofundamento
   - conceito
-  - vendas
-  - Relacionamento
-  - Aprofundamento
+  - relacionamento
+  - venda
 criado: 2025-04-29T14:11:29-03:00
 atualizado: 2025-05-14T17:30:48-03:00
 Atualizado: 2026-04-27T17:30
-Criado: 2025-04-29T14:11:29-03:00
----
+Criado: 2025-04-29T14:11:29-03:00---
+
 ## 🤔 O que é?
 
 É o processo de **identificar e coletar informações de potenciais clientes (leads)** de forma **automatizada, estratégica e personalizada**, geralmente durante interações digitais.

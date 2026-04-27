@@ -5,9 +5,15 @@ aliases: [followup, follow-up, pos-venda, reengajamento, revitalizacao, follow u
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [follow-up, retencao, vendas, pos-venda, reengajamento, nurturing]
-status: draft
----
+tags:
+  - follow-up
+  - nurturing
+  - pos-venda
+  - reengajamento
+  - retencao
+  - venda
+status: draft---
+
 
 # Follow-up
 

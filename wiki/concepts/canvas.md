@@ -5,9 +5,15 @@ aliases: [canvas, business model canvas, canvas de negócio, modelo canvas]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [canvas, business-model-canvas, modelo de negócio, planejamento, estratégia, Lean Canvas]
-status: draft
----
+tags:
+  - business-model-canvas
+  - canvas
+  - estrategia
+  - lean-canvas
+  - modelo-de-negocio
+  - planejamento
+status: draft---
+
 
 # Canvas
 

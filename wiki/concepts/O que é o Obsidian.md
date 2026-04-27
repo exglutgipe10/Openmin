@@ -1,11 +1,11 @@
 ---
 tags:
-  - Obsidian
+  - obsidian
 criado: 2025-04-20T09:11:31-03:00
 atualizado: 2025-04-20T09:12:50-03:00
 Atualizado: 2025-04-20T09:12
-Criado: 2025-04-20T09:11:31-03:00
----
+Criado: 2025-04-20T09:11:31-03:00---
+
 # Introdução
 
 - O vídeo aborda o problema de se sentir sobrecarregado com a quantidade de informações que temos acesso atualmente.

@@ -1,13 +1,12 @@
 ---
 tags:
-  - Resumo
-  - Lives
-  - Agência
+  - agencia
+  - lives
 criado: 2025-05-10T00:30:27-03:00
 atualizado: 2025-05-14T15:48:24-03:00
 Atualizado: 2025-06-16T13:34
-Criado: 2025-05-10T00:30:27-03:00
----
+Criado: 2025-05-10T00:30:27-03:00---
+
 [[BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
 
 ## Resumos de Alta Densidade: Live #79

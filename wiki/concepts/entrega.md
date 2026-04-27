@@ -4,9 +4,15 @@ title: "Entrega"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 5
-tags: [entrega, handoff, cliente, satisfacao, wrapper, suporte]
-status: stable
----
+tags:
+  - atendimento
+  - cliente
+  - entrega
+  - handoff
+  - satisfacao
+  - wrapper
+status: stable---
+
 
 # Entrega
 

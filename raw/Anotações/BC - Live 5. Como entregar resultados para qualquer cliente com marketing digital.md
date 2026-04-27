@@ -1,18 +1,18 @@
 ---
 tags:
+  - agencia
+  - ciclo1
+  - jornada
+  - lives
   - marketing
-  - vendas
-  - Lives
-  - Jornada-Cliente
-  - Ciclo1
-  - Agência
+  - venda
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2024-09-25T15:19:46-03:00
 Atualizado: 2026-04-27
-
 ---
+
 
 ## Conexões
 

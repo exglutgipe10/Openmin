@@ -1,13 +1,13 @@
 ---
 tags:
-  - Persona
-  - Noticias
+  - noticias
+  - persona
 title: Banco de Dados de Noticias
 criado: 2024-09-23T15:56:03-03:00
 atualizado: 2024-09-23T16:41:24-03:00
 Atualizado: 2024-09-23T16:41
-Criado: 2024-09-23T15:56:03-03:00
----
+Criado: 2024-09-23T15:56:03-03:00---
+
 Algumas das coisas mais marcantes que aconteceram nos últimos anos para que haja um complemento sobre noticias, comerciais , cultura e entre outras coisas que puderam influenciar a [[Persona]] 
 
 

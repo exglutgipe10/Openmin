@@ -1,16 +1,16 @@
 ---
 tags:
+  - agencia
+  - ciclo1
+  - jornada
   - marketing
-  - Jornada-Cliente
-  - Ciclo1
-  - Transcrição
-  - Agência
+  - transcricao
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2024-03-18T20:59:15-03:00
-Atualizado: 2025-06-16T13:21
----
+Atualizado: 2025-06-16T13:21---
+
 
 >[[Resumo BC - Live 4]]
 >[[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]] — ✅ criado

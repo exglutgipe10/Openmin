@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Gestão
+  - agencia
+  - gestao
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-06-16
-Atualizado: 2025-06-16T16:23
----
+Atualizado: 2025-06-16T16:23---
+
 >[[Resumo BC - Live 98]]
 >[[BC - Checkpoint do Conhecimento 032]] 
 

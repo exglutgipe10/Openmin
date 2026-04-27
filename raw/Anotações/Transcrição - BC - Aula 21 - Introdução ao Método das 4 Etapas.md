@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Transcrição
 Criado: 2025-05-20
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## Notas Relacionadas

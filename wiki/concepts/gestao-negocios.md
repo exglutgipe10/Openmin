@@ -5,9 +5,12 @@ aliases: [gestao-negocios, gestao-empresarial, business-management, administraca
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [gestao, negocios, administracao, gestao-operacional]
-status: stub
----
+tags:
+  - gestao
+  - gestao-operacional
+  - negocios
+status: stub---
+
 
 ## Resumo
 

@@ -1,15 +1,15 @@
 ---
 tags:
-  - Princípios
-  - Planejamento
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
+  - planejamento
+  - principios
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
 Criado: 2025-05-15T13:19:47-03:00
-Atualizado: 2025-06-16T13:31
----
+Atualizado: 2025-06-16T13:31---
+
 # ✅Checkpoint de Conhecimento 012: O plano existe para ser quebrado
 
 > [!Perguntas]

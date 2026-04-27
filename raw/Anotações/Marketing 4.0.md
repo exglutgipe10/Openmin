@@ -1,12 +1,12 @@
 ---
 tags:
-  - "#livro"
+  - #livro
 criado: 2024-03-18T18:08:05-03:00
 atualizado: 2025-04-26T09:47:58-03:00
 author: Philip Kotler
 Atualizado: 2025-04-26T09:47
-Criado: 2024-10-14T18:22:12-03:00
----
+Criado: 2024-10-14T18:22:12-03:00---
+
 ![](https://t8426834.p.clickup-attachments.com/t8426834/a2a3c4e7-1a35-49e3-9a38-28c72a0b1e29/marketing-4-0-9.jpg)
 
 

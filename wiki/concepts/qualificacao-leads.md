@@ -6,9 +6,13 @@ date_created: 2026-04-27
 date_updated: 2026-04-27
 Atualizado: 2026-04-27
 source_count: 37
-tags: [leads, qualificacao, vendas, funil]
-status: stub
----
+tags:
+  - funil
+  - lead
+  - qualificacao
+  - venda
+status: stub---
+
 
 ## Resumo
 

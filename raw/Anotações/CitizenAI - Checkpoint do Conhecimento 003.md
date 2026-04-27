@@ -1,12 +1,12 @@
 ---
 tags:
-  - IA
-  - Ferramentas
-  - Automação
+  - automacao
+  - ferramentas
+  - ia
 criado: 2025-04-29T10:10:18-03:00
 Atualizado: 2025-05-19T00:43
-Criado: 2025-04-29T10:10:18-03:00
----
+Criado: 2025-04-29T10:10:18-03:00---
+
 ## ✅ Checkpoint de Conhecimento 003: Ferramentas do Bot
 
 > [!Perguntas]

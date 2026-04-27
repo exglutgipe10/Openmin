@@ -1,13 +1,13 @@
 ---
 tags:
+  - aprofundamento
   - conceito
-  - vendas
-  - Aprofundamento
+  - venda
 criado: 2025-04-26T00:44:26-03:00
 atualizado: 2025-04-29T14:22:26-03:00
 Atualizado: 2026-04-27
-Criado: 2025-04-26T00:44:26-03:00
----
+Criado: 2025-04-26T00:44:26-03:00---
+
 A **abordagem consultiva em vendas** é uma metodologia onde o vendedor atua primariamente como um **consultor** para o potencial cliente. Em vez de focar em empurrar um produto ou serviço específico desde o início, o vendedor consultivo concentra-se em:
 
 1.  **Entender Profundamente:** Fazer perguntas abertas e ouvir atentamente para diagnosticar as necessidades, desafios, dores e objetivos do cliente. É uma fase de investigação.

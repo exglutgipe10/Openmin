@@ -1,15 +1,15 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
-  - Produto
-  - Margem
+  - agencia
+  - ciclo2
+  - margem
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Checkpoint
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
----
+Atualizado: 2025-06-16T13:26---
+
 
 ---
 # ✅Checkpoint de Conhecimento 018: Potencial de Recorrência Estratégica

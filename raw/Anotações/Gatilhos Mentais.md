@@ -1,12 +1,12 @@
 ---
 tags:
-  - Gatilho
-  - Persuasão
-  - Neuromarketing
-  - Copywriting
+  - copywriting
+  - gatilho
+  - neuromarketing
+  - persuasao
 Atualizado: 2026-04-27
-Criado: 2025-05-03T12:08:27-03:00
----
+Criado: 2025-05-03T12:08:27-03:00---
+
 ## 🤔 O que é?
 
 São estímulos psicológicos que influenciam nossas decisões automaticamente, sem que a gente pense muito. Usados no marketing para guiar comportamentos e acelerar escolhas.

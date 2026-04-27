@@ -5,9 +5,16 @@ aliases: [página de captura, página de venda, página de conversão, landing]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [landing-page, página de venda, conversão, funil, copywriting, design, tráfego]
-status: draft
----
+tags:
+  - conversao
+  - copywriting
+  - design
+  - funil
+  - landing-page
+  - pagina-de-venda
+  - trafego
+status: draft---
+
 
 # Landing Page
 

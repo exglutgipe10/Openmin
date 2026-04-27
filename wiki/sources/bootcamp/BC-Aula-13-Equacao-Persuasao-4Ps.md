@@ -9,9 +9,15 @@ author: "Growth Advisor"
 date_published: 2025-05-18
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, copywriting, persuasao, 4ps, oferta]
-status: draft
----
+tags:
+  - 4ps
+  - bootcamp
+  - ciclo2
+  - copywriting
+  - persuasao
+  - produto
+status: draft---
+
 
 # BC - Aula 13 — A Equação de Persuasão e os 4Ps de Copywriting
 

@@ -4,9 +4,15 @@ title: "Prova Social"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [prova-social, gatilho, psicologia, vendas, neuromarketing, confiança]
-status: draft
----
+tags:
+  - confianca
+  - gatilho
+  - neuromarketing
+  - prova-social
+  - psicologia
+  - venda
+status: draft---
+
 
 # Prova Social
 

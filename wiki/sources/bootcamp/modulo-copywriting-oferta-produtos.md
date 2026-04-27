@@ -4,10 +4,15 @@ title: "Módulo - Copywriting, Oferta e Produtos"
 date_created: 2024-10-14
 date_updated: 2026-04-27
 source_count: 5
-tags: [bootcamp, modulo, copywriting, oferta, produtos]
+tags:
+  - bootcamp
+  - copywriting
+  - modulo
+  - produto
+  - produtos
 status: draft
-source_file: raw/Anotações/Módulo - Copywriting, Oferta e Produtos.md
----
+source_file: raw/Anotações/Módulo - Copywriting, Oferta e Produtos.md---
+
 
 # Módulo - Copywriting, Oferta e Produtos
 

@@ -1,13 +1,13 @@
 ---
 tags:
+  - conhecimento
+  - pareto
   - prompt
-  - Pareto
-  - Conhecimento
 criado: 2025-05-02T17:27:40-03:00
 atualizado: 2025-05-14T17:29:16-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-05-02T17:27:40-03:00
----
+Criado: 2025-05-02T17:27:40-03:00---
+
 
 ## Proposito
 

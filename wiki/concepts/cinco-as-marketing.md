@@ -4,9 +4,14 @@ title: "5 A's do Marketing — Kotler"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 2
-tags: [marketing, jornada-do-consumidor, kotler, vendas, funil]
-status: draft
----
+tags:
+  - funil
+  - jornada
+  - kotler
+  - marketing
+  - venda
+status: draft---
+
 
 # 5 A's do Marketing — Kotler
 

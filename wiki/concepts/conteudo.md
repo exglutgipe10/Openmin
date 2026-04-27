@@ -5,9 +5,13 @@ aliases: [content marketing, marketing de conteúdo]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 156
-tags: [conteudo, marketing, educação, blog]
-status: stub
----
+tags:
+  - blog
+  - conteudo
+  - educacao
+  - marketing
+status: stub---
+
 
 ## Resumo
 

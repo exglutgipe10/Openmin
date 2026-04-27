@@ -1,12 +1,12 @@
 ---
 tags:
-  - Ciclo2
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 **Dia 10: Fluxo de Atendimento.**  
 Até aqui, por mais capaz que você seja, ainda existe um problema: teu trabalho ainda é subjetivo para o cliente. Ele não entende com clareza o que tu realmente faz, não tem o hábito de contratar alguém para uma posição estratégica. É por isso que desenvolvemos nosso fluxo de atendimento. Tua missão aqui é entender como tornar teu trabalho claro para o cliente, aumentando a percepção de valor e garantindo a retenção do contrato por anos.

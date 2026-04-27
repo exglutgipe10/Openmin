@@ -1,9 +1,13 @@
 ---
 tipo: conceito
 criado: 2026-04-15
-tags: [growth-advisor, metodo, vendas, fluxo]
-links: [[Bootcamp-Rugido-Ciclos], [Sistema-Vendas-Modular], [BlackBook-Vendas-e-Prospeccao]]
----
+tags:
+  - fluxo
+  - growth-advisor
+  - metodo
+  - venda
+links: [[Bootcamp-Rugido-Ciclos], [Sistema-Vendas-Modular], [BlackBook-Vendas-e-Prospeccao]]---
+
 
 # Método de 4 Etapas para Vender pela Internet
 

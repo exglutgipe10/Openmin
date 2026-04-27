@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 **Dia 12: Módulo Integração do Cliente - A Reunião Mais Importante do Projeto.**  
 Não vou nem te falar muito sobre este módulo, mas tu vais entender por que é a reunião mais importante. No módulo da Caixa Preta, tu vais passar por todas as etapas do projeto. Vais entender que um dos primeiros passos após a assinatura do contrato é a Reunião de Integração. Só que aqui, no módulo da Caixa Preta, não entro em detalhes sobre ela, porque ela, por si só, dá um módulo tão grande quanto. É um módulo complexo, com aulas densas sobre relacionamento com os envolvidos no projeto (vendedores, time comercial do cliente).

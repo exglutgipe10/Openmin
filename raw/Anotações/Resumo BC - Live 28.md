@@ -1,16 +1,16 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
+  - agencia
+  - ciclo2
   - marketing
-  - vendas
-  - Repertório
+  - repertorio
+  - venda
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-05-28
-Atualizado: 2025-06-16T13:18
----
+Atualizado: 2025-06-16T13:18---
+
 
 ---
 ## 🤔 O que é Repertório?

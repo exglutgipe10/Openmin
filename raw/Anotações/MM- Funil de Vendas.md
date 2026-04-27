@@ -1,12 +1,12 @@
 ---
 tags:
-  - Funil-de-vendas
+  - funil
 Curso: Manual do Marketing
 Módulo: Funil de Vendas
 Categoria: Live
 Criado: 2025-08-11
-Atualizado: 2025-08-11T07:17
----
+Atualizado: 2025-08-11T07:17---
+
 
 ## Conexões
 

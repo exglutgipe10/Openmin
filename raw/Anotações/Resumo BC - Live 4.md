@@ -1,14 +1,13 @@
 ---
 tags:
-  - Resumo
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-05-14T15:40:07-03:00
-Atualizado: 2025-06-16T13:21
----
+Atualizado: 2025-06-16T13:21---
+
 ## 💡 Explicação Simplificada
 
 A **Jornada do Consumidor** é o **caminho** que uma pessoa percorre desde o momento que descobre uma marca até o momento em que ela se torna uma defensora dela.  

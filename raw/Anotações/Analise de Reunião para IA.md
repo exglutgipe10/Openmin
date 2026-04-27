@@ -1,13 +1,13 @@
 ---
 tags:
-  - IA
-  - vendas
+  - ia
+  - venda
 Curso: Sinergia
 Módulo:
 Categoria: Workshop
 Criado: 2025-09-28
-Atualizado: 2025-11-04T00:53
----
+Atualizado: 2025-11-04T00:53---
+
 
 ---
 "Muito prazer falar contigo, meu nome é Willian , Sou formado em Gestão de Jornada de compras e já criei fluxos comerciais pra algumas empresas, eu crio e otimizo os fluxos para vários seguimentos, Academias, Petshops, restaurantes e Agencia de viagens"

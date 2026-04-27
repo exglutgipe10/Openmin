@@ -5,9 +5,15 @@ aliases: [negociacao, negociacao commercial, bargain, deal-making]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [negociacao, vendas, fechamento, proposta, objection-handling, pricing]
-status: draft
----
+tags:
+  - fechamento
+  - negociacao
+  - objection-handling
+  - pricing
+  - proposta
+  - venda
+status: draft---
+
 
 # Negociação
 

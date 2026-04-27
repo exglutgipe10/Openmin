@@ -1,13 +1,13 @@
 ---
 tags:
-  - IA
-  - CitizenBot
-  - Ferramentas
+  - citizenbot
+  - ferramentas
+  - ia
 criado: 2025-04-29T09:35:46-03:00
 atualizado: 2025-05-14T17:30:47-03:00
 Atualizado: 2025-05-14T17:30
-Criado: 2025-04-29T09:35:46-03:00
----
+Criado: 2025-04-29T09:35:46-03:00---
+
 ## 💡 Explicação Simplificada
 
 Nesta aula, aprendemos **quais são as ferramentas essenciais** para montar o bot inteligente do projeto. Apesar da lista parecer longa, todas foram escolhidas por serem **fáceis de usar, baratas (ou gratuitas)** e integráveis via **fluxos visuais (no-code/low-code)**.

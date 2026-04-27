@@ -5,9 +5,15 @@ aliases: [confianca, trust, confiabilidade, trustworthiness, trusted advisor]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [confianca, trust, vendas, relacao, trusted advisor, credibility]
-status: draft
----
+tags:
+  - confianca
+  - credibility
+  - relacionamento
+  - trust
+  - trusted-advisor
+  - venda
+status: draft---
+
 
 # Confiança
 

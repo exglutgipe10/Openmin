@@ -4,9 +4,14 @@ title: "Processo Comercial Consultivo"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [vendas, consultivo, diagnostico, escuta-ativa, relacao-cliente]
-status: stable
----
+tags:
+  - consultivo
+  - diagnostico
+  - escuta-ativa
+  - relacao-cliente
+  - venda
+status: stable---
+
 
 # Processo Comercial Consultivo
 

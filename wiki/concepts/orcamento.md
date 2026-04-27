@@ -5,9 +5,16 @@ aliases: [orcamento, budget, orçamento de projeto, gestão financeira, estimati
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 3
-tags: [orcamento, orçamento de projeto, gestão financeira, precificação, custos, projeto, planejamento]
-status: draft
----
+tags:
+  - custos
+  - gestao-financeira
+  - orcamento
+  - orcamento-de-projeto
+  - planejamento
+  - precificacao
+  - projeto
+status: draft---
+
 
 # Orçamento
 

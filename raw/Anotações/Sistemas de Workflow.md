@@ -1,13 +1,13 @@
 ---
 tags:
+  - automacao
   - conceito
-  - Automação
-  - Ferramentas
+  - ferramentas
 criado: 2025-05-03T12:14:35-03:00
 atualizado: 2025-05-14T17:30:43-03:00
 Atualizado: 2025-05-14T17:30
-Criado: 2025-05-03T12:14:35-03:00
----
+Criado: 2025-05-03T12:14:35-03:00---
+
 ## 🤔 O que é?
 
 São estruturas organizadas que definem **como uma tarefa passa por diferentes etapas** e pessoas até ser concluída, com o objetivo de garantir fluidez, clareza e eficiência.

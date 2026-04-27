@@ -1,11 +1,11 @@
 ---
 tags:
-  - Obsidian
+  - obsidian
 criado: 2024-10-03T12:16:30-03:00
 atualizado: 2025-04-20T09:21:23-03:00
 Atualizado: 2025-04-20T09:21
-Criado: 2024-10-03T12:16:30-03:00
----
+Criado: 2024-10-03T12:16:30-03:00---
+
 # Guia Completo para Começar com o Obsidian
 ## Introdução
 

@@ -1,15 +1,15 @@
 ---
 tags:
-  - Gatilho
-  - Node
-  - Automação
-  - Workflow
-  - Aprofundamento
+  - aprofundamento
+  - automacao
+  - gatilho
+  - node
+  - workflow
 criado: 2025-04-29T10:42:53-03:00
 atualizado: 2025-04-29T14:21:40-03:00
 Atualizado: 2025-04-29T14:21
-Criado: 2025-04-29T10:42:53-03:00
----
+Criado: 2025-04-29T10:42:53-03:00---
+
 ## 💡 Explicação Simplificada
 
 **Automação** é o processo de fazer tarefas repetitivas acontecerem **sem intervenção humana**.  

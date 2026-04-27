@@ -1,13 +1,12 @@
 ---
 tags:
-  - Importante
-  - Programação
-  - Aprofundamento
+  - aprofundamento
+  - programacao
 criado: 2025-04-29T11:41:26-03:00
 atualizado: 2025-05-14T17:29:30-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T11:41:26-03:00
----
+Criado: 2025-04-29T11:41:26-03:00---
+
 ## 🤔 O que é?
 
 São sistemas computacionais inspirados no cérebro humano que **aprendem a reconhecer padrões** em dados.

@@ -1,12 +1,12 @@
 ---
 tags:
-  - Ciclo2
+  - ciclo2
 Curso:
 Módulo:
 Categoria:
 Criado: 2025-05-20
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## Notas Relacionadas

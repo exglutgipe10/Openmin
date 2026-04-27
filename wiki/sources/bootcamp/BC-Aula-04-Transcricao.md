@@ -9,9 +9,14 @@ author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-18
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo1, funil-de-vendas, complexidade, precificacao]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo1
+  - complexidade
+  - funil
+  - precificacao
+status: draft---
+
 
 # Transcrição - BC - Aula 04 — Classificação dos Negócios pela Complexidade do Funil
 

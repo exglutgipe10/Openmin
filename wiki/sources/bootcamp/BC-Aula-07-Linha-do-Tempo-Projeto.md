@@ -9,9 +9,20 @@ author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
 source_count: 1
-tags: [bootcamp, growth-advisor, projeto, timeline, processo, pre-venda, venda, contrato, integracao, planejamento, execucao]
-status: stable
----
+tags:
+  - bootcamp
+  - contrato
+  - execucao
+  - growth-advisor
+  - integracao
+  - planejamento
+  - pre-venda
+  - processos
+  - projeto
+  - timeline
+  - venda
+status: stable---
+
 
 # BC - Aula 07 - Visão macro da linha do tempo do projeto
 

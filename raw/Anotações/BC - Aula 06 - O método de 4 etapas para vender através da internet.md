@@ -1,15 +1,14 @@
 ---
 tags:
-  - flashcards
-  - Ciclo1
-  - Agência
-  - Processos
+  - agencia
+  - ciclo1
+  - processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
 Criado: 2025-05-17T13:10:48-03:00
-Atualizado: 2025-06-16T13:19
----
+Atualizado: 2025-06-16T13:19---
+
 ---
 ## 💡 Explicação Simplificada
 

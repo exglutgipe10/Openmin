@@ -1,13 +1,13 @@
 ---
 tags:
-  - Lives
-  - Agência
+  - agencia
+  - lives
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-04-21T21:39:14-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 ## Conexões
 
 - [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27

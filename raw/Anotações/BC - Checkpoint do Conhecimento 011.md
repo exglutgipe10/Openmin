@@ -1,15 +1,15 @@
 ---
 tags:
-  - Princípios
-  - Execução
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
+  - execucao
+  - principios
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
 Atualizado: 2025-06-16T13:31
-Criado: 2025-05-15T12:38:47-03:00
----
+Criado: 2025-05-15T12:38:47-03:00---
+
 # ✅Checkpoint de Conhecimento 011: Velocidade de Execução
 
 > [!Perguntas]

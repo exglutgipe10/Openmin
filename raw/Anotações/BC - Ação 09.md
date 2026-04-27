@@ -1,12 +1,12 @@
 ---
 tags:
-  - Ciclo2
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Ação
 Criado: 2024-03-24T11:42:59-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 **Dia 9: Método de Quatro Etapas.**
 A essa altura, com toda a base construída, teu próximo passo é entender o mecanismo que criei para transformar esse trabalho subjetivo em um processo, cumprindo os princípios da nossa filosofia de trabalho com um método matemático para geração de resultados. É o método composto por Exploração, Lapidação, Escala e Extração.

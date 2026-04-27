@@ -1,11 +1,11 @@
 ---
 tags:
-  - Agência
+  - agencia
 Curso: Bootcamp - Growth Advisor
 Autor: Lucas Felix
 Criado: 2024-03-25T05:10:08-03:00
-Atualizado: 2024-09-23T09:05
----
+Atualizado: 2024-09-23T09:05---
+
 
 # Como saber se você realmente tem um bom produto?
 

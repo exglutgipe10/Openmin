@@ -8,10 +8,9 @@ created: 2026-04-22
 Atualizado: 2026-04-27
 description: "Domine a arte da comunicação com as 48 Leis da Oratória.👉 Garanta sua vaga: https://elprofessordaoratoria.com.br/as-48-leis-da-oratoria/?utm_source=youtube📅 27, 28 e 29 de abril⏰ 19h37📡 Online"
 tags:
-  - "clippings"
-  - "oratoria"
-  - "filosofia"
----
+  - oratoria
+  - "filosofia"---
+
 ![](https://www.youtube.com/watch?v=_M2wlhbT80Q)
 
 Domine a arte da comunicação com as 48 Leis da Oratória.  

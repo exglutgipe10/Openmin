@@ -1,14 +1,14 @@
 ---
 tags:
-  - Agência
-  - Repertório
-  - Ciclo2
+  - agencia
+  - ciclo2
+  - repertorio
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Áudios
 Criado: 2025-05-28
-Atualizado: 2025-06-16T13:17
----
+Atualizado: 2025-06-16T13:17---
+
 
 ---
 

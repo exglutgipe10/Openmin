@@ -1,14 +1,14 @@
 ---
 tags:
-  - Neuromarketing
   - conceito
-  - Psicologia
-  - Funil-de-vendas
+  - funil
+  - neuromarketing
+  - psicologia
 criado: 2025-05-03T12:09:55-03:00
 atualizado: 2025-05-14T17:29:40-03:00
 Atualizado: 2026-04-27
-Criado: 2025-05-03T12:09:55-03:00
----
+Criado: 2025-05-03T12:09:55-03:00---
+
 ## 🤔 O que é?
 
 É o uso da neurociência para entender como o cérebro reage a estímulos de marketing e, assim, criar campanhas mais eficazes.

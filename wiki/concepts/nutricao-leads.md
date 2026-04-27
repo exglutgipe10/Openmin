@@ -6,9 +6,12 @@ date_created: 2026-04-27
 date_updated: 2026-04-27
 Atualizado: 2026-04-27
 source_count: 7
-tags: [nutricao, leads, email-marketing, automacao]
-status: stub
----
+tags:
+  - automacao
+  - lead
+  - nutricao
+status: stub---
+
 
 ## Resumo
 

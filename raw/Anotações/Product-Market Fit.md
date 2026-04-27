@@ -1,11 +1,11 @@
 ---
 tags:
   - marketing
-  - Produto
+  - produto
 Categoria: 
 Criado: 2025-05-18
-Atualizado: 2025-05-18T23:05
----
+Atualizado: 2025-05-18T23:05---
+
 
 ---
 ## 🤔 O que é?

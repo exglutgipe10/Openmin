@@ -1,12 +1,12 @@
 ---
 tags:
-  - ComfyUI
-  - IA
+  - comfyui
+  - ia
 criado: 2025-04-13T17:24:50-03:00
 atualizado: 2025-04-14T13:28:38-03:00
 Atualizado: 2025-04-14T13:28
-Criado: 2025-04-13T17:24:50-03:00
----
+Criado: 2025-04-13T17:24:50-03:00---
+
 ![[Pasted image 20250413173658.png|400]]
 
 ### 📌 **Node: Load Checkpoint**

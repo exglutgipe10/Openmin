@@ -1,10 +1,10 @@
 ---
 tags:
-  - Agência
+  - agencia
 Curso: Bootcamp - Growth Advisor
 Criado: 2024-10-14T18:22:12-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 # Excelência em gestão e geração de resultados.
 
 📆 _Duração: 7 dias._

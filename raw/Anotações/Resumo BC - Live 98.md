@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Gestão
+  - agencia
+  - gestao
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-06-16
-Atualizado: 2025-06-16T15:34
----
+Atualizado: 2025-06-16T15:34---
+
 
 ---
 

@@ -7,11 +7,10 @@ published: 2026-04-22
 created: 2026-04-22
 description: Quer começar a construir e monetizar soluções com Vibe Coding? Essa aula é a Introdução ao mundo do Vibe Codiung com tudo que você precis apara dar o start Inicial.Entre para a nossa Comunidade, com
 tags:
-  - clippings
-  - IA
-  - Obsidian
-  - Rafael-Melgaço
----
+  - ia
+  - obsidian
+  - Rafael-Melgaço---
+
 ![](https://www.youtube.com/watch?v=PNmV75GH610)
 
 Quer começar a construir e monetizar soluções com Vibe Coding? Essa aula é a Introdução ao mundo do Vibe Codiung com tudo que você precis apara dar o start Inicial.  

@@ -1,14 +1,13 @@
 ---
 tags:
-  - Framework
-  - flashcards
-  - Agência
+  - agencia
+  - framework
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-18
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## 💡 Explicação Simplificada

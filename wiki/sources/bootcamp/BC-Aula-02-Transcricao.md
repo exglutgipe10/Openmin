@@ -9,9 +9,15 @@ author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-16
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo1, marketing, jornada-cliente, 5-as, kotler]
-status: draft
----
+tags:
+  - 5-as
+  - bootcamp
+  - ciclo1
+  - jornada
+  - kotler
+  - marketing
+status: draft---
+
 
 # Transcrição - BC - Aula 02 — Fundamentos de Marketing
 

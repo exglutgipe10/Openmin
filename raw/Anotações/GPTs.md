@@ -1,11 +1,11 @@
 ---
 tags:
-  - IA
-  - GPT
+  - gpt
+  - ia
 Categoria: Guia
 Criado: 2025-06-11
-Atualizado: 2025-06-13T14:59
----
+Atualizado: 2025-06-13T14:59---
+
 
 ## Conexões
 

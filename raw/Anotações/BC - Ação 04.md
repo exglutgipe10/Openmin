@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
 Atualizado: 2026-04-27
-Criado: 2024-03-19T21:44:46-03:00
----
+Criado: 2024-03-19T21:44:46-03:00---
+
  
 
 - Assistir a parte 2 do módulo "Construindo o Alicerce":

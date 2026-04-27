@@ -1,12 +1,11 @@
 ---
 tags:
-  - Importante
-  - vendas
-  - Agência
+  - agencia
+  - venda
 Curso: Bootcamp - Growth Advisor
 Criado: 2024-09-24T15:21:40-03:00
-Atualizado: 2025-06-16T14:21
----
+Atualizado: 2025-06-16T14:21---
+
 # Estou com pressa, que aulas devo ver?
 
 Informações da aula

@@ -1,16 +1,16 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
-  - vendas
+  - agencia
+  - ciclo2
   - marketing
-  - Repertório
+  - repertorio
+  - venda
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Checkpoint
 Criado: 2025-05-28
-Atualizado: 2025-06-16T13:18
----
+Atualizado: 2025-06-16T13:18---
+
 
 # ✅Checkpoint de Conhecimento 027: Repertório
 

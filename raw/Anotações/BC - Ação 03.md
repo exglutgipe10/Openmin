@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
 Atualizado: 2026-04-27
-Criado: 2024-03-19T20:12:35-03:00
----
+Criado: 2024-03-19T20:12:35-03:00---
+
 
 - [x] ✏️ **[exercício prático]** descrever um possível fluxo de 5 etapas para uma academia de boxe, sugerindo ações práticas para incentivar a passagem do consumidor ao longo da sua jornada, bem como maneiras de medir o percentual de pessoas que passaram de uma etapa a outra. ✅ 2025-05-14
 

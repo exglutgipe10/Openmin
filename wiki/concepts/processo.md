@@ -4,9 +4,14 @@ title: "Processo"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [processo,流程, operacoes, eficiencia, padrao]
-status: draft
----
+tags:
+  - eficiencia
+  - operacoes
+  - padrao
+  - processos
+  - 流程
+status: draft---
+
 
 # Processo
 

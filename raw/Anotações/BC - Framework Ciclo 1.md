@@ -1,12 +1,12 @@
 ---
 tags:
-  - Framework
-  - Agência
+  - agencia
+  - framework
 Curso: Bootcamp - Growth Advisor
 Categoria: Framework
 Criado: 2025-08-30
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 Com base em uma análise profunda dos textos fornecidos — que combinam um curso prático de marketing e vendas com a obra seminal "Por Que os Generalistas Vencem em um Mundo de Especialistas" (Range) de David Epstein — extraí um framework de implementação completo. Este sistema integra a filosofia estratégica da amplitude de conhecimento com um mecanismo de execução tática rigoroso, projetado para transformar profissionais de marketing em verdadeiros parceiros estratégicos de crescimento.

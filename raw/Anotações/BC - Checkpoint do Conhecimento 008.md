@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo1
-  - Processos
-  - Agência
+  - agencia
+  - ciclo1
+  - processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
 Atualizado: 2026-04-27
-Criado: 2025-05-14T18:13:24-03:00
----
+Criado: 2025-05-14T18:13:24-03:00---
+
 ## ✅Checkpoint de Conhecimento 008: Método das 4 Etapas
 
 > [!Perguntas]

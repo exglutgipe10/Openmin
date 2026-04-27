@@ -4,11 +4,16 @@ title: "No-Show Playbook"
 date_created: 2026-04-15
 date_updated: 2026-04-20
 source_count: 0
-tags: [vendas, prospeccao, follow-up, no-show, reuniao]
+tags:
+  - follow-up
+  - no-show
+  - prospeccao
+  - reuniao
+  - venda
 status: draft
 origem: notebooklm
-notebooklm_id: 906d773e-7d2e-4ed0-9568-fc9a3a4cd2a3
----
+notebooklm_id: 906d773e-7d2e-4ed0-9568-fc9a3a4cd2a3---
+
 
 # No-Show Playbook
 

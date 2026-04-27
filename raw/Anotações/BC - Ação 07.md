@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
 Atualizado: 2026-04-27
-Criado: 2024-09-26T22:38:04-03:00
----
+Criado: 2024-09-26T22:38:04-03:00---
+
 ---
 **[evento]** Apresente a sua 1ª missão aos mentores e alunos no segundo encontro fechado do Bootcamp.
     

@@ -5,9 +5,15 @@ aliases: [relevancia-estatistica, statistical-significance, significancia-estati
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [estatistica, dados, teste, analytics, metodologia, rigor]
-status: draft
----
+tags:
+  - dados
+  - estatistica
+  - metodologia
+  - metricas
+  - rigor
+  - teste
+status: draft---
+
 
 ## Resumo
 

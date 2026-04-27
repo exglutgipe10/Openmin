@@ -1,15 +1,15 @@
 ---
 tags:
-  - Programação
-  - Automação
-  - Integração
-  - Workflow
-  - Aprofundamento
+  - aprofundamento
+  - automacao
+  - integracao
+  - programacao
+  - workflow
 criado: 2025-04-29T02:32:55-03:00
 atualizado: 2025-05-14T17:30:48-03:00
 Atualizado: 2025-05-14T17:30
-Criado: 2025-04-29T02:32:55-03:00
----
+Criado: 2025-04-29T02:32:55-03:00---
+
 ## 💡 Explicação Simplificada
 
 **No code** é uma forma de criar sites, apps, sistemas e automações **sem precisar programar**. Em vez de escrever códigos, você **clica**, **arrasta** e **configura** elementos prontos para montar a solução.

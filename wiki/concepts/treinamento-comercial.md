@@ -5,9 +5,14 @@ aliases: [treinamento-comercial, treinamento-vendas-high-performance, high-perfo
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [vendas, treinamento, comercial, alta-performance, desenvolvimento]
-status: stub
----
+tags:
+  - alta-performance
+  - desenvolvimento
+  - treinamento
+  - venda
+  - vendas
+status: stub---
+
 
 ## Resumo
 

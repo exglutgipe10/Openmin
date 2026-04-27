@@ -9,9 +9,15 @@ author: "Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, entrega, processo, escalabilidade, operacional]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo2
+  - entrega
+  - escala
+  - operacional
+  - processos
+status: draft---
+
 
 # BC - Aula 19 — Facilidade de Entrega e a Lapidação Aplicada aos Processos
 

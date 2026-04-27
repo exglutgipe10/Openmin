@@ -1,13 +1,13 @@
 ---
 tags:
-  - IA
-  - Aprofundamento
+  - aprofundamento
   - conceito
+  - ia
 criado: 2025-04-29T02:29:36-03:00
 atualizado: 2026-04-27
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T02:29:36-03:00
----
+Criado: 2025-04-29T02:29:36-03:00---
+
 ## 🤔 O que é?
 Inteligência Artificial (IA) é a capacidade de máquinas (principalmente computadores) de imitar comportamentos inteligentes humanos — como aprender, raciocinar, resolver problemas e tomar decisões.
 

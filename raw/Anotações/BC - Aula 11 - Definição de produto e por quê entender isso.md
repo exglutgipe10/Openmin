@@ -1,16 +1,15 @@
 ---
 tags:
-  - Produto
-  - Ciclo2
-  - flashcards
-  - Copywriting
-  - Agência
+  - agencia
+  - ciclo2
+  - copywriting
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Atualizado: 2026-04-27
-Criado: 2025-05-17T10:02:09
----
+Criado: 2025-05-17T10:02:09---
+
 ## 💡 Explicação Simplificada
 ---
 Produto, aqui, não é só um objeto ou serviço. É tudo o que **forma a entrega de valor**: proposta, transformação prometida, preço, diferenciais, formato e como isso é percebido pelo cliente.

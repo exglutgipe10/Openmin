@@ -5,9 +5,15 @@ aliases: [escuta, escuta ativa, listening, active listening, ouvir]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [escuta, vendas, comunicacao, listening, active-listening, diagnostico]
-status: draft
----
+tags:
+  - active-listening
+  - comunicacao
+  - diagnostico
+  - escuta
+  - listening
+  - venda
+status: draft---
+
 
 # Escuta
 

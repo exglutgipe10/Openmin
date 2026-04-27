@@ -4,9 +4,16 @@ title: "BlackBook — Vendas e Prospecção"
 date_created: 2026-04-14
 date_updated: 2026-04-22
 source_count: 0
-tags: [vendas, prospeccao, blackbook, scripts, framework, jeb-blount, alex-hormozi]
-status: stable
----
+tags:
+  - alex-hormozi
+  - blackbook
+  - framework
+  - jeb-blount
+  - prospeccao
+  - scripts
+  - venda
+status: stable---
+
 
 # BlackBook — Vendas e Prospecção
 

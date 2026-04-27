@@ -4,9 +4,18 @@ title: "Funil Estratégico"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [funil, vendas, marketing, strategico, acquisicao, retencao, tofu, mofu, bofu]
-status: draft
----
+tags:
+  - acquisicao
+  - bofu
+  - funil
+  - marketing
+  - mofu
+  - retencao
+  - strategico
+  - tofu
+  - venda
+status: draft---
+
 
 # Funil Estratégico
 

@@ -1,15 +1,15 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
-  - Processos
+  - agencia
+  - ciclo1
+  - processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:01:47
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 ---
 ## Notas Relacionadas
 [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]

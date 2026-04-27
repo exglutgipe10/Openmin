@@ -1,13 +1,13 @@
 ---
 tags:
-  - Automação
-  - Atendimento
+  - atendimento
+  - automacao
   - conceito
 criado: 2025-04-29T10:22:22-03:00
 atualizado: 2026-04-27
 Atualizado: 2026-04-27
-Criado: 2025-04-29T10:22:22-03:00
----
+Criado: 2025-04-29T10:22:22-03:00---
+
 ## 💡 Explicação Simplificada
 
 **Arquitetura de Bots** é a forma como as **partes internas de um bot são organizadas e conectadas** para que ele funcione de forma eficiente, inteligente e escalável.

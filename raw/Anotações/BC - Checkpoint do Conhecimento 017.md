@@ -1,16 +1,16 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
-  - Roi
-  - Margem
-  - Processos
+  - agencia
+  - ciclo2
+  - margem
+  - processos
+  - roi
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Checkpoint
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
----
+Atualizado: 2025-06-16T13:26---
+
 
 ---
 # ✅Checkpoint de Conhecimento 017: Boas Margens e ROI na Perspectiva Estratégica

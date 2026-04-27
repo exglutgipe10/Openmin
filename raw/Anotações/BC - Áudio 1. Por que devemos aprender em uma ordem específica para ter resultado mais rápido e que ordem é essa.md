@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
+  - agencia
+  - ciclo1
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Áudios
 Criado: 2024-10-15T17:22:16-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ![[Pasted image 20250410100914.png]]
 ![[rugido _ Hotmart Club-1.ogg]]

@@ -5,9 +5,14 @@ aliases: [venda-consultiva, abordagen-consultiva, consultive-selling, sales-cons
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [vendas, consultivo, abordagem, metodologia, diagnostico]
-status: draft
----
+tags:
+  - abordagem
+  - consultivo
+  - diagnostico
+  - metodologia
+  - venda
+status: draft---
+
 
 ## Resumo
 

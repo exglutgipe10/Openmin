@@ -1,13 +1,13 @@
 ---
 tags:
-  - Atendimento
-  - Automação
-  - Aprofundamento
+  - aprofundamento
+  - atendimento
+  - automacao
 criado: 2025-04-29T08:41:09-03:00
 atualizado: 2026-04-27
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T08:41:09-03:00
----
+Criado: 2025-04-29T08:41:09-03:00---
+
 ## 🤔 O que é?
 
 São **programas automatizados** que interagem com usuários pelo WhatsApp, **respondendo perguntas, executando tarefas e guiando conversas**, sem precisar de atendimento humano direto.

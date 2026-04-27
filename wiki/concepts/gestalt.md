@@ -5,9 +5,15 @@ aliases: [gestalt, psicologia da forma, princípios gestalt, gestalt theory]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [gestalt, design, percepção, psicologia, princípios visuais, gestalt-theory]
-status: stub
----
+tags:
+  - design
+  - gestalt
+  - gestalt-theory
+  - percepcao
+  - principios-visuais
+  - psicologia
+status: stub---
+
 
 # Gestalt
 

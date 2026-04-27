@@ -1,12 +1,12 @@
 ---
 tags:
+  - aprofundamento
   - conceito
-  - Aprofundamento
 criado: 2025-04-26T00:13:40-03:00
 atualizado: 2025-04-29T14:23:06-03:00
 Atualizado: 2026-04-27
-Criado: 2025-04-26T00:13:40-03:00
----
+Criado: 2025-04-26T00:13:40-03:00---
+
 Ah, "Valor Percebido versus Complexidade de Entrega"! Vamos desmembrar isso, sem complicação. Imagine que você está mostrando algo para alguém – pode ser uma ideia, um truque, uma ferramenta que você construiu.
 
 1. **Valor Percebido:** Pense nisso como o "Uau!" da outra pessoa. É o quanto _ela_ acha que aquilo é incrível, útil, ou resolve um problemão dela. Não tem a ver com quanto _você_ trabalhou, mas sim com o _impacto_ que aquilo causa _nela_.

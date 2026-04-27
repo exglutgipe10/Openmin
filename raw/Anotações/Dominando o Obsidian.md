@@ -1,11 +1,11 @@
 ---
 tags:
-  - Obsidian
+  - obsidian
 Curso: Dominando o Obsidian
 Categoria: Aula
 Criado: 2025-04-20T09:05:57-03:00
-Atualizado: 2025-05-28T08:32
----
+Atualizado: 2025-05-28T08:32---
+
 
 ---
 

@@ -5,9 +5,16 @@ aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [storytelling, narrativa,讲故事, copywriting, marketing, neurociência, sistema-límbico]
-status: draft
----
+tags:
+  - copywriting
+  - marketing
+  - narrativa
+  - neurociencia
+  - sistema-limbico
+  - storytelling
+  - 讲故事
+status: draft---
+
 
 # Storytelling
 

@@ -1,13 +1,13 @@
 ---
 tags:
-  - Automação
-  - Atendimento
-  - Aprofundamento
+  - aprofundamento
+  - atendimento
+  - automacao
 criado: 2025-04-29T08:12:25-03:00
 atualizado: 2025-05-14T17:30:48-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T08:12:25-03:00
----
+Criado: 2025-04-29T08:12:25-03:00---
+
 ## ## 🤔 O que é?
 
 É uma **pessoa comum da empresa** (não programadora profissional) que **cria soluções digitais** usando ferramentas simples, como plataformas no-code ou low-code.

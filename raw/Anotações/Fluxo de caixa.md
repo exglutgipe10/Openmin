@@ -1,12 +1,12 @@
 ---
 tags:
-  - Negócios
-  - Conhecimento
+  - conhecimento
+  - negocios
 criado: 2025-04-23T07:31:16-03:00
 atualizado: 2025-04-23T07:31:20-03:00
 Atualizado: 2025-05-20T18:05
-Criado: 2025-04-23T07:31:16-03:00
----
+Criado: 2025-04-23T07:31:16-03:00---
+
 ### 🧠 O que é “fluxo de caixa”?
 
 Fluxo de caixa é **o controle de todo o dinheiro que entra e sai de uma empresa**, dia após dia. É como acompanhar a correnteza de um rio: você quer saber **quanto entra, quanto sai, quando entra, quando sai — e se vai faltar água lá na frente.**

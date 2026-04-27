@@ -4,9 +4,15 @@ title: "Workflow"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [workflow, automacao, fluxo, processo, n8n, no-code]
-status: draft
----
+tags:
+  - automacao
+  - fluxo
+  - n8n
+  - no-code
+  - processos
+  - workflow
+status: draft---
+
 
 # Workflow
 

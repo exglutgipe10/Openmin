@@ -1,12 +1,12 @@
 ---
 tags:
-  - vendas
+  - venda
 Curso: Manual do Marketing
 Módulo:
 Categoria: Livro
 Criado: 2025-08-29
-Atualizado: 2025-08-29T07:25
----
+Atualizado: 2025-08-29T07:25---
+
 
 ## Conexões
 

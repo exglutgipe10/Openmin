@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo1
-  - Funil-de-vendas
-  - Agência
+  - agencia
+  - ciclo1
+  - funil
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 ---
 ## Notas Relacionadas
 [[BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]

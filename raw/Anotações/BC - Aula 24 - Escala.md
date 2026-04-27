@@ -1,16 +1,15 @@
 ---
 tags:
-  - Agência
-  - Tráfego
-  - Processos
-  - Ciclo2
-  - flashcards
+  - agencia
+  - ciclo2
+  - processos
+  - trafego
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## 🤔 O que é?

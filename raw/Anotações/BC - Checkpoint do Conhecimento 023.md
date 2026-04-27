@@ -1,14 +1,14 @@
 ---
 tags:
-  - Agência
-  - Ciclo2
-  - Processos
+  - agencia
+  - ciclo2
+  - processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Checkpoint
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:19
----
+Atualizado: 2025-06-16T13:19---
+
 
 ---
 # ✅Checkpoint de Conhecimento 023: Etapa de Exploração

@@ -2,11 +2,10 @@
 criado: 2025-04-10T09:10:31-03:00
 atualizado: 2025-04-10T09:13:19-03:00
 tags:
-  - Reflexão
-  - Estudo
+  - reflexao
 Atualizado: 2025-04-10T09:13
-Criado: 2025-04-10T09:10:31-03:00
----
+Criado: 2025-04-10T09:10:31-03:00---
+
 # ✍️ _Anotação Estruturada em 4 Pilares:_
 
 

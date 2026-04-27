@@ -1,12 +1,12 @@
 ---
 tags:
-  - Sinergia
-  - introdução
+  - introducao
+  - sinergia
 criado: 2025-05-02T14:23:30-03:00
 atualizado: 2025-05-02T14:58:35-03:00
 Atualizado: 2025-05-02T14:58
-Criado: 2025-05-02T14:23:30-03:00
----
+Criado: 2025-05-02T14:23:30-03:00---
+
 
 A aula apresenta o conceito de sinergia com a Inteligência Artificial (IA) como um superpoder na sociedade atual. O instrutor enfatiza a importância de usar a IA para muito mais do que se acredita ser possível, criando uma vantagem competitiva no mercado.
 

@@ -4,9 +4,14 @@ title: "Persuasao — Framework Completo"
 date_created: 2026-04-20
 date_updated: 2026-04-20
 source_count: 0
-tags: [persuasao, copywriting, vendas, growth, framework]
-status: draft
----
+tags:
+  - copywriting
+  - framework
+  - growth
+  - persuasao
+  - venda
+status: draft---
+
 
 # Persuasão — Framework Completo
 

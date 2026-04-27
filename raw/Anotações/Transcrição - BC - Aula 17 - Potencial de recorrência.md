@@ -1,15 +1,15 @@
 ---
 tags:
-  - Produto
-  - Ciclo2
-  - Agência
-  - Margem
+  - agencia
+  - ciclo2
+  - margem
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Transcrição
 Criado: 2025-05-19
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## Notas Relacionadas

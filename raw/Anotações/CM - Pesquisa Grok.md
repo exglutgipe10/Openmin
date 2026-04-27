@@ -1,11 +1,11 @@
 ---
 tags:
-  - Comunicação
+  - comunicacao
 Curso: Comunicação Magnética
 Categoria: Pesquisa
 Criado: 2025-06-05
-Atualizado: 2025-06-05T17:00
----
+Atualizado: 2025-06-05T17:00---
+
 
 ---
 # Guia para Comunicação Magnética: Construindo Narrativas que Cativam

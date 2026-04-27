@@ -4,9 +4,15 @@ title: "Growth Advisor — Framework Completo"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 3
-tags: [growth-advisor, marketing-digital, gestão, vendas, consultoria, cliente]
-status: draft
----
+tags:
+  - cliente
+  - consultoria
+  - gestao
+  - growth-advisor
+  - marketing
+  - venda
+status: draft---
+
 
 # Growth Advisor — Framework Completo
 

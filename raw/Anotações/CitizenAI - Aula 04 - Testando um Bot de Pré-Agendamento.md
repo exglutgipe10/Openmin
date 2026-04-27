@@ -1,14 +1,14 @@
 ---
 tags:
-  - Atendimento
-  - CitizenBot
-  - Automação
-  - Ferramentas
+  - atendimento
+  - automacao
+  - citizenbot
+  - ferramentas
 criado: 2025-04-29T12:42:19-03:00
 atualizado: 2025-05-14T17:30:47-03:00
 Atualizado: 2025-05-14T17:31
-Criado: 2025-04-29T12:42:19-03:00
----
+Criado: 2025-04-29T12:42:19-03:00---
+
 ## 💡 Explicação Simplificada
 
 Imagine que você está testando um bot que vai ser a primeira interface entre sua empresa e os potenciais clientes que vêm, por exemplo, de anúncios nas redes sociais. O que se aprende aqui é **como essa interação inicial é automatizada** com qualidade, mantendo um ar de naturalidade, mesmo sendo um robô.

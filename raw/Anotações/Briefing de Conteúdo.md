@@ -1,10 +1,10 @@
 ---
 tags:
-  - IA
-  - Conteudo
+  - conteudo
+  - ia
 Criado: 2025-04-09T10:45:20-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 b
 *Objetivo* -
 *Formato* - 

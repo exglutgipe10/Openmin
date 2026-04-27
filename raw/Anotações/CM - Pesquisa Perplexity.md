@@ -1,11 +1,11 @@
 ---
 tags:
-  - Comunicação
+  - comunicacao
 Curso: Comunicação Magnética
 Categoria: Pesquisa
 Criado: 2025-06-05
-Atualizado: 2025-06-05T16:36
----
+Atualizado: 2025-06-05T16:36---
+
 
 ---
 # Comunicação Magnética: Estratégias Cognitivas e Técnicas Práticas para Engajar Audiências em 2025 e Além

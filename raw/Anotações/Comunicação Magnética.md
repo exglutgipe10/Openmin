@@ -1,10 +1,10 @@
 ---
 tags:
-  - Comunicação
+  - comunicacao
 Curso: Comunicação Magnética
 Criado: 2025-06-05
-Atualizado: 2025-06-05T16:37
----
+Atualizado: 2025-06-05T16:37---
+
 
 ---
 

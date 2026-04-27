@@ -2,11 +2,11 @@
 criado: 2025-04-14T12:44:17-03:00
 atualizado: 2025-04-14T13:25:06-03:00
 tags:
-  - ComfyUI
-  - IA
+  - comfyui
+  - ia
 Atualizado: 2025-04-14T13:25
-Criado: 2025-04-14T12:44:17-03:00
----
+Criado: 2025-04-14T12:44:17-03:00---
+
 ![[Pasted image 20250414132136.png]]
 ### 📌 **O que são modelos LoRA?**
 **LoRA** significa:  

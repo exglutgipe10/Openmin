@@ -4,9 +4,12 @@ title: "Métricas"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [metricas, kpis, analytics, dados, performance]
-status: draft
----
+tags:
+  - dados
+  - metricas
+  - performance
+status: draft---
+
 
 # Métricas
 

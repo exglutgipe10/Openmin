@@ -5,9 +5,15 @@ aliases: [pergunta, perguntas, questioning, sales question, discovery]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [pergunta, vendas, descoberta, diagnostico, questioning, discovery questions]
-status: draft
----
+tags:
+  - descoberta
+  - diagnostico
+  - discovery-questions
+  - pergunta
+  - questioning
+  - venda
+status: draft---
+
 
 # Pergunta
 

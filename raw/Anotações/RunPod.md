@@ -1,11 +1,11 @@
 ---
 tags:
-  - ComfyUI
+  - comfyui
 criado: 2025-04-25T12:28:33-03:00
 atualizado: 2025-04-25T12:42:34-03:00
 Atualizado: 2025-04-25T12:42
-Criado: 2025-04-25T12:28:33-03:00
----
+Criado: 2025-04-25T12:28:33-03:00---
+
 
 ## Conexões
 

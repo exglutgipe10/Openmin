@@ -1,13 +1,13 @@
 ---
 tags:
-  - Atendimento
-  - Jornada-Cliente
-  - Conceito
+  - atendimento
+  - conceito
+  - jornada
 criado: 2025-04-29T02:20:12-03:00
 atualizado: 2025-05-16T02:19:07-03:00
 Atualizado: 2025-05-16T02:19
-Criado: 2025-04-29T02:20:12-03:00
----
+Criado: 2025-04-29T02:20:12-03:00---
+
 ## 🤔 O que é?
 
 É a **percepção geral que o cliente tem** sobre uma marca com base em **todas as interações** que teve com ela — antes, durante e depois da compra.

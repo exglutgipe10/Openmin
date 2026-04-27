@@ -1,13 +1,13 @@
 ---
 tags:
   - conceito
-  - Neuromarketing
-  - Gatilho
+  - gatilho
+  - neuromarketing
 criado: 2025-05-14T14:51:12-03:00
 atualizado: 2025-05-14T17:29:24-03:00
 Atualizado: 2026-04-27
-Criado: 2025-05-14T14:51:12-03:00
----
+Criado: 2025-05-14T14:51:12-03:00---
+
 ## 🤔 O que é?
 
 **Prova social** é o fenômeno em que as pessoas tomam decisões com base no que outras já fizeram. No marketing, é um dos gatilhos mais poderosos para gerar **confiança** e **urgência**.

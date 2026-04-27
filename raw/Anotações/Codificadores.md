@@ -1,12 +1,12 @@
 ---
 tags:
-  - ComfyUI
-  - IA
+  - comfyui
+  - ia
 criado: 2025-04-14T12:05:24-03:00
 atualizado: 2025-04-14T12:37:07-03:00
 Atualizado: 2025-04-14T12:37
-Criado: 2025-04-14T12:05:24-03:00
----
+Criado: 2025-04-14T12:05:24-03:00---
+
 ![[Pasted image 20250414121210.png]]
 
 ### 📌 **Node: CLIP Text Encode (Prompt)**

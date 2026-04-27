@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo1
-  - Missão
-  - Agência
+  - agencia
+  - ciclo1
+  - missao
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Missão
 Atualizado: 2025-06-16T13:33
-Criado: 2024-03-21T18:53:34-03:00
----
+Criado: 2024-03-21T18:53:34-03:00---
+
 
 ## 🧭 Estudar o ciclo 1 da Formação.
 

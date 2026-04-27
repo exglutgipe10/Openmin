@@ -1,16 +1,16 @@
 ---
 tags:
-  - Ciclo2
-  - Processos
-  - Roi
-  - Margem
-  - Agência
+  - agencia
+  - ciclo2
+  - margem
+  - processos
+  - roi
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## 💡 Explicação Simplificada

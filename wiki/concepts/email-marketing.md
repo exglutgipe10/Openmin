@@ -5,9 +5,12 @@ aliases: [email marketing, mailing, newsletter]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 74
-tags: [email-marketing, automacao, nutricao, mailing]
-status: stub
----
+tags:
+  - automacao
+  - mailing
+  - nutricao
+status: stub---
+
 
 ## Resumo
 

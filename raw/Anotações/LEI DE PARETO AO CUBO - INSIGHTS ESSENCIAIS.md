@@ -1,13 +1,13 @@
 ---
 tags:
-  - Pareto
-  - Aprofundamento
+  - aprofundamento
   - conceito
+  - pareto
 criado: 2025-05-02T17:54:47-03:00
 atualizado: 2025-05-14T15:44:41-03:00
 Atualizado: 2025-05-14T15:44
-Criado: 2025-05-02T17:54:47-03:00
----
+Criado: 2025-05-02T17:54:47-03:00---
+
 ## O QUE É A LEI DE PARETO?
 
 A Lei de Pareto, também conhecida como Princípio 80/20, afirma que aproximadamente 20% dos esforços geram 80% dos resultados. Isso significa que:

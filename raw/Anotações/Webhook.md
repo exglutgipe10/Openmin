@@ -1,14 +1,14 @@
 ---
 tags:
-  - Automação
-  - Gatilho
-  - API
-  - Aprofundamento
+  - api
+  - aprofundamento
+  - automacao
+  - gatilho
 criado: 2025-04-29T10:37:44-03:00
 atualizado: 2026-04-27
 Atualizado: 2026-04-27
-Criado: 2025-04-29T10:37:44-03:00
----
+Criado: 2025-04-29T10:37:44-03:00---
+
 ## 💡 Explicação Simplificada
 
 Um **webhook** é como um **sinal automático** enviado de um sistema para outro quando algo acontece.  

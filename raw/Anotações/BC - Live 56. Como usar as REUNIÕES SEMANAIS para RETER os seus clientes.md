@@ -1,12 +1,12 @@
 ---
 tags:
-  - Agência
+  - agencia
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-06-18
-Atualizado: 2025-06-23T13:36
----
+Atualizado: 2025-06-23T13:36---
+
 
 ---
 ## Notas Relacionadas 

@@ -1,15 +1,15 @@
 ---
 tags:
-  - Prospecção
-  - Ciclo1
-  - Processos
-  - Agência
+  - agencia
+  - ciclo1
+  - processos
+  - prospeccao
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
 Atualizado: 2025-06-16T13:30
-Criado: 2025-05-15T10:55:22-03:00
----
+Criado: 2025-05-15T10:55:22-03:00---
+
 # ✅Checkpoint de Conhecimento 010: Pré-venda com BANT
 
 > [!Perguntas]

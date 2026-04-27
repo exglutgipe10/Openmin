@@ -4,9 +4,16 @@ title: "Funil de Vendas"
 date_created: 2026-04-22
 date_updated: 2026-04-22
 source_count: 1
-tags: [funil, vendas, lead, conversao, jornada, aida, pipeline]
-status: draft
----
+tags:
+  - aida
+  - conversao
+  - funil
+  - jornada
+  - lead
+  - pipeline
+  - venda
+status: draft---
+
 
 # Funil de Vendas
 

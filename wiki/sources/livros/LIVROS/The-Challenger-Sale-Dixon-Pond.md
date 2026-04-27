@@ -2,8 +2,13 @@
 tipo: nota
 criado: 2026-04-16
 atualizado: 2026-04-16
-tags: [livro, vendas, metodologia, Challenger-Sale, B2B]
----
+tags:
+  - b2b
+  - challenger-sale
+  - livro
+  - metodologia
+  - venda---
+
 
 # The Challenger Sale — Dixon & PohLmann
 

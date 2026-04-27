@@ -1,11 +1,11 @@
 ---
 tags:
-  - Gestão
   - conceito
+  - gestao
 Categoria: Conceito
 Criado: 2025-06-18
-Atualizado: 2025-06-18T07:45
----
+Atualizado: 2025-06-18T07:45---
+
 
 ---
 # 🎯 Gestão de Expectativas: A Base para Relacionamentos de Longo Prazo

@@ -1,12 +1,12 @@
 ---
 tags:
-  - marketing
-  - Funil-de-vendas
   - conceito
+  - funil
+  - marketing
 Categoria: Conceito
 Criado: 2025-05-19
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## 🤔 O que é?

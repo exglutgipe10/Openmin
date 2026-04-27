@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
   - marketing
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Checkpoint
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:27
----
+Atualizado: 2025-06-16T13:27---
+
 
 ---
 # ✅Checkpoint de Conhecimento 015: TAM – Tamanho do Mercado e Acessibilidade

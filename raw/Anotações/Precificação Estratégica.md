@@ -1,12 +1,12 @@
 ---
 tags:
   - conceito
-  - Processos
+  - processos
 criado: 2025-05-14T14:45:34-03:00
 atualizado: 2025-05-14T17:28:54-03:00
 Atualizado: 2025-05-14T17:28
-Criado: 2025-05-14T14:45:34-03:00
----
+Criado: 2025-05-14T14:45:34-03:00---
+
 
 ## 🤔 O que é?
 

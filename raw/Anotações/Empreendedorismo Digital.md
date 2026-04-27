@@ -1,13 +1,13 @@
 ---
 tags:
-  - Empreendedorismo
-  - Internet
-  - Aprofundamento
+  - aprofundamento
+  - empreendedorismo
+  - internet
 criado: 2025-04-29T08:37:57-03:00
 atualizado: 2025-05-14T17:30:48-03:00
 Atualizado: 2025-05-14T17:31
-Criado: 2025-04-29T08:37:57-03:00
----
+Criado: 2025-04-29T08:37:57-03:00---
+
 # 🧠 Empreendedorismo Digital
 
 ## 💡 Explicação Simplificada

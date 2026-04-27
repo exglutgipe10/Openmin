@@ -1,13 +1,13 @@
 ---
 tags:
-  - Agência
-  - Atendimento
+  - agencia
+  - atendimento
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Checkpoint
 Criado: 2025-06-14
-Atualizado: 2025-06-18T01:32
----
+Atualizado: 2025-06-18T01:32---
+
 
 ---
 

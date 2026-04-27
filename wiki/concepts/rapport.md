@@ -5,9 +5,16 @@ aliases: [rapport, conexao, relacionamento inicial, trust-building, rapport-buil
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [rapport, vendas, conexao, relacao, trust, rapport-building, comunicação]
-status: draft
----
+tags:
+  - comunicacao
+  - conexao
+  - rapport
+  - rapport-building
+  - relacionamento
+  - trust
+  - venda
+status: draft---
+
 
 # Rapport
 

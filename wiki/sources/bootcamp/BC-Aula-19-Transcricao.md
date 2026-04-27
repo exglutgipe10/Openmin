@@ -9,9 +9,16 @@ author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, copywriting, oferta-produtos, facilidade-entrega, processos, escalabilidade]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo2
+  - copywriting
+  - escala
+  - facilidade-entrega
+  - oferta-produtos
+  - processos
+status: draft---
+
 
 # Transcrição - BC - Aula 19 — Facilidade de Entrega e Lapidação Aplicada aos Processos
 

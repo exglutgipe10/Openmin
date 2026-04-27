@@ -2,11 +2,11 @@
 criado: 2025-04-16T18:05:05-03:00
 atualizado: 2025-04-22T15:59:47-03:00
 tags:
-  - ComfyUI
-  - IA
+  - comfyui
+  - ia
 Atualizado: 2025-04-22T15:59
-Criado: 2025-04-16T18:05:05-03:00
----
+Criado: 2025-04-16T18:05:05-03:00---
+
 
 ## Conexões
 

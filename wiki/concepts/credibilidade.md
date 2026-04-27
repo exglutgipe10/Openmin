@@ -5,9 +5,16 @@ aliases: [credibilidade, credibility, expertise, authority, proof, social proof]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [credibilidade, expertise, proof, social-proof, authority, vendas, marketing]
-status: draft
----
+tags:
+  - authority
+  - credibilidade
+  - expertise
+  - marketing
+  - proof
+  - social-proof
+  - venda
+status: draft---
+
 
 # Credibilidade
 

@@ -1,12 +1,12 @@
 ---
 tags:
-  - marketing
-  - vendas
   - conceito
+  - marketing
+  - venda
 Categoria: Conceito
 Criado: 2025-05-28
-Atualizado: 2026-04-27T00:46
----
+Atualizado: 2026-04-27T00:46---
+
 
 ---
 ## Venda Consultiva Baseada em Contexto: Uma Análise Estratégica para o Cenário Comercial Contemporâneo

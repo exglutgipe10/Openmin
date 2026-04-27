@@ -1,10 +1,15 @@
 ---
 tipo: transcricao
 criado: 2026-04-14
-tags: [bootcamp, wve, workshop, vendas, growth]
+tags:
+  - bootcamp
+  - growth
+  - venda
+  - workshop
+  - wve
 source: "D:\Lives e Videos\001 -Bootcamp\WVE\WVE 1.mp4"
-nota: 4/10 blocos transcritos (p00-p03, ~3.6h de 9h total)
----
+nota: 4/10 blocos transcritos (p00-p03, ~3.6h de 9h total)---
+
 
 # WVE 1 — Workshop de Vendas (Transcrição)
 

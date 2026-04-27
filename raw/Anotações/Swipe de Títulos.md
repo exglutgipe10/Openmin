@@ -1,7 +1,7 @@
 ---
 tags:
-  - Ads
-  - Copywriting
+  - ads
+  - copywriting
 criado: 2024-10-16T16:48:43-03:00
 Atualizado: 2026-04-27
 Criado: 2024-10-16T16:48:43-03:00
@@ -15,8 +15,8 @@ Criado: 2024-10-16T16:48:43-03:00
 - [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
 - [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
 - [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
-- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
----
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27---
+
 
 ## Fórmula Simples
 

@@ -5,9 +5,17 @@ aliases: [copy, copywriter, redacao persuasiva, texto de vendas]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 5
-tags: [copywriting, comunicação, vendas, persuasão, marketing, conversão, Gatilhos, AIDA]
-status: draft
----
+tags:
+  - aida
+  - comunicacao
+  - conversao
+  - copywriting
+  - gatilhos
+  - marketing
+  - persuasao
+  - venda
+status: draft---
+
 
 # Copywriting
 

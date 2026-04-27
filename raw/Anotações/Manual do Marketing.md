@@ -1,12 +1,12 @@
 ---
 tags:
-  - vendas
+  - venda
 Curso: Manual do Marketing
 Módulo:
 Categoria: Livro
 Criado: 2025-07-28
-Atualizado: 2025-08-29T06:24
----
+Atualizado: 2025-08-29T06:24---
+
 
 ---
 ![[MM - AIDA e STORYTALLING]]

@@ -2,14 +2,14 @@
 criado: 2025-05-03T11:30:26-03:00
 atualizado: 2025-05-14T17:30:43-03:00
 tags:
-  - Automação
-  - Sinergia
-  - Lead
-  - CRM
-  - Funil-de-vendas
+  - automacao
+  - crm
+  - funil
+  - lead
+  - sinergia
 Atualizado: 2025-05-14T17:31
-Criado: 2025-05-03T11:30:26-03:00
----
+Criado: 2025-05-03T11:30:26-03:00---
+
 ## 💡 Explicação Simplificada
 
 A aula trata de como automatizar tarefas relacionadas a páginas de captura (landing pages) usando o **Make (antigo Integromat)**. O objetivo principal é reduzir trabalho manual, como enviar e-mails, salvar leads e atualizar ferramentas de CRM, conectando diferentes plataformas sem precisar programar.

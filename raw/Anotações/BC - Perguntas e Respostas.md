@@ -1,13 +1,13 @@
 ---
 tags:
-  - Aprofundamento
-  - Agência
+  - agencia
+  - aprofundamento
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Quiz
 Criado: 2025-05-15T18:42:28-03:00
-Atualizado: 2025-06-16T13:32
----
+Atualizado: 2025-06-16T13:32---
+
 ## Quiz - Construindo o alicerce 
 
 1. **Qual a principal diferença entre um _[[growth advisor]]_ e a maioria dos profissionais de marketing digital que trabalham com negócios locais, de acordo com a [[BC - Aula 01 - INTRODUÇÃO]]?**

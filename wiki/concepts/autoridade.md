@@ -5,9 +5,17 @@ aliases: [autoridade, authority, autoridade digital, credibilidade, expert, posi
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [autoridade, expert, credibilidade, posicionamento, autoridade digital, marketing, vendas, Cialdini]
-status: stable
----
+tags:
+  - autoridade
+  - autoridade-digital
+  - cialdini
+  - credibilidade
+  - expert
+  - marketing
+  - posicionamento
+  - venda
+status: stable---
+
 
 # Autoridade
 

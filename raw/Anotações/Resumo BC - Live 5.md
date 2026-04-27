@@ -1,14 +1,13 @@
 ---
 tags:
-  - Resumo
-  - Lives
-  - Ciclo1
+  - ciclo1
+  - lives
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Resumo
 Criado: 2025-05-14T14:30:47-03:00
-Atualizado: 2025-06-16T13:16
----
+Atualizado: 2025-06-16T13:16---
+
 ## 💡 Explicação Simplificada
 
 Esta aula ensina como entregar resultados reais para qualquer cliente de marketing digital ao entender profundamente o **fluxo de vendas** — desde a descoberta até a defesa da marca. O foco não é em ferramentas (Facebook Ads, Google Ads, etc.), mas em **estratégia**. O profissional eficaz é aquele que **entende a jornada do consumidor** e atua com eficiência em cada uma das cinco etapas: Descoberta → Atração → Consideração → Ação → Apologia.

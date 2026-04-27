@@ -1,14 +1,14 @@
 ---
 tags:
-  - IA
-  - Workflow
-  - Conceito
-  - Aprofundamento
+  - aprofundamento
+  - conceito
+  - ia
+  - workflow
 criado: 2025-04-29T09:01:20-03:00
 atualizado: 2025-05-14T17:29:05-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T09:01:20-03:00
----
+Criado: 2025-04-29T09:01:20-03:00---
+
 ## 🤔 O que é?
 
 É uma área da Inteligência Artificial em que **máquinas aprendem sozinhas com dados**, sem serem programadas linha por linha para cada tarefa.

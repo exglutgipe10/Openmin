@@ -4,9 +4,15 @@ title: "Captação de Leads"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [leads, captacao, captura, dados, formulario, landing-page]
-status: draft
----
+tags:
+  - captacao
+  - captura
+  - dados
+  - formulario
+  - landing-page
+  - lead
+status: draft---
+
 
 # Captação de Leads
 

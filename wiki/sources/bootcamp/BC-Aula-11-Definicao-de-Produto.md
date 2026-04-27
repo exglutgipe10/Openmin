@@ -9,9 +9,14 @@ author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
 source_count: 0
-tags: [bootcamp, ciclo2, produto, oferta, definicao, framework]
-status: draft
----
+tags:
+  - bootcamp
+  - ciclo2
+  - definicao
+  - framework
+  - produto
+status: draft---
+
 
 # BC - Aula 11 — Definição de Produto e Por Que Entender Isso
 

@@ -1,11 +1,11 @@
 ---
 tags:
-  - Persona
+  - persona
 criado: 2024-09-23T12:38:38-03:00
 atualizado: 2025-05-09T17:36:41-03:00
 Atualizado: 2025-05-09T17:36
-Criado: 2024-09-23T12:38:38-03:00
----
+Criado: 2024-09-23T12:38:38-03:00---
+
 
 [[Prompt]]
 

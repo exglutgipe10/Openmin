@@ -5,9 +5,15 @@ aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [swipe-file, swipe, títulos, copy, copywriting, swipe-file, referência, creatividad]
-status: draft
----
+tags:
+  - copywriting
+  - creatividad
+  - referencia
+  - swipe
+  - swipe-file
+  - titulos
+status: draft---
+
 
 # Swipe File
 

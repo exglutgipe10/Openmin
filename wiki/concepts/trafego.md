@@ -5,9 +5,12 @@ aliases: [traffic, visitantes, volume]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 102
-tags: [trafego, marketing-digital, canais]
-status: stub
----
+tags:
+  - canais
+  - marketing
+  - trafego
+status: stub---
+
 
 ## Resumo
 

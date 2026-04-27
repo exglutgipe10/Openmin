@@ -1,11 +1,11 @@
 ---
 tags:
-  - Obsidian
+  - obsidian
 criado: 2024-10-03T12:09:31-03:00
 atualizado: 2024-10-03T12:15:52-03:00
 Atualizado: 2024-10-03T12:15
-Criado: 2024-10-03T12:09:31-03:00
----
+Criado: 2024-10-03T12:09:31-03:00---
+
 <h2>Introdução</h2>
 <p>O Obsidian é uma poderosa ferramenta de gerenciamento de conhecimento que permite criar um &quot;segundo cérebro&quot; digital. Este ebook explora por que o Obsidian se destaca como uma das melhores opções para organizar ideias e informações de forma eficiente e personalizada.</p>
 <h2>Principais Vantagens do Obsidian</h2>

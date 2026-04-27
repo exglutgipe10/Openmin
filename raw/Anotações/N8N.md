@@ -1,16 +1,16 @@
 ---
 tags:
-  - Node
-  - Workflow
-  - Automação
-  - Integração
-  - Gatilho
-  - API
+  - api
+  - automacao
+  - gatilho
+  - integracao
+  - node
+  - workflow
 criado: 2025-04-29T10:26:15-03:00
 atualizado: 2025-05-14T17:30:33-03:00
 Atualizado: 2025-05-14T17:28
-Criado: 2025-04-29T10:26:15-03:00
----
+Criado: 2025-04-29T10:26:15-03:00---
+
 ## 🤔 O que é? 
 O **n8n** é como um _robô assistente digital_ que você programa para fazer tarefas repetitivas automaticamente. Ele conecta diferentes aplicativos e serviços (como Gmail, Google Sheets, bancos de dados, APIs etc.) e faz com que eles “conversem” entre si — sem que você precise ficar clicando em botões ou escrevendo código toda vez.
 

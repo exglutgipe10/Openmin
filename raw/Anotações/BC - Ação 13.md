@@ -1,13 +1,13 @@
 ---
 tags:
-  - Ciclo2
-  - Agência
+  - agencia
+  - ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 **Dia 13: Módulo Concepção de Planejamento e Apresentação.**  
 Basicamente, vais coletar todas as informações necessárias na Integração (lembra da analogia das peças soltas do quebra-cabeça?). Este módulo serve exatamente para te fazer conseguir montar essas peças soltas em um sistema que funcione, e vais aprender como apresentar isso para teu cliente de maneira absolutamente profissional, além de ter um modelo em PowerPoint para editar.

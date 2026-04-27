@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo1
-  - Jornada-Cliente
-  - Agência
+  - agencia
+  - ciclo1
+  - jornada
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
 Atualizado: 2026-04-27
-Criado: 2025-05-14T14:21:35-03:00
----
+Criado: 2025-05-14T14:21:35-03:00---
+
 ## ✅Checkpoint de Conhecimento 006: Fluxo de Vendas Estratégico
 
 > [!Perguntas]

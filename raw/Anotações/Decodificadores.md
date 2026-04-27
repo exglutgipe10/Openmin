@@ -2,11 +2,11 @@
 criado: 2025-04-14T12:10:03-03:00
 atualizado: 2025-04-14T12:13:33-03:00
 tags:
-  - ComfyUI
-  - IA
+  - comfyui
+  - ia
 Atualizado: 2025-04-14T12:13
-Criado: 2025-04-14T12:10:03-03:00
----
+Criado: 2025-04-14T12:10:03-03:00---
+
 
 ![[Pasted image 20250414121327.png]]
 ## NODE: Load VAE

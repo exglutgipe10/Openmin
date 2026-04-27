@@ -5,9 +5,13 @@ aliases: [metricas-marketing, KPIs-marketing, marketing-performance-metrics, met
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [metricas, marketing, performance, KPIs, analytics, dados]
-status: stub
----
+tags:
+  - dados
+  - marketing
+  - metricas
+  - performance
+status: stub---
+
 
 ## Resumo
 

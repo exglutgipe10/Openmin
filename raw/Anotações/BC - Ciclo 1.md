@@ -1,10 +1,10 @@
 ---
 tags:
-  - Agência
+  - agencia
 Curso: Bootcamp - Growth Advisor
 Criado: 2025-04-10T07:36:26-03:00
-Atualizado: 2025-06-16T13:26
----
+Atualizado: 2025-06-16T13:26---
+
 # **Alicerce do profissional mais bem pago do mercado.**
 
 📆 _Duração: 7 dias._

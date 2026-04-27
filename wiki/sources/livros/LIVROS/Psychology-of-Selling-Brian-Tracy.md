@@ -2,8 +2,12 @@
 tipo: nota
 criado: 2026-04-16
 atualizado: 2026-04-16
-tags: [livro, vendas, mindset, disciplina]
----
+tags:
+  - disciplina
+  - livro
+  - mindset
+  - venda---
+
 
 # Psychology of Selling — Brian Tracy
 

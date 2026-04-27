@@ -1,9 +1,8 @@
 ---
-tags:
-  - Estudo
+tags: []
 Atualizado: 2025-06-16T13:33
-Criado: 2025-04-10T02:56:34-03:00
----
+Criado: 2025-04-10T02:56:34-03:00---
+
 
 ## Conexões
 

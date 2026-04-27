@@ -1,14 +1,14 @@
 ---
 tags:
-  - Ciclo1
-  - Agência
-  - Processos
+  - agencia
+  - ciclo1
+  - processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Áudios
 Criado: 2025-05-15T11:52:33-03:00
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ![[Equação de alto valor.jpeg]]
 ![[rugido _ Hotmart Club.ogg]]

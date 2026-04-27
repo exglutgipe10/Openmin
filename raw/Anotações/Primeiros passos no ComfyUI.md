@@ -1,11 +1,11 @@
 ---
 tags:
-  - ComfyUI
+  - comfyui
 criado: 2025-04-25T13:46:45-03:00
 atualizado: 2025-04-25T14:08:34-03:00
 Atualizado: 2025-04-25T14:08
-Criado: 2025-04-25T13:46:45-03:00
----
+Criado: 2025-04-25T13:46:45-03:00---
+
 ### **Objetivo da Aula**
 
 Introduzir os conceitos básicos do ComfyUI para que os alunos percam o medo da interface, entendam sua lógica e saibam resolver erros comuns. Não é um guia completo, mas um ponto de partida para explorar a ferramenta.

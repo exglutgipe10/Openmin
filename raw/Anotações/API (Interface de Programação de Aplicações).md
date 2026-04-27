@@ -1,13 +1,13 @@
 ---
 tags:
-  - Automação
-  - API
-  - Aprofundamento
+  - api
+  - aprofundamento
+  - automacao
 criado: 2025-04-29T10:40:15-03:00
 atualizado: 2026-04-27
 Atualizado: 2026-04-27
-Criado: 2025-04-29T10:40:15-03:00
----
+Criado: 2025-04-29T10:40:15-03:00---
+
 ## 💡 Explicação Simplificada
 
 Uma **API** é um conjunto de **portas e comandos** que um sistema oferece para que outros sistemas possam interagir com ele.  

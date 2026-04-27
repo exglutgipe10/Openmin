@@ -5,9 +5,12 @@ aliases: [venda baseada em contexto, consultive selling]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 10
-tags: [venda, consultivo, vendas, atendimento]
-status: stub
----
+tags:
+  - atendimento
+  - consultivo
+  - venda
+status: stub---
+
 
 ## Resumo
 

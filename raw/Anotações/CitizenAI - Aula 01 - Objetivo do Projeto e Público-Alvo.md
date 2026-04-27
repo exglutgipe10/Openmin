@@ -1,13 +1,13 @@
 ---
 tags:
-  - IA
-  - CitizenBot
+  - citizenbot
+  - ia
 Curso: CitizenAI
 Módulo: 
 Categoria: Aula
 Criado: 2025-04-29
-Atualizado: 2025-05-20T13:11
----
+Atualizado: 2025-05-20T13:11---
+
 ## 💡 Explicação Simplificada
 
 Esta aula apresenta a visão geral do projeto que será desenvolvido: a criação de um **bot de atendimento via WhatsApp**, com **inteligência artificial integrada**. O diferencial do projeto é a **capacidade de interpretar áudios** e oferecer um atendimento mais **humanizado**, **flexível** e sem necessidade de programação.

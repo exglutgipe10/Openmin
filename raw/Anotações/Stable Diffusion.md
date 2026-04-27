@@ -1,11 +1,11 @@
 ---
 tags:
-  - IA
+  - ia
 criado: 2025-04-13T17:17:22-03:00
 atualizado: 2025-04-25T13:48:11-03:00
 Atualizado: 2025-04-25T13:48
-Criado: 2025-04-13T17:17:22-03:00
----
+Criado: 2025-04-13T17:17:22-03:00---
+
 Stable Diffusion é um modelo de aprendizado profundo de texto para imagem, lançado em 2022. É usado principalmente para gerar imagens detalhadas condicionadas a descrições de texto, embora também possa ser aplicado a outras tarefas, como preenchimento, pintura e traduções de imagem para imagem, através de prompts de texto.
 
 

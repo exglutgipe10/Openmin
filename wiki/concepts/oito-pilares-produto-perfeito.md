@@ -4,9 +4,14 @@ title: "Os 8 Pilares de um Produto Perfeito"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 1
-tags: [produto, copywriting, oferta, launch, validacao, infoproduto]
-status: stable
----
+tags:
+  - copywriting
+  - infoproduto
+  - launch
+  - produto
+  - validacao
+status: stable---
+
 
 # Os 8 Pilares de um Produto Perfeito
 

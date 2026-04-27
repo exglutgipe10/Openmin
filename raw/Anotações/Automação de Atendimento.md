@@ -1,13 +1,13 @@
 ---
 tags:
-  - IA
-  - Conceito
-  - Aprofundamento
+  - aprofundamento
+  - conceito
+  - ia
 criado: 2025-04-29T02:26:25-03:00
 atualizado: 2025-05-14T17:31:02-03:00
 Atualizado: 2025-05-14T17:29
-Criado: 2025-04-29T02:26:25-03:00
----
+Criado: 2025-04-29T02:26:25-03:00---
+
 ## 🤔 O que é?
 
 É o uso de **tecnologias** para **responder perguntas, resolver problemas e interagir com clientes** sem precisar de um ser humano em tempo real.

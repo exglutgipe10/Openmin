@@ -5,9 +5,16 @@ aliases: [capes, classificacao-capes, qualis, publicação acadêmica, periódic
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [capes, academia, publicação, periódicos, classificação, qualis, educação-brasileira]
-status: stub
----
+tags:
+  - academia
+  - capes
+  - classificacao
+  - educacao-brasileira
+  - periodicos
+  - publicacao
+  - qualis
+status: stub---
+
 
 # CAPES
 

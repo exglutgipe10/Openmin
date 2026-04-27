@@ -5,9 +5,16 @@ aliases: [apresentacao, presentation, pitch, apresentar proposta, meeting presen
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [apresentacao, vendas, pitch, proposta, reuniao, presentation, commercial]
-status: draft
----
+tags:
+  - apresentacao
+  - pitch
+  - presentation
+  - proposta
+  - reuniao
+  - venda
+  - vendas
+status: draft---
+
 
 # Apresentação
 

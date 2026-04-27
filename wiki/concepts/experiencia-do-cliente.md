@@ -4,9 +4,13 @@ title: "Experiência do Cliente"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 2
-tags: [cx, cliente, experiencia, jornada, retencao]
-status: draft
----
+tags:
+  - cliente
+  - experiencia
+  - jornada
+  - retencao
+status: draft---
+
 
 # Experiência do Cliente
 

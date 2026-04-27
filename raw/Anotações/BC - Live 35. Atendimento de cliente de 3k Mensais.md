@@ -1,16 +1,16 @@
 ---
 tags:
-  - Agência
-  - Atendimento
-  - Gestão
-  - Ciclo2
+  - agencia
+  - atendimento
+  - ciclo2
+  - gestao
 Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-06-14
 Atualizado: 2026-04-27
-
 ---
+
 
 ## Conexões
 

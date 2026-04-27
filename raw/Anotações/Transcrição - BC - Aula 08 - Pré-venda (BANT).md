@@ -1,16 +1,16 @@
 ---
 tags:
-  - Prospecção
-  - Ciclo1
-  - Processos
-  - Agência
+  - agencia
+  - ciclo1
+  - processos
+  - prospeccao
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:38:37
-Atualizado: 2026-04-27
----
+Atualizado: 2026-04-27---
+
 
 ---
 ## Notas Relacionadas

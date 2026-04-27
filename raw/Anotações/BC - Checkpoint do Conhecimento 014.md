@@ -1,15 +1,15 @@
 ---
 tags:
-  - Agência
-  - Produto
-  - Copywriting
-  - Ciclo2
+  - agencia
+  - ciclo2
+  - copywriting
+  - produto
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Checkpoint
 Criado: 2025-05-18
-Atualizado: 2025-06-16T13:27
----
+Atualizado: 2025-06-16T13:27---
+
 
 ---
 # ✅Checkpoint de Conhecimento 014: Equação dos 4P’s da Persuasão

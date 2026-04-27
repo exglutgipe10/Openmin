@@ -1,15 +1,15 @@
 ---
 tags:
-  - IA
-  - Nicho
-  - Atendimento
-  - CitizenBot
+  - atendimento
+  - citizenbot
+  - ia
+  - nicho
 Curso: CitizenAI
 Módulo: 
 Categoria: Ação
 Criado: 2025-04-29T02:43:06-03:00
-Atualizado: 2025-05-20T13:11
----
+Atualizado: 2025-05-20T13:11---
+
 ## 💡 Explicação Simplificada
 
 Essa aula mostra **onde você pode aplicar o bot com inteligência artificial** para vender sua solução. Cada nicho tem desafios específicos, mas todos compartilham uma dor comum: dificuldade em atender com rapidez e qualidade. O bot entra como um **"atendente auxiliar"**, coletando as informações iniciais e deixando o trabalho mais fácil, rápido e lucrativo para o humano.

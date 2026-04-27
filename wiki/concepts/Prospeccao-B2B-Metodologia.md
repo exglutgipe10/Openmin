@@ -2,10 +2,14 @@
 tipo: concept
 titulo: Prospecção B2B — 7 Abordagens
 criado: 2026-04-19
-tags: [prospeccao, b2b, vendas, abordagem]
+tags:
+  - abordagem
+  - b2b
+  - prospeccao
+  - venda
 fonte: raw/sources/blackbook/bb-1.md
-status: stable
----
+status: stable---
+
 
 # Prospecção B2B — Metodologia BlackBook
 

@@ -5,7 +5,7 @@ titulo: "MOC - Vendas / SDR"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
-tags: [moc, vendas, sdr]
+tags: [moc, venda, sdr]
 fonte: manual
 agente_criador: manual
 links_relacionados: []
@@ -28,7 +28,7 @@ O funil de vendas da [[wiki/entities/organizacoes/agencia-spartana]] é alimenta
 
 - [[wiki/questions/prospeccao-fanatica]] — Resumo Jeb Blount sobre prospecção
 - [[wiki/questions/dores-nicho-oticas]] — Dores específicas do nicho de oticas
-- [[LLM-WIKI]] — �ndice do LLM Wiki
+- [[LLM-WIKI]] — �ndice do LLM Wiki
 
 ## Projetos Vinculados
 

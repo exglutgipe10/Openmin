@@ -1,13 +1,13 @@
 ---
 tags:
-  - marketing
+  - aprofundamento
   - conceito
-  - Aprofundamento
+  - marketing
 criado: 2025-04-26T00:25:45-03:00
 atualizado: 2025-04-29T14:22:32-03:00
 Atualizado: 2026-04-27T14:22
-Criado: 2025-04-26T00:25:45-03:00
----
+Criado: 2025-04-26T00:25:45-03:00---
+
 
 ## Conexões
 

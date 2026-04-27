@@ -4,8 +4,12 @@ date_created: 2026-04-23
 date_updated: 2026-04-23
 type: concept
 status: stub
-tags: [vendas, clientes, retencao, successao]
----
+tags:
+  - clientes
+  - retencao
+  - successao
+  - venda---
+
 
 # Retenção de Clientes
 

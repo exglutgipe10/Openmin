@@ -4,9 +4,15 @@ title: "Crescimento"
 date_created: 2026-04-27
 date_updated: 2026-04-27
 source_count: 0
-tags: [crescimento, growth, expansao, receita, escalar, metricas]
-status: draft
----
+tags:
+  - crescimento
+  - escala
+  - expansao
+  - growth
+  - metricas
+  - receita
+status: draft---
+
 
 # Crescimento
 

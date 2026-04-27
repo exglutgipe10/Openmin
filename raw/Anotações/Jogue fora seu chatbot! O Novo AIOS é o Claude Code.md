@@ -7,12 +7,12 @@ published: 2026-04-07
 created: 2026-04-22
 description: "Um AI \"Operational System\" (AI OS) é o novo modelo que TODA empresa vai precisar implementar nos próximos 12 meses e nesse vídeo eu mostro como ele funciona! 🚀 QUER EMPREENDER COM IA?A Accelera 3"
 tags:
+  - "aios"
   - "clippings"
-  - "AIOS"
-  - "Kelvin-Cleito"
-  - "IA"
-  - "Infraestrutura"
----
+  - "ia"
+  - "kelvin-cleito"
+  - "Infraestrutura"---
+
 ![](https://www.youtube.com/watch?v=bothSW8gdhI)
 
 Um AI "Operational System" (AI OS) é o novo modelo que TODA empresa vai precisar implementar nos próximos 12 meses e nesse vídeo eu mostro como ele funciona!  
