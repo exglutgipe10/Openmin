@@ -3,7 +3,6 @@ tags:
   - Margem
   - Agência
   - Produto
-  - flashcards
   - Ciclo2
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos

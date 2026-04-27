@@ -2,7 +2,6 @@
 tags:
   - Execução
   - Princípios
-  - "#flashcards"
   - Ciclo1
   - Agência
 Curso: Bootcamp - Growth Advisor

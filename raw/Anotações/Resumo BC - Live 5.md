@@ -1,7 +1,6 @@
 ---
 tags:
   - Resumo
-  - "#flashcards"
   - Lives
   - Ciclo1
 Curso: Bootcamp - Growth Advisor
