@@ -39,6 +39,7 @@ Pense numa feira livre. Milhares de pessoas passam pelos corredores. Algumas par
 - [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 - [[🧠 Copywriting]]
 - [[🧠 Lead Qualificado]]
+- [[wiki/concepts/funil|Funil]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

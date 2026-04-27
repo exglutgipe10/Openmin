@@ -29,6 +29,7 @@ Atualizado: 2026-04-27
 - [[wiki/concepts/precificacao-estrategica|Precificação Estratégica]] — Complexidade do funil como variável de precificação
 - [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
 - [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
+- [[wiki/concepts/entrega|Entrega]] — ✅ criado 2026-04-27
 - [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
 - [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
 - [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27

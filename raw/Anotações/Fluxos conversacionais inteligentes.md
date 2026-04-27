@@ -38,6 +38,7 @@ Imagine um guia turístico digital que te faz perguntas, entende o que você que
 
 - [[Bots de WhatsApp]]
 - [[Automação de Atendimento]]
+- [[wiki/concepts/fluxo|Fluxo]] — ✅ criado 2026-04-27
 - [[Inteligência Artificial]]
 
 ---

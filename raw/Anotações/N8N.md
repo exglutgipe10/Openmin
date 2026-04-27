@@ -52,6 +52,7 @@ Você decide a ordem e o que cada estação faz, visualmente.
 - [[API (Interface de Programação de Aplicações)]]
 - [[Webhook]]
 - [[No-Code]]
+- [[wiki/concepts/workflow|Workflow]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

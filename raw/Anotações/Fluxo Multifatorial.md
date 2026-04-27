@@ -42,3 +42,4 @@ Também não adianta ter um site bonito se o produto não entrega o que promete.
 - [[wiki/concepts/funil-de-vendas]]
 - [[wiki/concepts/gestao-de-resultados]]
 - [[wiki/concepts/crm]]
+- [[wiki/concepts/fluxo|Fluxo]] — ✅ criado 2026-04-27

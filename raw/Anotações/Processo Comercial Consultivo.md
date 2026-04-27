@@ -34,3 +34,4 @@ Em resumo, é um processo onde a **venda é consequência de um bom diagnóstico
 - [[wiki/concepts/proposta-unica-de-valor]]
 - [[wiki/concepts/atendimento-claro]]
 - [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/processo|Processo]] — ✅ criado 2026-04-27

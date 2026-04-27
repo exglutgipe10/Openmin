@@ -13,6 +13,7 @@ Criado: 2025-04-26T00:25:45-03:00
 
 - [[wiki/concepts/prospeccao-b2b-metodologia]]
 - [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/qualificacao-leads|Qualificação de Leads]] — ✅ criado 2026-04-27
 - [[wiki/concepts/atendimento-claro]]
 - [[wiki/concepts/precificacao-estrategica]]
 

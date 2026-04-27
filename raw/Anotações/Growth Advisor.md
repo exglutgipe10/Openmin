@@ -13,6 +13,7 @@ Atualizado: 2025-05-14T15:43
 - [[wiki/concepts/growth-advisor]]
 - [[wiki/concepts/gestao-de-resultados]]
 - [[wiki/concepts/product-market-fit]]
+- [[wiki/concepts/crescimento|Crescimento]] — ✅ criado 2026-04-27
 
 ## O que é ser um Growth Advisor (de verdade)?
 

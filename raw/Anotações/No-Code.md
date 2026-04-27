@@ -36,6 +36,7 @@ Criado: 2025-04-29T02:32:55-03:00
 - [[Inteligência Artificial]]
 - [[Citizen Developer]]
 - [[Bots de WhatsApp]]
+- [[wiki/concepts/workflow|Workflow]] — ✅ criado 2026-04-27
 ---
 ## 🌟 Recap
 

@@ -4,7 +4,7 @@ tags:
   - Persuasão
   - Neuromarketing
   - Copywriting
-Atualizado: 2025-05-17T10:25
+Atualizado: 2026-04-27
 Criado: 2025-05-03T12:08:27-03:00
 ---
 ## 🤔 O que é?

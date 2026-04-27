@@ -338,6 +338,36 @@ source_count: ~400+
 ### Sales & Business
 
 
+- [[wiki/concepts/publico]] — Público (alvo de marketing)
+- [[wiki/concepts/audiencia]] — Audiência (quem consome conteúdo)
+- [[wiki/concepts/comunidade]] — Comunidade (grupo com pertencimento)
+- [[wiki/concepts/engajamento]] — Engajamento (interação e conexão)
+- [[wiki/concepts/acao]] — Ação (comportamento desejado)
+- [[wiki/concepts/conversao]] — Conversão (interesse vira resultado)
+- [[wiki/concepts/retencao]] — Retenção (manter clientes ao longo do tempo)
+- [[wiki/concepts/lealdade]] — Lealdade (vínculo duradouro com a marca)
+- [[wiki/concepts/fidelizacao]] — Fidelização (estratégias de vínculo)
+- [[wiki/concepts/indicacao]] — Indicação (recomendação espontânea)
+- [[wiki/concepts/referral]] — Referral (programa estruturado de indicação)
+- [[wiki/concepts/viral]] — Viral (compartilhamento exponencial)
+- [[wiki/concepts/spread]] — Spread (disseminação orgânica)
+- [[wiki/concepts/impression]] — Impression (exibição de anúncio)
+- [[wiki/concepts/clique]] — Clique (ato de clicar, CTR)
+- [[wiki/concepts/comunicacao]] — Comunicação (transmissão clara e persuasiva)
+- [[wiki/concepts/escrita]] — Escrita (arte de articular ideias em texto)
+- [[wiki/concepts/venda-consultiva]] — Venda Consultiva (compreender antes de vender)
+- [[wiki/concepts/qualificacao-leads]] — Qualificação de Leads (identificar oportunidades)
+- [[wiki/concepts/nutricao-leads]] — Nutrição de Leads (relacionamento progressivo)
+- [[wiki/concepts/midia-paga]] — Mídia Paga (tráfego pago, ads)
+- [[wiki/concepts/trafego]] — Tráfego (visitantes qualificados)
+- [[wiki/concepts/seo]] — SEO (otimização para buscas)
+- [[wiki/concepts/conteudo]] — Conteúdo (material para atraer e nutrir)
+- [[wiki/concepts/social-media]] — Social Media (redes sociais)
+- [[wiki/concepts/email-marketing]] — E-mail Marketing (canal direto de nutrição)
+- [[wiki/concepts/copy]] — Copy (texto persuasivo para vendas)
+- [[wiki/concepts/posicionamento]] — Posicionamento (lugar mental na mente do cliente)
+- [[wiki/concepts/marca]] — Marca (percepções e experiências do cliente)
+- [[wiki/concepts/avatar]] — Avatar (perfil ideal do cliente)
 - [[wiki/concepts/gatilhos-mentais]] — Gatilhos Mentais (persuasão, neuromarketing)
 - [[wiki/concepts/fidelizacao-e-ltv]] — Fidelização e LTV (Lifetime Value)
 - [[wiki/concepts/processo-comercial-consultivo]] — Processo Comercial Consultivo
@@ -363,9 +393,34 @@ source_count: ~400+
 - [[wiki/concepts/objetivo-SMART]] — Objetivo SMART (metas efetivas)
 - [[wiki/concepts/atendimento-claro]] — Atendimento Claro (comunicação direta)
 - [[wiki/concepts/funil-de-vendas]] — Funil de Vendas
+- [[wiki/concepts/sistemas]] — Sistemas (processos + ferramentas + pessoas)
+- [[wiki/concepts/processo]] — Processo (etapas ordenadas e reproduzíveis)
+- [[wiki/concepts/fluxo]] — Fluxo (movimento entre etapas)
+- [[wiki/concepts/workflow]] — Workflow (fluxo de trabalho automatizado)
+- [[wiki/concepts/funil]] — Funil (modelo de conversão visual)
+- [[wiki/concepts/pipeline]] — Pipeline (gestão de oportunidades de venda)
+- [[wiki/concepts/geracao-leads]] — Geração de Leads (aquisição de contatos)
+- [[wiki/concepts/captacao-leads]] — Captação de Leads (captura de dados)
+- [[wiki/concepts/producao]] — Produção (criação e execução do serviço)
+- [[wiki/concepts/entrega]] — Entrega (handoff ao cliente)
+- [[wiki/concepts/escala]] — Escala (replicação em volume)
+- [[wiki/concepts/crescimento]] — Crescimento (expansão de métricas de negócio)
 - [[wiki/concepts/precificacao-estrategica]] — Precificação Estratégica de Serviços
 - [[wiki/concepts/neuromarketing]] — Neuromarketing
-- [[wiki/concepts/crm]] — CRM
+- [[wiki/concepts/prova-social]] — Prova Social
+- [[wiki/concepts/criatividade]] — Criatividade (processo criativo em marketing)
+- [[wiki/concepts/gestalt]] — Gestalt (psicologia da forma, design)
+- [[wiki/concepts/storytelling]] — Storytelling (arte da narrativa persuasiva)
+- [[wiki/concepts/swipe-file]] — Swipe File (coleção de referências de copy)
+- [[wiki/concepts/copywriting]] — Copywriting (redação persuasiva, texto de vendas)
+- [[wiki/concepts/landing-page]] — Landing Page (página de conversão)
+- [[wiki/concepts/capes]] — CAPES (agência de fomento à pesquisa)
+- [[wiki/concepts/canvas]] — Canvas (ferramenta de modelagem de negócio)
+- [[wiki/concepts/business-model-canvas]] — Business Model Canvas (BMC, Osterwalder)
+- [[wiki/concepts/proposta-comercial]] — Proposta Comercial (artefato de vendas B2B)
+- [[wiki/concepts/orcamento]] — Orçamento (gestão de custos de projeto)
+- [[wiki/concepts/autoridade]] — Autoridade (gatilho de persuasão, Cialdini)
+- [[wiki/concepts/retencao-de-clientes]] — Retenção de Clientes
 - [[wiki/concepts/automacoes]] — Automações
 - [[wiki/concepts/bots-whatsapp]] — Bots de WhatsApp
 - [[wiki/concepts/automacao-de-atendimento]] — Automação de Atendimento

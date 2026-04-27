@@ -37,6 +37,7 @@ Automação é como contratar um funcionário fantasma que nunca se cansa, não 
 - [[CRM (Customer Relationship Management)]]
 - [[🧠 Produtividade]]
 - [[Sistemas de Workflow]]
+- [[wiki/concepts/sistemas|Sistemas]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

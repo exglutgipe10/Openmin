@@ -37,6 +37,7 @@ Pense em uma esteira de aeroporto. Cada bagagem passa por pontos específicos: r
 - [[🧠 Produtividade]]
 - [[🧠 Gestão de Projetos]]
 - [[🧠 SOPs (Standard Operating Procedures)]]
+- [[wiki/concepts/sistemas|Sistemas]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

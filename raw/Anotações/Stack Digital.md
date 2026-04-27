@@ -37,6 +37,7 @@ Um bom profissional não carrega um caminhão de ferramentas — carrega apenas 
 - [[Funil de Vendas]]
 - [[Sistemas de Workflow]]
 - [[Precificação Estratégica]]
+- [[wiki/concepts/workflow|Workflow]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

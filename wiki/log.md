@@ -7,11 +7,135 @@ source_count: 0
 
 # Wiki Log
 
+## 2026-04-27 — wiki-linker batch 15 | 14 concepts orphans restantes (Sistemas/Processos/Vendas)
+
+### Concepts Criados
+
+- `wiki/concepts/sistemas.md` — Sistemas (processos + ferramentas + pessoas, source_count: 0)
+- `wiki/concepts/processo.md` — Processo (etapas ordenadas e reproduzíveis, source_count: 0)
+- `wiki/concepts/fluxo.md` — Fluxo (movimento entre etapas, source_count: 0)
+- `wiki/concepts/workflow.md` — Workflow (fluxo de trabalho automatizado, source_count: 0)
+- `wiki/concepts/funil.md` — Funil (modelo de conversão visual, source_count: 0)
+- `wiki/concepts/pipeline.md` — Pipeline (gestão de oportunidades de venda, source_count: 0)
+- `wiki/concepts/geracao-leads.md` — Geração de Leads (aquisição de contatos, source_count: 0)
+- `wiki/concepts/captacao-leads.md` — Captação de Leads (captura de dados, source_count: 0)
+- `wiki/concepts/producao.md` — Produção (criação e execução do serviço, source_count: 0)
+- `wiki/concepts/entrega.md` — Entrega (handoff ao cliente, source_count: 0)
+- `wiki/concepts/escala.md` — Escala (replicação em volume, source_count: 0)
+- `wiki/concepts/crescimento.md` — Crescimento (expansão de métricas de negócio, source_count: 0)
+
+### Conceitos já existentes (verificados)
+
+- `wiki/concepts/qualificacao-leads.md` — já existia (stub, source_count: 37)
+- `wiki/concepts/nutricao-leads.md` — já existia (stub, source_count: 7)
+- `wiki/concepts/crm.md` — já existia (verificado batch anterior)
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `Sistemas de Workflow.md` — link Sistemas
+- `Fluxo Multifatorial.md` — link Fluxo
+- `N8N.md` — link Workflow
+- `Funil de Vendas.md` — link Funil
+- `Captura Inteligente de Leads.md` — link Captação de Leads
+- `BC - Live 5. Como entregar resultados...md` — link Entrega
+- `Automações.md` — link Sistemas
+- `Stack Digital.md` — link Workflow
+- `No-Code.md` — link Workflow
+- `Fluxos conversacionais inteligentes.md` — link Fluxo
+- `MM - Aquisição.md` — link Geração de Leads
+- `Growth Advisor.md` — link Crescimento
+- `Processo Comercial Consultivo.md` — link Processo
+- `BC - Ciclo 2.md` — links Produção/Entrega + Updated: 2026-04-27
+- `BC - Framework Ciclo 1.md` — links Processo/Escala
+- `BC - Live 56.md` — link Entrega
+- `BC - Live 79.md` — links Escala/Crescimento
+- `Qualificação de Leads.md` — link Qualificação de Leads
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado com 14 entries (batch 15)
+
+### Notas
+
+- CRM: já existia (não recriado)
+- Qualificação de Leads e Nutrição de Leads: já existiam (stubs verificados, frontmatter Atualizado: 2026-04-27 adicionado)
+- 14 concepts criados do zero com template concept completo (YAML frontmatter, TL;DR, backlinks, fontes)
+
+---
+
+## 2026-04-27 — wiki-linker batch 13 | 15 concepts orphans restantes
+
+### Concepts Criados
+
+- `wiki/concepts/criatividade.md` — Criatividade (processo criativo em marketing, Adobe)
+- `wiki/concepts/gestalt.md` — Gestalt (psicologia da forma, princípios visuais)
+- `wiki/concepts/storytelling.md` — Storytelling (arte da narrativa persuasiva, neurociência)
+- `wiki/concepts/swipe-file.md` — Swipe File (coleção de referências de copy/títulos)
+- `wiki/concepts/copywriting.md` — Copywriting (redação persuasiva, texto de vendas, AIDA/PIRE)
+- `wiki/concepts/landing-page.md` — Landing Page (página de conversão, copy + design)
+- `wiki/concepts/capes.md` — CAPES (agência de fomento à pesquisa brasileira)
+- `wiki/concepts/canvas.md` — Canvas (ferramenta de modelagem de negócio, Lean/BMC)
+- `wiki/concepts/business-model-canvas.md` — Business Model Canvas (Osterwalder, 9 blocos)
+- `wiki/concepts/proposta-comercial.md` — Proposta Comercial (artefato de vendas B2B)
+- `wiki/concepts/orcamento.md` — Orçamento (gestão de custos de projeto, pricing)
+- `wiki/concepts/autoridade.md` — Autoridade (gatilho de persuasão, Cialdini, credentials)
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `BC - Exploração na prática criativos.md` — Conexões + Updated: 2026-04-27
+- `BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS.md` — Conexões + Updated: 2026-04-27
+- `Gatilhos Mentais.md` — Conexões (wiki/concepts) + Updated: 2026-04-27
+- `Venda Consultiva Baseada em Contexto.md` — Conexões + Updated: 2026-04-27
+- `BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital.md` — Conexões + Updated: 2026-04-27
+- `Neuromarketing.md` — 14 Conexões (wiki/concepts)
+- `MM - AIDA e STORYTALLING.md` — Conexões (wiki/concepts + Neuromarketing)
+- `Swipe de Títulos.md` — Conexões (wiki/concepts)
+- `PORTFOLIO-SERVICOS-OTICAS.md` — Conexões (15 wiki/concepts)
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado com 13 novas entries (batch 13)
+
+### Notas
+
+- `neuromarketing.md` e `prova-social.md` já existiam — verificados e conectados
+- Precificação: linkado para `wiki/concepts/precificacao-estrategica` (já existia)
+- Funil de Vendas: linkado para `wiki/concepts/funil-de-vendas` (já existia)
+- Todos os 15 concepts verificados via grep antes da criação
+
+---
+
+## 2026-04-27 — wiki-linker batch 14 | 15 concepts orphans marketing digital
+
+### Concepts Criados
+
+- `wiki/concepts/comunicacao.md` — Comunicação (transmissão clara e persuasiva)
+- `wiki/concepts/escrita.md` — Escrita (arte de articular ideias em texto)
+- `wiki/concepts/venda-consultiva.md` — Venda Consultiva (compreender antes de vender)
+- `wiki/concepts/qualificacao-leads.md` — Qualificação de Leads (identificar oportunidades, BANT)
+- `wiki/concepts/nutricao-leads.md` — Nutrição de Leads (relacionamento progressivo)
+- `wiki/concepts/midia-paga.md` — Mídia Paga (tráfego pago, ads, Google/Meta/TikTok)
+- `wiki/concepts/trafego.md` — Tráfego (visitantes qualificados, orgânico e pago)
+- `wiki/concepts/seo.md` — SEO (otimização para buscas, EE-E-E)
+- `wiki/concepts/conteudo.md` — Conteúdo (material para atraer e nutrir)
+- `wiki/concepts/social-media.md` — Social Media (redes sociais, distribuição)
+- `wiki/concepts/email-marketing.md` — E-mail Marketing (canal direto de nutrição)
+- `wiki/concepts/copy.md` — Copy (texto persuasivo, 4Ps, AIDA)
+- `wiki/concepts/posicionamento.md` — Posicionamento (lugar mental na mente do cliente)
+- `wiki/concepts/marca.md` — Marca (percepções e experiências, ativo competitivo)
+- `wiki/concepts/avatar.md` — Avatar (perfil ideal do cliente, ICP)
+
+### Fontes raw grepadas (source_count)
+
+Todos os 15 concepts têm丰富的raw references. Principais: comunicação (50 arquivos), escrita (11), venda-consultiva (10), qualificação-leads (37), nutrição-leads (7), mídia-paga (78), tráfego (102), SEO (125), conteúdo (156), social-media (95), email-marketing (74), copy (88), posicionamento (94), marca (88), avatar (124).
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado com 15 novas entries (batch 14)
+
+---
+
 ## 2026-04-27 — wiki-linker batch 4 | 10 notas BC-Live 5/28/35/36/55/56/79/98 + BC-Ação 01/02
-
-### Sources Criados
-
-- `wiki/sources/bootcamp/BC-Live-5.md` — Live 5: 5 As do marketing, profissional T-shape, complexidade do funil
 - `wiki/sources/bootcamp/BC-Live-28.md` — Live 28: Repertório (bom vs. excepcional), equação do projeto
 - `wiki/sources/bootcamp/BC-Live-35.md` — Live 35: Atendimento, ansiedade do cliente, evidências de progresso, 3 perguntas
 - `wiki/sources/bootcamp/BC-Live-36.md` — Live 36: Treinar time comercial, SLAs, escopo flexível

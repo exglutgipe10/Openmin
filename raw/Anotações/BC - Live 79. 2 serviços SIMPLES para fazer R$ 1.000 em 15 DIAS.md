@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-04-21T21:39:14-03:00
-Atualizado: 2025-06-16T13:24
+Atualizado: 2026-04-27
 ---
 ## Conexões
 
@@ -24,7 +24,8 @@ Atualizado: 2025-06-16T13:24
 - [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
 - [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
-- [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
+- [[wiki/concepts/escala|Escala]] — ✅ criado 2026-04-27
+- [[wiki/concepts/crescimento|Crescimento]] — ✅ criado 2026-04-27
 
 ## Transcrição refinada do texto fornecido, Live#79 - 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS
 

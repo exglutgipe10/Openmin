@@ -674,4 +674,5 @@ Tá cheio de cliente querendo pagar 3 mil. A gente só precisa ter as habilidade
 
 - [[gestao-de-resultados]] — Métrica central e objetivos SMART nas reuniões semanais
 - [[atendimento-claro]] — Equação do projeto (CI + VA + AC + RI)
+- [[wiki/concepts/entrega|Entrega]] — ✅ criado 2026-04-27
 - [[retencao-de-clientes]] — Retenção por longos períodos via reuniões estruturadas

@@ -710,3 +710,5 @@ FASE 3: Execução Cíclica e Otimização (Contínuo)
 - [[wiki/concepts/growth-advisor]]
 - [[wiki/concepts/funil-de-vendas]]
 - [[wiki/concepts/automacoes]]
+- [[wiki/concepts/processo|Processo]] — ✅ criado 2026-04-27
+- [[wiki/concepts/escala|Escala]] — ✅ criado 2026-04-27

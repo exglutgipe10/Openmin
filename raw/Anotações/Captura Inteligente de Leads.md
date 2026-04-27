@@ -39,6 +39,7 @@ Imagine que em vez de jogar a mesma isca para todos os peixes, você **escolhe a
 - [[Fluxos conversacionais inteligentes]]
 - [[Automação de Atendimento]]
 - [[CRM (Customer Relationship Management)]]
+- [[wiki/concepts/captacao-leads|Captação de Leads]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo
