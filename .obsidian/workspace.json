@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Diário/2026-04-23.md",
+                "file": "raw/Diário/2026-04-27.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-23"
+              "title": "2026-04-27"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Diário/2026-04-23.md",
+                "file": "raw/Diário/2026-04-27.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-23"
+              "title": "Gráfico de 2026-04-27"
             }
           },
           {
@@ -236,6 +236,7 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Diário/2026-04-23.md",
     "raw/Diário/2026-04-22.md",
     "raw/Diário/2026-04-27.md",
     "raw/1. Projetos/Marketing e Vendas/EVD/Aqui primeiro/Nível 3 - Facebook Ads. Setup, Escala e Contingência.md",
@@ -248,7 +249,6 @@
     "raw/Diário/2026-04-26.md",
     "raw/Diário/2026-04-25.md",
     "raw/Diário/2026-04-24.md",
-    "raw/Diário/2026-04-23.md",
     "raw/Anotações/2026-04-28.md",
     "raw/Recursos/Modelos/BlackCamp - Dia.md",
     "raw/Recursos/Modelos/Livro.md",
