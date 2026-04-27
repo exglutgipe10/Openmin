@@ -3,7 +3,7 @@ tags:
   - diário
 data: <% tp.date.now("YYYY-MM-DD") %>
 Atualizado: <% tp.file.last_modified_date("YYYY-MM-DD HH:mm:ss") %>
-humor: <% tp.system.prompt("Como está o seu humor hoje?", "triste, chateado, neutro, feliz, empolgado") %>
+humor:
 ---
 
 <%*
@@ -46,8 +46,17 @@ tR += `> — ${phrase.author}\n`;
 
 ---
 
-## ✅ Tarefas do dia
+## 🧠 Tarefas Atrasadas
 
+```tasks
+not done
+due before today
+sort by due
+```
+
+---
+
+## ✅ Tarefas de Hoje
 
 ```tasks
 not done
@@ -55,15 +64,9 @@ due today
 sort by due
 ```
 
-### 🧠 Tarefas Atrasadas
+---
 
-```tasks
-not done
-due today
-sort by due
-```
-
-### ⏳ Tarefas de Amanhã
+## ⏳ Tarefas de Amanhã
 
 ```tasks
 not done
@@ -71,7 +74,9 @@ due tomorrow
 sort by due
 ```
 
-### 🛸 Tarefas Futuras
+---
+
+## 🛸 Tarefas Futuras
 
 ```tasks
 not done

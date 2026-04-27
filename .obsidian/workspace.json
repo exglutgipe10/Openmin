@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Diário/2026-04-23.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-27"
+              "title": "2026-04-23"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Diário/2026-04-23.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-27"
+              "title": "Gráfico de 2026-04-23"
             }
           },
           {
@@ -236,6 +236,8 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Diário/2026-04-22.md",
+    "raw/Diário/2026-04-27.md",
     "raw/1. Projetos/Marketing e Vendas/EVD/Aqui primeiro/Nível 3 - Facebook Ads. Setup, Escala e Contingência.md",
     "raw/Recursos/Modelos/Nota.md",
     "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
@@ -243,9 +245,7 @@
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
     "raw/Recursos/Aprendizados/Session-2026-04-23-2301.md",
     "raw/1. Projetos/IA/ComfyUI/ComfyUI.md",
-    "raw/Diário/2026-04-22.md",
     "raw/Diário/2026-04-26.md",
-    "raw/Diário/2026-04-27.md",
     "raw/Diário/2026-04-25.md",
     "raw/Diário/2026-04-24.md",
     "raw/Diário/2026-04-23.md",
