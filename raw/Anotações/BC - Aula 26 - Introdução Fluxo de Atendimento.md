@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Aula
 Criado: 2025-05-29
-Atualizado: 2025-06-18T07:44
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -79,6 +79,7 @@ A função do **fluxo de atendimento estruturado** é **mostrar que o trabalho e
 - [[Subjetividade em Serviços Intelectuais]]
 - [[Clarity Before Action]]
 - [[Transcrição - BC - Aula 26 - Introdução Fluxo de Atendimento]]
+- [[wiki/sources/bootcamp/BC-Aula-26.md|BC - Aula 26]] — ✅ criado
 
 ---
 ## 🌟 Resumo

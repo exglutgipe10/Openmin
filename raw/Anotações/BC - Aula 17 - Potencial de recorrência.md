@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -88,3 +88,5 @@ Um produto com recorrência é como ter **uma fonte instalada na casa do cliente
 - Mais do que faturamento único, é sobre **criar uma máquina de receita previsível**
 
 ---
+
+[[wiki/sources/bootcamp/BC-Aula-17-Potencial-de-Recorrencia|BC - Aula 17 - Potencial de recorrência]] — ✅ criado

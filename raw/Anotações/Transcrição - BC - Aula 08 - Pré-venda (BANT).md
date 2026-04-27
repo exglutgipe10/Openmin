@@ -9,12 +9,13 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:38:37
-Atualizado: 2025-06-16T13:29
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 08 - Pré-venda (BANT)]]
+[[wiki/sources/bootcamp/BC-Aula-08-Transcricao.md|Transcrição - BC - Aula 08]] — ✅ criado
 [[BC - Checkpoint do Conhecimento 010]]
 [[BC - Ciclo 1]]
 

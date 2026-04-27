@@ -10,12 +10,13 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:08:07
-Atualizado: 2025-06-16T13:29
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 07 - Visão macro da linha do tempo do projeto]]
+[[wiki/sources/bootcamp/BC-Aula-07-Transcricao.md|Transcrição - BC - Aula 07]] — ✅ criado
 [[wiki/sources/bootcamp/BC-Checkpoint-009|Checkpoint do Conhecimento 009]] — ✅ criado
 [[BC - Ciclo 1]]
 

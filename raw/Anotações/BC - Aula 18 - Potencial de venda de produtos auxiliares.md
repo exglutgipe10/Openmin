@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -99,3 +99,5 @@ Empiricus → Produto de R$ 5/mês → Familiarização → Venda de produto de 
 - Foco no cliente = mais lucro, mais retenção, mais crescimento
 
 ---
+
+[[wiki/sources/bootcamp/BC-Aula-18-Produtos-Auxiliares|BC - Aula 18 - Potencial de venda de produtos auxiliares]] — ✅ criado

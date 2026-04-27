@@ -9,7 +9,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -80,4 +80,6 @@ Resultado: **produto com alta rotatividade + boa margem + entrega fluida** = neg
 - Tornar a entrega fluida é uma das formas mais rápidas de **aumentar margem e reduzir desgaste**
 
 ---
+
+[[wiki/sources/bootcamp/BC-Aula-19-Facilidade-de-Entrega|BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]] — ✅ criado
 

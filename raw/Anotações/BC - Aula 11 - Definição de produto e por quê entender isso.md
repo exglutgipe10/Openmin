@@ -8,7 +8,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
-Atualizado: 2025-06-16T13:27
+Atualizado: 2026-04-27
 Criado: 2025-05-17T10:02:09
 ---
 ## 💡 Explicação Simplificada
@@ -80,3 +80,7 @@ Esse conjunto de elementos é o **produto real**: aquilo que gera percepção de
 ---
 
 > [[BC - Checkpoint do Conhecimento 013]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-11-Definicao-de-Produto|BC - Aula 11 - Definição de produto e por quê entender isso]] — ✅ criado

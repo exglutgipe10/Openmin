@@ -62,6 +62,72 @@ source_count: 0
 
 ---
 
+## 2026-04-27 — wiki-linker batch 6 | 20 notas BC-Ação 13/14 + BC-Aula 08-25 | links raw atualizados
+
+### Sources Criados (BC - Ações + Aulas Ciclo 2)
+
+- `wiki/sources/bootcamp/BC-Acao-13.md` — Ação 13: Concepção de Planejamento e Apresentação (clínica estética)
+- `wiki/sources/bootcamp/BC-Acao-14.md` — Ação 14: Leitura — Fim dos 14 dias + livros Ciclo 2
+- `wiki/sources/bootcamp/BC-Aula-08-Pre-venda-BANT.md` — Aula 08: Pré-venda com framework BANT
+- `wiki/sources/bootcamp/BC-Aula-09-Velocidade-de-Execucao.md` — Aula 09: Princípio Nº1 — Velocidade de Execução
+- `wiki/sources/bootcamp/BC-Aula-10-Plano-Existe-Para-Ser-Quebrado.md` — Aula 10: Princípio Nº2 — O Plano Existe para Ser Quebrado
+- `wiki/sources/bootcamp/BC-Aula-11-Definicao-de-Produto.md` — Aula 11: Definição de Produto e Por Que Entender Isso
+- `wiki/sources/bootcamp/BC-Aula-12-Framework-de-Produto.md` — Aula 12: Framework de Produto — Raio-X da Oferta
+- `wiki/sources/bootcamp/BC-Aula-13-Equacao-Persuasao-4Ps.md` — Aula 13: Equação de Persuasão e 4Ps de Copywriting
+- `wiki/sources/bootcamp/BC-Aula-14-TAM.md` — Aula 14: Total Addressable Market (TAM)
+- `wiki/sources/bootcamp/BC-Aula-15-Outros-Produtos-Quentes.md` — Aula 15: Outros Produtos Quentes no Mercado
+- `wiki/sources/bootcamp/BC-Aula-16-Boas-Margens-ROI.md` — Aula 16: Boas Margens e Por Que Só o ROI Não Importa
+- `wiki/sources/bootcamp/BC-Aula-17-Potencial-de-Recorrencia.md` — Aula 17: Potencial de Recorrência
+- `wiki/sources/bootcamp/BC-Aula-18-Produtos-Auxiliares.md` — Aula 18: Potencial de Venda de Produtos Auxiliares
+- `wiki/sources/bootcamp/BC-Aula-19-Facilidade-de-Entrega.md` — Aula 19: Facilidade de Entrega e Lapidação de Processos
+- `wiki/sources/bootcamp/BC-Aula-20-Muro-Concorrentes.md` — Aula 20: Criando um Muro para os Concorrentes
+- `wiki/sources/bootcamp/BC-Aula-21-Introducao-Metodo-4-Etapas.md` — Aula 21: Introdução ao Método das 4 Etapas
+- `wiki/sources/bootcamp/BC-Aula-22-Exploracao.md` — Aula 22: Exploração — Encontrar o Criativo Vencedor
+- `wiki/sources/bootcamp/BC-Aula-23-Lapidacao.md` — Aula 23: Lapidação — Testes A/B do Criativo Vencedor
+- `wiki/sources/bootcamp/BC-Aula-24-Escala.md` — Aula 24: Escala — Aumentar Investimento no Que Funciona
+- `wiki/sources/bootcamp/BC-Aula-25-Extracao.md` — Aula 25: Extração — Lucrar da Base de Clientes
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `BC - Ação 13.md`, `BC - Ação 14.md`
+- `BC - Aula 08.md` a `BC - Aula 25.md` (18 arquivos)
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp atualizado com 20 novas entradas (batch 6)
+
+---
+
+## 2026-04-27 — wiki-linker batch 8 | 14 notas BC-Aula 26-29 + Transcrição 01-10 | links raw atualizados
+
+### Sources Criados (BC - Aulas Ciclo 2 e Transcrições Ciclo 1)
+
+- `wiki/sources/bootcamp/BC-Aula-26.md` — Aula 26: Introdução Fluxo de Atendimento
+- `wiki/sources/bootcamp/BC-Aula-27.md` — Aula 27: A Importância do Atendimento
+- `wiki/sources/bootcamp/BC-Aula-28.md` — Aula 28: Processo de Iteração
+- `wiki/sources/bootcamp/BC-Aula-29.md` — Aula 29: As 3 Perguntas
+- `wiki/sources/bootcamp/BC-Aula-01-Transcricao.md` — Transcrição 01: INTRODUÇÃO
+- `wiki/sources/bootcamp/BC-Aula-02-Transcricao.md` — Transcrição 02: Fundamentos de marketing
+- `wiki/sources/bootcamp/BC-Aula-03-Transcricao.md` — Transcrição 03: Funil de vendas como guia
+- `wiki/sources/bootcamp/BC-Aula-04-Transcricao.md` — Transcrição 04: Classificação pela complexidade do funil
+- `wiki/sources/bootcamp/BC-Aula-05-Transcricao.md` — Transcrição 05: Relação do cliente com o dinheiro
+- `wiki/sources/bootcamp/BC-Aula-06-Transcricao.md` — Transcrição 06: Método de 4 Etapas
+- `wiki/sources/bootcamp/BC-Aula-07-Transcricao.md` — Transcrição 07: Visão macro da linha do tempo
+- `wiki/sources/bootcamp/BC-Aula-08-Transcricao.md` — Transcrição 08: Pré-venda (BANT)
+- `wiki/sources/bootcamp/BC-Aula-09-Transcricao.md` — Transcrição 09: Princípio Nº1 — Velocidade de Execução
+- `wiki/sources/bootcamp/BC-Aula-10-Transcricao.md` — Transcrição 10: Princípio Nº2 — O Plano existe para ser Quebrado
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `BC - Aula 26.md`, `BC - Aula 27.md`, `BC - Aula 28.md`, `BC - Aula 29.md`
+- `Transcrição - BC - Aula 01-10.md` (10 arquivos)
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp catalogado (Aulas 01-29 + Transcrições 01-29 já constavam)
+
+---
+
 ## 2026-04-27 — wiki-linker batch 3 | 10 notas BC-Checkpoint 002-009 + Módulos | links raw atualizados
 
 ### Sources Criados

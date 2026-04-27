@@ -8,7 +8,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
-Atualizado: 2025-06-16T13:31
+Atualizado: 2026-04-27
 Criado: 2025-05-17T13:10:48-03:00
 ---
 ---
@@ -70,3 +70,7 @@ Quem insiste na rota antiga vai chegar atrasado — ou nem chegar.
 ---
 
 > [[BC - Checkpoint do Conhecimento 012]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-10-Plano-Existe-Para-Ser-Quebrado|BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]] — ✅ criado

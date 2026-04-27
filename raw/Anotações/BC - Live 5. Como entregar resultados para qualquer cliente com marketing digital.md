@@ -10,7 +10,29 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2024-09-25T15:19:46-03:00
-Atualizado: 2025-06-16T13:21
+Atualizado: 2026-04-27
+
+---
+
+## Conexões
+
+- [[wiki/concepts/criatividade|Criatividade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/copywriting|Copywriting]] — ✅ criado 2026-04-27
+- [[wiki/concepts/swipe-file|Swipe File]] — ✅ criado 2026-04-27
+- [[wiki/concepts/gestalt|Gestalt]] — ✅ criado 2026-04-27
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
+- [[wiki/concepts/landing-page|Landing Page]] — ✅ criado 2026-04-27
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/funil-de-vendas|Funil de Vendas]] — ✅ criado 2026-04-27
+- [[wiki/concepts/cinco-as-marketing|5As do Marketing]] — estrutura de descoberta a apologia
+- [[wiki/concepts/marketing-4-0]] — Profissional T-Shape e gestão de fluxos
+- [[wiki/concepts/precificacao-estrategica|Precificação Estratégica]] — Complexidade do funil como variável de precificação
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
+- [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
+- [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
+- [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
 ---
 
 >[[Resumo BC - Live 5]]

@@ -6,11 +6,12 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-17
-Atualizado: 2025-06-16T13:33
+Atualizado: 2026-04-27
 ---
 
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 01 - INTRODUÇÃO]]
+[[wiki/sources/bootcamp/BC-Aula-01-Transcricao.md|Transcrição - BC - Aula 01]] — ✅ criado
 [[BC - Checkpoint do Conhecimento 001]]
 [[BC - Ciclo 1]]
 

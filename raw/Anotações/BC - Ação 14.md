@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2025-06-16T13:17
+Atualizado: 2026-04-27
 ---
 
 **Dia 14: Semelhante ao Ciclo 1.**
@@ -23,3 +23,5 @@ Atualizado: 2025-06-16T13:17
 - [[wiki/concepts/skills-spartanas-analise]]
 
 ---
+
+[[wiki/sources/bootcamp/BC-Acao-14|BC - Ação 14]] — ✅ criado

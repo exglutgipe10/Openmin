@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:24
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -82,3 +82,5 @@ A promessa única pode ser: **“estrutura de vendas online”** com previsibili
 - Uma promessa única em um mercado aquecido é uma mina de ouro.
 
 ---
+
+[[wiki/sources/bootcamp/BC-Aula-15-Outros-Produtos-Quentes|BC - Aula 15 - Outros produtos quentes no mercado]] — ✅ criado

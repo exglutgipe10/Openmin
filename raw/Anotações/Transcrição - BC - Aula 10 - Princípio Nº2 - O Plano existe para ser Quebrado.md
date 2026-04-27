@@ -9,12 +9,13 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:47:38
-Atualizado: 2025-06-16T13:33
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
+[[wiki/sources/bootcamp/BC-Aula-10-Transcricao.md|Transcrição - BC - Aula 10]] — ✅ criado
 [[BC - Checkpoint do Conhecimento 012]]
 [[BC - Ciclo 1]]
 

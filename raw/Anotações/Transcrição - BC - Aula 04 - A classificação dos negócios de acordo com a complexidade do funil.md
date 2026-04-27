@@ -7,11 +7,12 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
-Atualizado: 2025-09-02T23:15
+Atualizado: 2026-04-27
 ---
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
+[[wiki/sources/bootcamp/BC-Aula-04-Transcricao.md|Transcrição - BC - Aula 04]] — ✅ criado
 [[wiki/sources/bootcamp/BC-Checkpoint-004|Checkpoint do Conhecimento 004]] — ✅ criado
 [[BC - Ciclo 1]]
 

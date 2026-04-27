@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:18
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -97,5 +97,5 @@ Você encontra um **criativo que traz resultado real a um custo financeiramente 
 
 ---
 
-## Notas Relacionadas
+[[wiki/sources/bootcamp/BC-Aula-22-Exploracao|BC - Aula 22 - Exploração]] — ✅ criado
 

@@ -8,11 +8,12 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:01:47
-Atualizado: 2025-06-16T13:29
+Atualizado: 2026-04-27
 ---
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
+[[wiki/sources/bootcamp/BC-Aula-06-Transcricao.md|Transcrição - BC - Aula 06]] — ✅ criado
 [[wiki/sources/bootcamp/BC-Checkpoint-008|Checkpoint do Conhecimento 008]] — ✅ criado
 [[BC - Ciclo 1]]
 

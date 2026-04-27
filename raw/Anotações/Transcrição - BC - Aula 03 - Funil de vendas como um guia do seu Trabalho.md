@@ -7,11 +7,12 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
-Atualizado: 2025-09-02T23:15
+Atualizado: 2026-04-27
 ---
 
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 03 - O funil de vendas como um guia do seu trabalho]]
+[[wiki/sources/bootcamp/BC-Aula-03-Transcricao.md|Transcrição - BC - Aula 03]] — ✅ criado
 [[wiki/sources/bootcamp/BC-Checkpoint-003|Checkpoint do Conhecimento 003]] — ✅ criado
 [[BC - Ciclo 1]]
 

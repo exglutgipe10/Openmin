@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:24
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -85,3 +85,7 @@ E quando ela termina, **você já construiu outro degrau acima**.
 - Ter um **método nomeado, processos claros, provas sociais e comunidade engajada** aumenta o custo da cópia
 - Quanto mais valor você entrega de forma sistematizada, mais **você se afasta da média**
 - Um produto verdadeiramente difícil de copiar é aquele que **combina entrega previsível com identidade única**
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-20-Muro-Concorrentes|BC - Aula 20 - Criando um muro para os seus concorrentes]] — ✅ criado

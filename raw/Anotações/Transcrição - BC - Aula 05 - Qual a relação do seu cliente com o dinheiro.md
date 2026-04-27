@@ -7,12 +7,13 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 16:58:29
-Atualizado: 2025-06-16T13:33
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 05 - Qual a relação do seu cliente com o dinheiro]]
+[[wiki/sources/bootcamp/BC-Aula-05-Transcricao.md|Transcrição - BC - Aula 05]] — ✅ criado
 [[wiki/sources/bootcamp/BC-Checkpoint-007|Checkpoint do Conhecimento 007]] — ✅ criado
 [[BC - Ciclo 1]]
 

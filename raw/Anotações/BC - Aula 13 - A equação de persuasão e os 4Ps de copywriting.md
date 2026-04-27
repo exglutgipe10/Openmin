@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-18
-Atualizado: 2025-06-16T13:27
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -95,3 +95,7 @@ A estabilidade da oferta depende da **força de cada pilar**.
 ---
 
 > [[BC - Checkpoint do Conhecimento 014]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-13-Equacao-Persuasao-4Ps|BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]] — ✅ criado

@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:19
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -81,3 +81,7 @@ Imagine que você achou uma pepita de ouro (um anúncio que funcionou bem). Ante
 - Usa Testes A/B com alterações mínimas
 - Busca redução de custo por lead ou validação de performance
 - Etapa obrigatória antes de escalar o investimento
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-23-Lapidacao|BC - Aula 23 - Lapidação]] — ✅ criado

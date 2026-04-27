@@ -7,7 +7,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-18
-Atualizado: 2025-06-16T13:27
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -48,3 +48,7 @@ Esse framework é um **raio-X completo**: ele mostra se há ossos frágeis, mús
 - O framework Bencivenga ajuda a identificar os pontos cegos da oferta.
 - Usar esse checklist posiciona você como **consultor estratégico** e não só executor.
 - Isso aumenta o poder da campanha antes mesmo dela começar.
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-12-Framework-de-Produto|BC - Aula 12 - O framework de produto que será o seu guia]] — ✅ criado

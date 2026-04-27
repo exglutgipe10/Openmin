@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:18
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -88,4 +88,4 @@ Agora, em vez de cavar outro, você instala **tubulações, bombas e reservatór
 
 ---
 
-## Notas Relacionadas
+[[wiki/sources/bootcamp/BC-Aula-25-Extracao|BC - Aula 25 - Extração]] — ✅ criado

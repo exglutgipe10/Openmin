@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-18
-Atualizado: 2025-06-16T13:27
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -87,3 +87,7 @@ Não basta ter um mercado gigante — ele precisa ser **acessível** com tráfeg
 ---
 
 > [[BC - Checkpoint do Conhecimento 015]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-14-TAM|BC - Aula 14 - Total Addressable Market (TAM)]] — ✅ criado

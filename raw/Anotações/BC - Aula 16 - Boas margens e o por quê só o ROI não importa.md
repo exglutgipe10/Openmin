@@ -9,7 +9,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Aula
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:26
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -83,4 +83,6 @@ Um balde maior com vazamento mínimo pode matar sua sede com muito mais eficiên
 - Seu papel como estrategista é **proteger a rentabilidade do cliente**, não só impressioná-lo com ROIs “bonitos”
 
 ---
+
+[[wiki/sources/bootcamp/BC-Aula-16-Boas-Margens-ROI|BC - Aula 16 - Boas margens e o por quê só o ROI não importa]] — ✅ criado
 

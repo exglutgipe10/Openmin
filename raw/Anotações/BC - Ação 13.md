@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2025-06-16T13:17
+Atualizado: 2026-04-27
 ---
 
 **Dia 13: Módulo Concepção de Planejamento e Apresentação.**  
@@ -20,3 +20,7 @@ Basicamente, vais coletar todas as informações necessárias na Integração (l
 - [[wiki/sources/Caixa-Rapido]]
 - [[wiki/concepts/proposta-unica-de-valor]]
 - [[wiki/concepts/skills-spartanas-analise]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Acao-13|BC - Ação 13]] — ✅ criado

@@ -8,7 +8,23 @@ Categoria: Live
 Criado: 2025-04-21T21:39:14-03:00
 Atualizado: 2025-06-16T13:24
 ---
-[[Resumo BC - Live 79]]
+## Conexões
+
+- [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
+- [[wiki/concepts/precificacao-estrategica|Precificação Estratégica]] — como cobrar por serviços
+- [[wiki/concepts/funil-de-vendas|Funil de Vendas]] — receita via funil
+- [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
+- [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/criatividade|Criatividade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/copywriting|Copywriting]] — ✅ criado 2026-04-27
+- [[wiki/concepts/swipe-file|Swipe File]] — ✅ criado 2026-04-27
+- [[wiki/concepts/gestalt|Gestalt]] — ✅ criado 2026-04-27
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
+- [[wiki/concepts/landing-page|Landing Page]] — ✅ criado 2026-04-27
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
 
 ## Transcrição refinada do texto fornecido, Live#79 - 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS
 

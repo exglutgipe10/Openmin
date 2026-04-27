@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:19
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -71,3 +71,7 @@ Pense como um explorador criando um caminho numa floresta:
 - Foco nos **princípios**, não em **ferramentas**
 - Funciona mesmo com mudanças tecnológicas
 - Ideal para qualquer tipo de negócio e nicho
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-21-Introducao-Metodo-4-Etapas|BC - Aula 21 - Introdução ao Método das 4 Etapas]] — ✅ criado

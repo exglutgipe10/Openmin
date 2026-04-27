@@ -22,8 +22,28 @@ source_count: ~400+
 - [[wiki/sources/bootcamp/BC-Acao-10]] — Ação 10: Fluxo de Atendimento — Retenção
 - [[wiki/sources/bootcamp/BC-Acao-11]] — Ação 11: Caixa Preta em Gestão de Projetos
 - [[wiki/sources/bootcamp/BC-Acao-12]] — Ação 12: Integração do Cliente — Reunião Mais Importante
+- [[wiki/sources/bootcamp/BC-Acao-13]] — Ação 13: Concepção de Planejamento e Apresentação
+- [[wiki/sources/bootcamp/BC-Acao-14]] — Ação 14: Leitura — Fim dos 14 dias + livros Ciclo 2
 - [[wiki/sources/bootcamp/bootcamp-resumo]] — Resumo + referências para `raw/Anotações/`
 - [[wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto]] — Aula 07: linha do tempo do projeto (pré-venda → execução)
+- [[wiki/sources/bootcamp/BC-Aula-08-Pre-venda-BANT]] — Aula 08: Pré-venda com framework BANT (Budget, Authority, Need, Timing)
+- [[wiki/sources/bootcamp/BC-Aula-09-Velocidade-de-Execucao]] — Aula 09: Princípio Nº1 — Velocidade de Execução
+- [[wiki/sources/bootcamp/BC-Aula-10-Plano-Existe-Para-Ser-Quebrado]] — Aula 10: Princípio Nº2 — O Plano Existe para Ser Quebrado
+- [[wiki/sources/bootcamp/BC-Aula-11-Definicao-de-Produto]] — Aula 11: Definição de Produto e Por Que Entender Isso
+- [[wiki/sources/bootcamp/BC-Aula-12-Framework-de-Produto]] — Aula 12: Framework de Produto — Raio-X da Oferta
+- [[wiki/sources/bootcamp/BC-Aula-13-Equacao-Persuasao-4Ps]] — Aula 13: Equação de Persuasão e 4Ps de Copywriting
+- [[wiki/sources/bootcamp/BC-Aula-14-TAM]] — Aula 14: Total Addressable Market (TAM)
+- [[wiki/sources/bootcamp/BC-Aula-15-Outros-Produtos-Quentes]] — Aula 15: Outros Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/BC-Aula-16-Boas-Margens-ROI]] — Aula 16: Boas Margens e Por Que Só o ROI Não Importa
+- [[wiki/sources/bootcamp/BC-Aula-17-Potencial-de-Recorrencia]] — Aula 17: Potencial de Recorrência
+- [[wiki/sources/bootcamp/BC-Aula-18-Produtos-Auxiliares]] — Aula 18: Potencial de Venda de Produtos Auxiliares
+- [[wiki/sources/bootcamp/BC-Aula-19-Facilidade-de-Entrega]] — Aula 19: Facilidade de Entrega e Lapidação de Processos
+- [[wiki/sources/bootcamp/BC-Aula-20-Muro-Concorrentes]] — Aula 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/BC-Aula-21-Introducao-Metodo-4-Etapas]] — Aula 21: Introdução ao Método das 4 Etapas
+- [[wiki/sources/bootcamp/BC-Aula-22-Exploracao]] — Aula 22: Exploração — Encontrar o Criativo Vencedor
+- [[wiki/sources/bootcamp/BC-Aula-23-Lapidacao]] — Aula 23: Lapidação — Testes A/B do Criativo Vencedor
+- [[wiki/sources/bootcamp/BC-Aula-24-Escala]] — Aula 24: Escala — Aumentar Investimento no Que Funciona
+- [[wiki/sources/bootcamp/BC-Aula-25-Extracao]] — Aula 25: Extração — Lucrar da Base de Clientes
 - [[wiki/sources/bootcamp/BC-Ciclo-1]] — Ciclo 1: Alicerce do profissional mais bem pago do mercado
 - [[wiki/sources/bootcamp/BC-Checkpoint-001]] — Checkpoint 001: Fundamentos do Growth Advisor
 - [[wiki/sources/bootcamp/BC-Checkpoint-002]] — Checkpoint 002: Os 5 A's do Marketing

@@ -9,12 +9,13 @@ Módulo: Construindo o Alicerce
 Categoria: Transcrição
 Criado: 2025-05-18
 Atualizado em: 2025-05-18 17:42:21
-Atualizado: 2025-06-16T13:33
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
+[[wiki/sources/bootcamp/BC-Aula-09-Transcricao.md|Transcrição - BC - Aula 09]] — ✅ criado
 [[BC - Checkpoint do Conhecimento 011]]
 [[BC - Ciclo 1]]
 

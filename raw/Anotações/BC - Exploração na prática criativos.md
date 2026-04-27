@@ -11,8 +11,22 @@ Atualizado: 2025-06-16T13:19
 ![[Exploração na prática criativos 1.ts]]
 
 ---
-## Notas Relacionadas 
-[[BC - Aula 22 - Exploração]]
+## Conexões
+
+- [[wiki/concepts/criatividade|Criatividade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/copywriting|Copywriting]] — ✅ criado 2026-04-27
+- [[wiki/concepts/swipe-file|Swipe File]] — ✅ criado 2026-04-27
+- [[wiki/concepts/gestalt|Gestalt]] — ✅ criado 2026-04-27
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
+- [[wiki/concepts/landing-page|Landing Page]] — ✅ criado 2026-04-27
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/funil-de-vendas|Funil de Vendas]] — estrutura que usa criatividade
+- [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
+- [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
+- [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
 
 ---
 ## Transcrição

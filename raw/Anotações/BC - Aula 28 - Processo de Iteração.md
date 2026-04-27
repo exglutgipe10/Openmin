@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Aula
 Criado: 2025-05-30
-Atualizado: 2025-06-16T13:16
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -84,6 +84,7 @@ O cliente é igual: **ele precisa ver progresso constante** para continuar acred
 - [[Gestão Ágil de Projetos]]
 - [[Comunicação Frequente e Otimização Contínua]]
 - [[Transcrição - BC - Aula 28 - Processo de Iteração]]
+- [[wiki/sources/bootcamp/BC-Aula-28.md|BC - Aula 28]] — ✅ criado
 - [[BC - Checkpoint do Conhecimento 029]]
 - [[Módulo - Fluxo de Atendimento]]
 

@@ -7,7 +7,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
-Atualizado: 2025-06-16T13:31
+Atualizado: 2026-04-27
 Criado: 2025-05-17T13:10:48-03:00
 ---
 ---
@@ -75,3 +75,7 @@ Executar rápido é ligar o **GPS do mercado**: ele mostra em tempo real onde vi
 ---
 
 > [[BC - Checkpoint do Conhecimento 011]]
+
+---
+
+[[wiki/sources/bootcamp/BC-Aula-09-Velocidade-de-Execucao|BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]] — ✅ criado

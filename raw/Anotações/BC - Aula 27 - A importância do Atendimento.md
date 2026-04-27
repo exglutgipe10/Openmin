@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Aula
 Criado: 2025-05-29
-Atualizado: 2025-06-18T07:44
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -97,6 +97,7 @@ Esse é o papel do framework que será ensinado.
 - [[BC - Aula 26 - Introdução Fluxo de Atendimento]]
 - [[BC - Checkpoint do Conhecimento 028]]
 - [[Transcrição - BC - Aula 27 - A Importância do Atendimento]]
+- [[wiki/sources/bootcamp/BC-Aula-27.md|BC - Aula 27]] — ✅ criado
 - [[Módulo - Fluxo de Atendimento]]
 
 ---

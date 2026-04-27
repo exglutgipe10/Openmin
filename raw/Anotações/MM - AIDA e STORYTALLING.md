@@ -11,9 +11,21 @@ Atualizado: 2025-08-11T07:19
 
 ## Conexões
 
-- [[wiki/concepts/neuromarketing]]
-- [[wiki/concepts/funil-de-vendas]]
-- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/neuromarketing]] — bases neurocientíficas da AIDA
+- [[wiki/concepts/funil-de-vendas]] — funnel que usa AIDA como espinha dorsal
+- [[wiki/concepts/marketing-4-0]] — Kotler, Cialdini e marketing moderno
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
+- [[wiki/concepts/copywriting|Copywriting]] — ✅ criado 2026-04-27
+- [[wiki/concepts/swipe-file|Swipe File]] — ✅ criado 2026-04-27
+- [[wiki/concepts/gestalt|Gestalt]] — ✅ criado 2026-04-27
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/criatividade|Criatividade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/landing-page|Landing Page]] — ✅ criado 2026-04-27
+- [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
+- [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
+- [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
 
 ---
 Marcio Marçal iniciou a sessão especial do "Manual do Marketing" com convidados da ETHOS Maker, focando no capítulo sobre storytelling e copywriting, que considera o maior livro de copywriting existente. Ele explicou que o livro, com 523 páginas, aborda temas como AIDA, storytelling e copywriting, e expressou sua intenção de ir contra visões de autores como Sealdini e Kotler, baseando-se em resultados. Em seguida, Marcio Marçal enfatizou que AIDA vai além de um simples acrônimo, sendo a "anatomia pura da persuasão" e neurologia aplicada ao consumo, e agradeceu a Matheus Ferreira e Carol por se disponibilizarem como moderadores.

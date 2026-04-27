@@ -3,8 +3,19 @@ tags:
   - Ads
   - Copywriting
 criado: 2024-10-16T16:48:43-03:00
-Atualizado: 2025-05-17T10:31
+Atualizado: 2026-04-27
 Criado: 2024-10-16T16:48:43-03:00
+
+## Conexões
+
+- [[wiki/concepts/swipe-file|Swipe File]] — ✅ criado 2026-04-27
+- [[wiki/concepts/copywriting|Copywriting]] — ✅ criado 2026-04-27
+- [[wiki/concepts/criatividade|Criatividade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/landing-page|Landing Page]] — ✅ criado 2026-04-27
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
+- [[wiki/concepts/storytelling|Storytelling]] — ✅ criado 2026-04-27
 ---
 
 ## Fórmula Simples

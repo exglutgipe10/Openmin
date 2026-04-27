@@ -9,7 +9,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Aula
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:18
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -86,4 +86,4 @@ Na escala, você **coloca caminhões e escavadeiras** para extrair o máximo daq
 
 ---
 
-## Notas Relacionadas
+[[wiki/sources/bootcamp/BC-Aula-24-Escala|BC - Aula 24 - Escala]] — ✅ criado

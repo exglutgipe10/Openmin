@@ -8,7 +8,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Aula
 Criado: 2025-05-30
-Atualizado: 2025-06-16T13:16
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -85,6 +85,7 @@ Pense nessas perguntas como um **check-in diário de voo**:
 - [[Atendimento Proativo e Preventivo]]
 - [[Manifesto Ágil Adaptado a Serviços]]
 - [[Transcrição - BC - Aula 29 - As 3 Perguntas]]
+- [[wiki/sources/bootcamp/BC-Aula-29.md|BC - Aula 29]] — ✅ criado
 - [[BC - Checkpoint do Conhecimento 030]]
 - [[Módulo - Fluxo de Atendimento]]
 
