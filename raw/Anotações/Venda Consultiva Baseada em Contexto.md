@@ -208,6 +208,10 @@ Perfeito. A seguir, apresento um modelo enxuto que prioriza somente os elementos
 ### 🧭 **Orientação Final para Implementação**
 
 **Diretriz principal:**  
-Comece otimizando o momento de proposta. Transforme de "oferta" para “conversa de decisão guiada”. Isso reduz objeções, acelera fechamento e cria conexão verdadeira.
+Comece otimizando o momento de proposta. Transforme de “oferta” para “conversa de decisão guiada”. Isso reduz objeções, acelera fechamento e cria conexão verdadeira.
+
+## Conexões
+[[wiki/concepts/funil-de-vendas]]
+[[wiki/concepts/prospeccao-b2b-metodologia]]
 
 ---

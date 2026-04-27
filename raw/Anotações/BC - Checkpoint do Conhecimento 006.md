@@ -53,3 +53,9 @@ Conceito Original:
 - [[BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
 - [[Resumo BC - Live 5]]
 - [[Módulo - Lives Semanais]]
+
+## 🌉 Conexões
+
+- [[funil-de-vendas]] — Framework central para entender profundidade de atuação
+- [[cinco-as-marketing]] — Etapas da jornada do consumidor em cada etapa do fluxo
+- [[precificacao-estrategica]] — Profundidade de atuação influencia diretamente no precificação

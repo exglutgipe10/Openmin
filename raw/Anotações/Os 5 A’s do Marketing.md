@@ -48,3 +48,12 @@ Esses cinco passos descrevem como uma pessoa passa de desconhecer uma marca a se
 
 - As marcas precisam criar ações específicas para **facilitar a transição** do consumidor entre cada um dos 5 As.
 - Ignorar uma dessas etapas cria **vazamentos** no funil de vendas (menos conversão e menos fidelização).
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/cinco-as-marketing]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/sources/Metodo-4-Etapas]]

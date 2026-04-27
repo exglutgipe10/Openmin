@@ -1,0 +1,133 @@
+{
+  "name": "Follow-Up Workflow",
+  "nodes": [
+    {
+      "id": "cron-trigger",
+      "name": "Cron Trigger",
+      "type": "n8n-nodes-base.cronTrigger",
+      "typeVersion": 1.2,
+      "position": [100, 300],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cron",
+              "expression": "0 * * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "read-csv",
+      "name": "Read CSV",
+      "type": "n8n-nodes-base.readBinaryFile",
+      "typeVersion": 1,
+      "position": [300, 300],
+      "parameters": {
+        "filePath": "E:/AI/Spartano/Openmind/backend/data/followup_status.csv"
+      }
+    },
+    {
+      "id": "code-filter",
+      "name": "Filter Leads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [500, 300],
+      "parameters": {
+        "jsCode": "// Get today's date\nconst today = new Date();\ntoday.setHours(0, 0, 0, 0);\n\n// Parse CSV data (it's returned as binary string)\nconst items = [];\nfor (let i = 0; i < items.length; i++) {\n  const item = items[i];\n  const dataEnvio = new Date(item.json.data_envio);\n  dataEnvio.setHours(0, 0, 0, 0);\n  \n  const diff3 = Math.floor((today - dataEnvio) / (1000 * 60 * 60 * 24));\n  const diff7 = Math.floor((today - dataEnvio) / (1000 * 60 * 60 * 24));\n  const diff14 = Math.floor((today - dataEnvio) / (1000 * 60 * 60 * 24));\n  \n  // Check if day 3 trigger\n  if (diff3 >= 3 && !item.json.data_dia3 && item.json.status === 'SENT') {\n    item.json.followup_type = 'dia_3';\n    return item;\n  }\n  \n  // Check if day 7 trigger\n  if (diff7 >= 7 && !item.json.data_dia7 && item.json.status === 'SENT') {\n    item.json.followup_type = 'dia_7';\n    return item;\n  }\n  \n  // Check if day 14 trigger\n  if (diff14 >= 14 && !item.json.data_dia14 && item.json.status === 'SENT') {\n    item.json.followup_type = 'dia_14';\n    return item;\n  }\n}\nreturn [];"
+      }
+    },
+    {
+      "id": "http-evolution",
+      "name": "Send WhatsApp Message",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [700, 300],
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8080/message/text",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer {{$env.INSTANCE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "number",
+              "value": "{{$json.telefone}}"
+            },
+            {
+              "name": "text",
+              "value": "{{$json.message}}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "write-csv",
+      "name": "Update CSV",
+      "type": "n8n-nodes-base.writeBinaryFile",
+      "typeVersion": 1,
+      "position": [900, 300],
+      "parameters": {
+        "fileName": "E:/AI/Spartano/Openmind/backend/data/followup_status.csv"
+      }
+    }
+  ],
+  "connections": {
+    "cron-trigger": {
+      "main": [
+        [
+          {
+            "node": "read-csv",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "read-csv": {
+      "main": [
+        [
+          {
+            "node": "code-filter",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code-filter": {
+      "main": [
+        [
+          {
+            "node": "http-evolution",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "http-evolution": {
+      "main": [
+        [
+          {
+            "node": "write-csv",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

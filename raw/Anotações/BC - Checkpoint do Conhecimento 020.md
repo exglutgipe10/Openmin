@@ -68,3 +68,9 @@ Isso permite **transformar observações em soluções acionáveis**.
 - [[BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]
 - [[Transcrição - BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Lapidação aplicada aos processos internos
+- [[gestao-de-resultados]] — Padronização e automação para escala
+- [[atendimento-claro]] — Gargalos de entrega afetam percepção do cliente

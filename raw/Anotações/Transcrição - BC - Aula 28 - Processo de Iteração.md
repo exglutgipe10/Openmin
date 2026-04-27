@@ -50,3 +50,7 @@ Isso me traz um argumento muito forte na venda, mas, o que quero que você enten
 Dando um exemplo prático: imagina que você está gerando leads para uma empresa. Passa 15 dias gerando leads, mas não troca muita ideia com o dono, não acompanha os resultados. No 15º dia (se você entrega relatório quinzenal), vai falar com o cliente e ele diz que o time de vendas não estava conseguindo usar a ferramenta para onde os leads vão (o CRM), estava tendo algum problema técnico. Tu passaste 15 dias para resolver um problema que poderia ter impactado significativamente o caixa do cliente!
 
 Quando trazemos essa filosofia de atender o cliente todo dia através das três perguntas que utilizamos (você vai aprender nas próximas aulas), conseguimos garantir que qualquer obstáculo, qualquer coisa que eu precise fazer para garantir o resultado, seja trazida à luz. Consigo garantir que o projeto vai atingir o máximo de resultados possíveis.
+## ἰb Conexões
+- [[gestao-de-resultados]] — Iteração contínua
+- [[atendimento-claro]] — Iteração no atendimento
+- [[Metodo-4-Etapas]] — Ciclos de melhoria

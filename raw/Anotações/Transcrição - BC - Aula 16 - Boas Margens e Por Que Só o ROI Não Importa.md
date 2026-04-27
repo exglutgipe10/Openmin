@@ -42,3 +42,6 @@ E a mesma coisa a gente precisa observar dentro do negócio do nosso cliente, se
 Lá no início, eu estava com uma margem de 30% do teu negócio; era tu e mais 3 pessoas trabalhando. Depois, tu foste para uma margem de 10%. Só que com aquela margem de 30%, eu estava faturando R$ 100.000 e lucrando R$ 30.000. Com uma margem de 10%, tu estás com R$ 5 milhões de faturamento e lucrando R$ 500.000. Então percebe: R$ 500.000 é muito melhor que R$ 30.000. Só que, quando olhamos para os 10% de margem, pensamos: "Pois, esse negócio com 10% de margem não é legal, prefiro este aqui com 30%". Quando isso, isoladamente, não diz muita coisa. Eu quero saber, no fim das contas, da receita líquida, o quanto essa empresa efetivamente lucra.
 
 Olhar para a margem é olhar para um dos pontos, uma das variáveis dessa equação, e juntá-la com as outras. Eu nunca vou olhar para essa margem isoladamente; vou colocá-la dentro de um contexto geral, dentro deste checklist de 8 passos, associando-a com os outros indicativos que tenho. E aí sim, vou tirar uma conclusão sobre quão bom é esse produto e quão boa é essa empresa, dentro desse contexto de entender o potencial do negócio, da solução, do produto.
+## ἰb Conexões
+- [[precificacao-estrategica]] — Margens e ROI
+- [[gestao-de-resultados]] — Lucratividade vs ROI

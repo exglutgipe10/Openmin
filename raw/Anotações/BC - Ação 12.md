@@ -18,3 +18,9 @@ Não vou nem te falar muito sobre este módulo, mas tu vais entender por que é 
     
 - **Conteúdo Extra:** Leia o artigo "Análise SWOT: o que é e como usá-la com exemplos". (Tem uma aula sobre isso no módulo, mas o artigo traz uma visão mais geral).
 ---
+
+## 🌉 Conexões
+
+- [[wiki/sources/Caixa-Rapido]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/gestao-de-resultados]]

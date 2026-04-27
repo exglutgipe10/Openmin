@@ -59,3 +59,7 @@ Agora, se ele dá para **100 pessoas** e 80 escolhem o A, aí sim ele pode dizer
 - Ela dá confiança para agir com base em testes
 - Em marketing, evita decisões prematuras que desperdiçam verba
 - Só se conquista com **disciplina no teste** e **volume de dados suficiente**
+
+## Conexões
+[[wiki/concepts/prospeccao-b2b-metodologia]]
+[[wiki/concepts/marketing-4-0]]

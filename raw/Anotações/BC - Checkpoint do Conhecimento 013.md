@@ -74,4 +74,11 @@ Conceito Original:
 - [[BC - Aula 11 - Definição de produto e por quê entender isso]]
 - [[Transcrição - BC - Aula 11 - Definição de produto e por quê entender isso]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[product-market-fit]] — Produto alinhado ao desejo real do mercado
+- [[proposta-unica-de-valor]] — Diferenciais e características únicas da oferta
+- [[cinco-as-marketing]] — A oferta conversa com cada etapa da jornada
+
   

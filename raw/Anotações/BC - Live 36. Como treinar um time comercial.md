@@ -86,3 +86,9 @@ Cada caso é um caso. É por isso que a formação tem um processo imersivo nos 
 Lembrem-se da aula sobre "[[BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado| O plano existe para ser Quebrado]]". O escopo flexível é inevitável em marketing de performance. Se você prefixa o escopo, compromete a gestão e fica de mãos atadas.
 
 [Encerramento da live com agradecimentos e informações sobre próximos conteúdos e a formação.]
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Treinar o time comercial do cliente como diferencial competitivo
+- [[funil-de-vendas]] — Atuar em toda a jornada do consumidor
+- [[retencao-de-clientes]] — Reter por contratos de longo prazo (R$ 72k em 2 anos)

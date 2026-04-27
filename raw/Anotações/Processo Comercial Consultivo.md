@@ -25,3 +25,12 @@ Pense na diferença entre:
 6.  **Relacionamento de Longo Prazo:** O objetivo é construir uma parceria, não apenas fazer uma venda única.
 
 Em resumo, é um processo onde a **venda é consequência de um bom diagnóstico e da construção de valor** para o cliente, baseado na confiança e na expertise do vendedor como consultor.
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/retencao-de-clientes]]

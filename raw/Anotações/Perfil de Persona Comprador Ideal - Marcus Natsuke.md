@@ -227,3 +227,10 @@ As dores de Marcus são como um _caminho em uma floresta densa_:
 
 ---
 
+## 🌉 Conexões
+
+- [[wiki/concepts/icp-cliente-ideal]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+

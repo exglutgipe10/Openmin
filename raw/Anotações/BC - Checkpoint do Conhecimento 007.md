@@ -52,3 +52,9 @@ Conceito Original:
 - [[BC - Aula 05 - Qual a relação do seu cliente com o dinheiro]]
 - [[Transcrição - BC - Aula 05 - Qual a relação do seu cliente com o dinheiro]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[proposta-unica-de-valor]] — Diferenciação frente a profissionais que fazem "o mesmo serviço"
+- [[atendimento-claro]] — Metáfora da balança e comunicação de valor
+- [[neuromarketing]] — Retorno vs. custo na percepção do cliente

@@ -46,3 +46,9 @@ Voce consegue vender a ideia de que ele nunca mais vai precisar gravar um anunci
 >[!quote]
 "Se o tempo de atraso diminui, o esforço dele diminui, a percepção pra porbabilidade de realização e o resultado do sonho aumenta, a percepção de valor da sua oferta é infinita."
 
+## 🌉 Conexões
+
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/concepts/gestao-de-resultados]]"
+

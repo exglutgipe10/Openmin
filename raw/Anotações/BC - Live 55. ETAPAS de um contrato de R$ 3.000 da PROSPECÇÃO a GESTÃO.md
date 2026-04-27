@@ -140,3 +140,9 @@ Com isso, finalizamos as etapas. Vou deixar um resumão.
 Lembrando que amanhã temos o encontro número 2 do nosso bootcamp (para alunos inscritos), das 19h às 21h, para falar sobre as missões do ciclo 2, a espinha dorsal da formação.
 
 Obrigado a vocês que ficaram até agora. Bora para cima, bora dominar esse mercado.
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Exploração e Lapidação nas fases do projeto
+- [[prospeccao-b2b-metodologia]] — Escolha do cliente e reunião de apresentação
+- [[gestao-de-resultados]] — Fase 1 (Inception) e Fase 2 (Flow) de projetos

@@ -802,4 +802,10 @@ Então, te organiza para entrar, e eu tenho certeza que você não vai se arrepe
 Vou encerrar a live agora, provavelmente vai aparecer um pop-up para vocês. Se não aparecer, o link vai ser enviado nos grupos, então fica atento aos nossos grupos ali do WhatsApp, porque a gente vai enviar o link, e a gente migra para nossa Live 2.
 Até mais, galera, a gente se vê em alguns minutinhos.
 
+## 🌉 Conexões
+
+- [[prospeccao-b2b-metodologia]] — Prospecção de clientes para os serviços
+- [[gestao-de-resultados]] — Foco em entregas de valor rápido
+- [[precificacao-estrategica]] — Precificação dos serviços de R$300–R$600
+
 ---

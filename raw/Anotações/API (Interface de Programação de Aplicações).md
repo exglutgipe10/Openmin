@@ -31,3 +31,9 @@ Você sabe o que pode pedir, mas **não precisa saber como é feito por dentro**
 - Consultar status de pagamentos em uma API como Stripe
 - Puxar informações de um banco de dados remoto
 - Integrar múltiplos sistemas automaticamente com n8n
+
+## 🌉 Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/sources/projetos/Caixa-Rapido]]

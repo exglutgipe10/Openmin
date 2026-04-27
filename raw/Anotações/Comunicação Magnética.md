@@ -13,3 +13,9 @@ Pesquisas
 [[CM - Pesquisa Perplexity]]
 [[CM - Pesquisa Grok]]
 [[CM - Pesquisa Claude]]
+
+## 🌉 Conexões
+
+- [[wiki/concepts/neuromarketing]] — Princípios de neuromarketing na comunicação
+- [[wiki/concepts/atendimento-claro]] — Comunicação clara e objetiva
+- [[Experiência do Cliente]] — Impacto da comunicação na experiência do cliente

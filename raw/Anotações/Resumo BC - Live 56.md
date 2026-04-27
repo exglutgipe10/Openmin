@@ -87,3 +87,9 @@ Imagine que você e seu cliente estão em um barco a remo, tentando cruzar um la
 ## 🔄 REEXPLICAÇÃO ALTERNATIVA
 
 Pense na gestão do projeto como a manutenção da sua saúde. Ir ao médico apenas uma vez por ano (reunião mensal) é arriscado; muitos problemas podem se desenvolver nesse intervalo. A reunião semanal é como fazer um check-up regular com exames de sangue. **Pergunta 1:** "Qual era a meta de saúde para esta semana? (ex: treinar 3x)". **Pergunta 2:** "Qual foi o resultado? (treinei 2x)". **Pergunta 3:** "Por que não bati a meta? (falta de organização, cansaço)". **Pergunta 4:** "Qual será a meta para a próxima semana e como vou garantir seu cumprimento? (vou deixar a roupa da academia pronta na noite anterior)". Esse ritual garante progresso constante e evita que pequenos problemas se tornem crônicos.
+
+## ἰb Conexões
+
+- [[gestao-de-resultados]] — Gestão semanal e reuniões estruturadas
+- [[atendimento-claro]] — Comunicação clara e proativa com clientes
+- [[retencao-de-clientes]] — Retenção via evidências de progresso

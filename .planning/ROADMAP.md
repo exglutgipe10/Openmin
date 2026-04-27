@@ -54,6 +54,11 @@
 
 **Goal:** Implementar sequência 3/7/14 dias via N8N
 
+**Plans:** 1 plan
+
+Plans:
+- [x] 03-01-PLAN.md — N8N Follow-Up Workflow (cron + templates + CSV tracking) ✅ 2026-04-23
+
 ### Requirements
 - FUP-01: Workflow N8N follow-up
 - FUP-02: Scripts Dia 3, 7, 14
@@ -66,9 +71,13 @@
 
 ---
 
-## Phase 4 — CRM Simples
+## Phase 4 — CRM Simples ✅ COMPLETE
 
 **Goal:** Criar PostgreSQL para tracking
+
+**Status:** ✅ Complete — 2026-04-23
+**Files:** schema.sql, connection.py, crud.py, import_from_csv.py, verify.py
+**Note:** PostgreSQL não iniciado — código pronto, banco precisa ser configurado
 
 ### Requirements
 - CRM-01: Criar schema PostgreSQL
@@ -81,15 +90,35 @@
 2. Dados persistidos
 3. Query para ver status
 
+
+## Phase 5 — RNA: Research Neural Agent
+
+**Goal:** Implementar agente de pesquisa que personaliza mensagens por lead
+
+**Status:** ○ Pending
+**Depends on:** Phase 2 (precisa de leads qualificados)
+
+### Requirements
+- RNA-01: Agente de scraping por lead (site, Instagram, Facebook)
+- RNA-02: Análise de presença digital (avaliações, fotos, posts)
+- RNA-03: Mapeamento de "dores" por óptica
+- RNA-04: Geração de mensagem personalizada (nome, dor, argumento)
+- RNA-05: Integração com EvolutionAPI para envio
+
+### Success Criteria
+1. Agente pesquisa 29 leads automaticamente
+2. Mensagem personalizada por óptica (não genérica)
+3. Argumento baseado em dados reais coletados
+4. Taxa de resposta superior a mensagem genérica
+
 ---
 
 ## Summary
 
-| Phase | Name | Requirements | Days |
-|-------|------|--------------|------|
-| 1 | Extrair Leads | 6 | 1-2 |
-| 2 | Enviar Mensagens | 4 | 1 |
-| 3 | Follow-Up | 3 | 1-2 |
-| 4 | CRM Simples | 4 | 1 |
-
-**Total:** ~5 dias | **Meta:** 1-2 vendas até 20/04
+| Phase | Name | Requirements | Status | Date |
+|-------|------|--------------|--------|------|
+| 1 | Extrair Leads | 6 | ✅ Done | 2026-04-15 |
+| 2 | Enviar Mensagens | 4 | ✅ Done | 2026-04-15 |
+| 3 | Follow-Up | 3 | ✅ Done | 2026-04-23 |
+| 4 | CRM Simples | 4 | ✅ Done | 2026-04-23 |
+| 5 | RNA | 5 | ○ Pending | — |

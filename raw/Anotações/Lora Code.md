@@ -8,6 +8,12 @@ Atualizado: 2025-04-22T15:59
 Criado: 2025-04-16T18:05:05-03:00
 ---
 
+## Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/llm-wiki-pattern]]
+- [[wiki/concepts/segundo-cerebro]]
+
 |                                                                        Nome da LorA                                                                         | Código das LorA                                                                     |  Modelo  | Tipo   |
 | :---------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------- | :------: | ------ |
 |                                          [Big Ass cellulite](https://civitai.com/models/835992/big-ass-cellulite)                                           | B1ga55                                                                              | Flux.1 D | Corpo  |

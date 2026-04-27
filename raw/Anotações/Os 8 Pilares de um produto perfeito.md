@@ -128,3 +128,12 @@ O seu produto não precisa obrigatoriamente seguir todos os critérios, não que
 Se quiser se aprofundar sobre algum dos temas que trouxe aqui, me manda um direct ou uma pergunta na caixinha do insta [https://www.instagram.com/lucaslfelix/](https://www.instagram.com/lucaslfelix/)
 
 Tô produzindo conteúdo regularmente lá sobre como explorar esse mar de oportunidades.
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/sources/Metodo-4-Etapas]]

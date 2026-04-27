@@ -73,3 +73,10 @@ Introduzir os conceitos básicos do ComfyUI para que os alunos percam o medo da 
 - Explorar modelos e Nodes para tarefas avançadas (ex.: upscale, animação).
 
 **Conclusão**: A aula visa familiarizar o usuário com a interface, ensinar a estrutura básica de Workflows e prepará-lo para resolver problemas comuns, incentivando a prática e a exploração autônoma.
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]]

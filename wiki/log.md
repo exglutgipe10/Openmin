@@ -7,6 +7,60 @@ source_count: 0
 
 # Wiki Log
 
+## 2026-04-23 — ghost pages | 3 notas criadas
+
+### Ghost Pages Fix
+
+**Notas criadas para resolver links quebrados:**
+- `wiki/concepts/retencao-de-clientes.md` — Retenção de Clientes
+- `wiki/concepts/objetivo-SMART.md` — Objetivo SMART
+- `wiki/concepts/atendimento-claro.md` — Atendimento Claro
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado
+
+---
+
+## 2026-04-23 — ingest | Easiest Way to Make Money with AI (Iman Gadzhi)
+
+### Fontes Processadas
+
+**Video YouTube:**
+- `wiki/sources/projetos/Easiest-Way-to-Make-Money-with-AI-Iman-Gadzhi.md` — Digital products com AI especializada: slot machine ilimitado
+
+### Conceitos Extraídos
+
+- AI não é negócio — é motor (fórmula: AI + Indústria Certa)
+- Industries a evitar: physical products, investments, software
+- Melhor: Digital Products ($250B, 21M buyers / 79k creators)
+- AI Especializada vs Genérica
+- Slot machine ilimitado: sem risco, cria em <1 hora
+- Cases: Armando ($111k), Orzada ($120k+)
+
+---
+
+## 2026-04-23 — ingest | How to Make Money with AI (Ayush Singh)
+
+### Fontes Processadas
+
+**Video YouTube:**
+- `wiki/sources/projetos/How-to-Make-Money-with-AI-Ayush-Singh.md` — Tutorial: como fazer $10k/mês com AI consulting via "boring businesses"
+
+### Conceitos Extraídos
+
+- Boring businesses como mercado-alvo (legal, contabilidade, consultorias)
+- Fórmula: (Revenue + Time Saved) × Scarcity
+- LinkedIn outbound: 800 msgs/mês = 2-3 conversas qualificadas
+- AI consulting contracts: $1,500-2,000/mês
+- AutoResearch aplicado a negócios
+
+### Index Atualizado
+
+- `wiki/index.md` — AI & Tools atualizado
+
+---
+
 ## 2026-04-22 — batch 3 | 11 fontes processadas | 2 cursos | Kindle highlights
 
 ### Fontes Processadas

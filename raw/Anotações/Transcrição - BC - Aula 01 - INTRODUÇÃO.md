@@ -38,3 +38,7 @@ Resumindo, este é o módulo que tem como objetivo prepará-lo para ter uma conv
 Então, o objetivo desta aula é realmente dar uma visão geral sobre aquilo que será tratado no módulo e sobre seus objetivos de aprendizado. Dentro deste módulo, você terá todos os recursos para aprender todos esses conceitos nas próximas aulas de uma maneira mais aprofundada, e até sugestões de como pode aprofundar ainda mais esse conteúdo.
 
 Vejo você nas próximas aulas.
+## ἰb Conexões
+- [[cinco-as-marketing]] — 5 As da jornada do consumidor
+- [[marketing-4-0]] — Fundamentos de marketing
+- [[funil-de-vendas]] — Jornada do consumidor como funil

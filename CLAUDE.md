@@ -223,3 +223,35 @@ status: draft
 - Use fastest path that preserves quality
 - All research outputs go to `wiki/` or `.planning/research/`
 - Web search is always available — no restrictions
+
+---
+
+## KARPATHY GUIDELINES (Coding Behavior)
+
+_Princípios derivados de [Andrej Karpathy](https://github.com/forrestchang/andrej-karpathy-skills) — aplicados a todas as sessões de codificação._
+
+### 1. Think Before Coding
+**Não assuma. Superfície tradeoffs. Pergunte quando confuso.**
+- Declare premissas explicitamente antes de implementar
+- Se múltiplas interpretações existem, apresente todas
+- Se algo não está claro, pare e pergunte
+
+### 2. Simplicity First
+**Mínimo código que resolve. Nada especulativo.**
+- Sem features além do pedido
+- Sem abstrações prematuras
+- Se 200 linhas poderiam ser 50, reescreva
+
+### 3. Surgical Changes
+**Toque apenas o necessário. Limpe apenas sua própria bagunça.**
+- Não melhore código adjacente não relacionado
+- Remova apenas órfãos que SUAS mudanças criaram
+- Match estilo existente
+
+### 4. Goal-Driven Execution
+**Defina critérios verificáveis. Itere até confirmar.**
+- "Adicionar validação" → testes para inputs inválidos primeiro
+- "Corrigir bug" → teste que reproduz, depois faça passar
+- Para multi-step: plano com checkpoints
+
+> **Tradeoff:** Estes princípios bias para cautela sobre velocidade. Para tarefas triviais, use julgamento.

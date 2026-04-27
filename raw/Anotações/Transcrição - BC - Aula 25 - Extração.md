@@ -40,3 +40,6 @@ Com isso, o cliente vai sentir muito mais valor no seu trabalho. Esse é um dos 
 E como em todas as aulas, temos que ter um **indicador de sucesso** para a etapa. Na etapa de Extração:
 *   Caso o cliente nunca tenha feito um processo de retenção, o indicador de sucesso é simplesmente a implementação desse método, de uma ação específica que garanta essas vendas recorrentes.
 *   Caso ele já faça alguma ação para vender mais vezes para quem já comprou, um belo indicador de sucesso é você conseguir avaliar os números que ele tinha anteriormente e fazer esses números progredirem através da tua atuação como assessor.
+## ἰb Conexões
+- [[Metodo-4-Etapas]] — Etapa de Extração
+- [[funil-de-vendas]] — Maximizar receita do cliente

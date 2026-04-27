@@ -8,6 +8,13 @@ Criado: 2025-08-14
 Atualizado: 2025-08-14T06:42
 ---
 
+## Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/prospeccao-b2b-metodologia]]
+
 ---
 Marcio Marçal iniciou a discussão sobre aquisição, que consiste em como fazer com que as pessoas comprem por meio de camadas sistêmicas que agem nas profundezas da psique. Ele explicou que, antes de qualquer lead ou clique, o maior desafio é capturar a atenção do público de forma real, aquela que é tão impactante a ponto de interromper a linha de pensamento. Marcio Marçal exemplificou isso com a experiência em um shopping, onde uma loja consegue prender a atenção do consumidor sem pedir nada, apenas existindo do jeito certo, o que ele chamou de "guerra pela interrupção".
 

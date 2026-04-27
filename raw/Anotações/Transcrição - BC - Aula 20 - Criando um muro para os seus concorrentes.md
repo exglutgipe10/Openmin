@@ -71,3 +71,6 @@ Olha muito bem, reassiste essas aulas se necessário. Percebe o poder de cada um
 
 [Exemplo visual da precificação da Adobe]
 Eles têm um plano de fotografia (Lightroom + Photoshop + 20GB Cloud) por US$ 10/mês. O Creative Cloud (todos os apps) custa US$ 53/mês. Softwares individuais (Acrobat, Photoshop) custam cerca de US$ 15-US$ 21/mês. Percebe que não faz sentido comprar o Photoshop sozinho, porque o plano de fotografia é mais barato e inclui outro software. E é muito mais vantajoso pegar o plano completo do que dois ou três softwares individuais. Isso faz o cliente se acostumar a usar toda a plataforma.
+## ἰb Conexões
+- [[proposta-unica-de-valor]] — Muro contra concorrentes
+- [[marketing-4-0]] — Diferenciação estratégica

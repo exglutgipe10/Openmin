@@ -38,3 +38,7 @@ Via de regra, nosso objetivo através do nosso atendimento é tornar nosso servi
 Então, nesta primeira aula, o que eu queria te passar é exatamente a importância desse atendimento, te explicar por que ele é importante: por conta dessa característica padrão que quase todo cliente tem de ser ansioso com relação ao projeto, ao que você está fazendo como profissional. Pensa que o cliente te contratou e, ainda que nosso trabalho não seja assim (e teremos essa conversa mais para frente), na cabeça do cliente, se ele te paga R$ 3.000 mensais, é como se estivesse te pagando R$ 100 por dia. Ele foi ensinado a pensar assim, viveu a vida inteira contratando pessoas, pagando diárias, meses de trabalho para desempenharem trabalhos mecânicos, iguais todos os dias. E ele vai tentar trazer essa mesma visão para a avaliação do seu trabalho.
 
 Parte do nosso papel é explicar que nosso trabalho não funciona assim, mas também entender que a cabeça dele realmente funciona dessa forma, e não vamos conseguir mudar isso. Mas podemos contornar através de um atendimento de ponta, que realmente traz essa objetividade para nossa atividade, que transmite clareza, que mostra exatamente em qual etapa o projeto está. E é exatamente esse atendimento que você vai aprender neste módulo.
+## ἰb Conexões
+- [[atendimento-claro]] — Importância do atendimento
+- [[retencao-de-clientes]] — Retenção via atendimento
+- [[gestao-de-resultados]] — Evidências de progresso

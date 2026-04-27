@@ -1,14 +1,17 @@
 ---
 type: source
-title: "Mais Esperto que o Diabo — Napoleon Hill"
+title: Mais Esperto que o Diabo — Napoleon Hill
 date_created: 2024-09-27
 date_updated: 2026-04-22
 source_count: 1
-tags: [livro, mindset, superacao]
+tags:
+  - livro
+  - mindset
+  - superacao
 status: stable
-source_file: raw/Recursos/Highlights Kindle/Mais Esperto que o Diabo-Hill-Jr.md
-source_url: "https://www.amazon.com/dp/B0153SZLXO"
-author: "Napoleon Hill"
+source_file: "[[Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS]]"
+source_url: https://www.amazon.com/dp/B0153SZLXO
+author: Napoleon Hill
 date_published: 2021-02-04
 ---
 
@@ -61,4 +64,4 @@ Livro que detalha como o "Diabo" (representação metafórica da mente autodestr
 
 ## Quotes Worth Preserving
 
-> "A lei da natureza diz o seguinte: 'Saiba o que você quer, adapte-se às minhas leis, e você com certeza o terá'."
+> "[[A lei da natureza]] diz o seguinte: 'Saiba o que você quer, adapte-se às minhas leis, e você com certeza o terá'."

@@ -186,3 +186,10 @@ Você já entendeu cada etapa. Agora, como você influencia nelas?
 O mercado é de 10 milhões de clientes. Não me preocupo em criar concorrentes. Podemos ter 50 mil gestores de fluxos de vendas e ainda haverá espaço. É benéfico para mim formar mais gente, amadurecer o mercado.
 
 Se está com dificuldade para gerar resultado para um cliente (como a Camila comentou), use este checklist. Desenhe a jornada do consumidor dele, identifique gargalos e veja quais recursos daqui podem ser usados para aprimorar.
+
+## 🌉 Conexões
+
+- [[funil-de-vendas]] — Fluxo multifatorial e etapas de entrega
+- [[cinco-as-marketing]] — 5 As no marketing digital
+- [[marketing-4-0]] — Profissional T-Shape e gestão de fluxos
+- [[precificacao-estrategica]] — Complexidade do funil como variável de precificação

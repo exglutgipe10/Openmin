@@ -89,3 +89,10 @@ Aqui estão os pontos-chave da Live #05, ideais para um resumo:
 - Preço do serviço = profundidade da atuação + complexidade do projeto.
 
 ---
+
+## 🌉 Conexões
+
+- [[funil-de-vendas]] — Fluxo de vendas da descoberta à apologia
+- [[cinco-as-marketing]] — 5 etapas da jornada do consumidor
+- [[marketing-4-0]] — Estratégia digital integrada
+- [[precificacao-estrategica]] — Precificação baseada em profundidade e complexidade

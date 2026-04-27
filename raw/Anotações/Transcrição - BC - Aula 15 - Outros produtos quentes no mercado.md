@@ -45,3 +45,6 @@ Então, não existia esse espaço na cabeça do meu cliente de ter a experiênci
 Só que hoje, com a existência de vários outros produtos "quentes" em praticamente todo mercado, toda cidade (ainda que seja uma cidade pequena), os empresários normalmente já têm experiência com esse tipo de coisa, já sabem como funciona, já entendem que esse produto é recorrente, mais ou menos como é formatado esse tipo de solução. Consequentemente, hoje não temos tanto esse problema. Não é uma novidade para o empresário que este é um trabalho mensal, não é uma coisa estranha para ele conceber a ideia de que vai pagar R$ 3.000 mensais por esse projeto. E, gradativamente, isso vai deixar de ser uma coisa estranha para ele, algo com o qual ele não tem nenhuma experiência prática.
 
 Entender e observar se existem outros produtos "quentes" no mercado é exatamente isso: é olhar o quão habituado teu possível cliente, o mercado do teu cliente, está em pagar por aquela solução. O quão clara para ele é a ideia de pagar por aquela solução, que tipo de experiências ele já teve pagando por ela. É exatamente isso que queremos dizer quando queremos avaliar se existem outros produtos "quentes" dentro desse mercado.
+## ἰb Conexões
+- [[marketing-4-0]] — Produtos quentes e nicho
+- [[product-market-fit]] — Encaixe produto-mercado

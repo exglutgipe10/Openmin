@@ -33,6 +33,12 @@ Também não adianta ter um site bonito se o produto não entrega o que promete.
 ## 🔍 Aplicação Prática
 
 - Ao analisar um projeto de marketing, **não foque em apenas um ponto** (tipo só anúncios ou só redes sociais).
-- Sempre pergunte:  
+- Sempre pergunte:
     **"O que mais pode estar influenciando esse resultado?"**
 - Isso te faz enxergar problemas ocultos que outros profissionais deixam passar.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/crm]]

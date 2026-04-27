@@ -669,3 +669,9 @@ E tu começa a tua jornada agora. Tu já começa a trilhar esse caminho rumo aos
 Espero te ver no topo do mercado. Bora para cima, turma. Bora dominar esse mercado.
 
 Tá cheio de cliente querendo pagar 3 mil. A gente só precisa ter as habilidades necessárias para conseguir fechar com eles.
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Métrica central e objetivos SMART nas reuniões semanais
+- [[atendimento-claro]] — Equação do projeto (CI + VA + AC + RI)
+- [[retencao-de-clientes]] — Retenção por longos períodos via reuniões estruturadas

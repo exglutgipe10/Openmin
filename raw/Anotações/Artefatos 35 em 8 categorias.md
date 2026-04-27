@@ -89,6 +89,13 @@ Objeção: O que me garante que a pessoa que vai me atender vai ser tão bom qua
 
 A maioria das agências conta com genialidade, nosso trabalho é processual, é matemático.
 
+## 🌉 Conexões
+
+- [[wiki/sources/Metodo-4-Etapas]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/funil-de-vendas]]
+
 
 
 - live 32  e 28

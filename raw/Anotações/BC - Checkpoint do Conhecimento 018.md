@@ -65,3 +65,9 @@ Conceito Original:
 - [[BC - Aula 17 - Potencial de recorrência]]
 - [[Transcrição - BC - Aula 17 - Potencial de recorrência]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[retencao-de-clientes]] — Recorrência como pilar de retenção e previsibilidade
+- [[gestao-de-resultados]] — LTV e CAC no crescimento sustentável
+- [[product-market-fit]] — Recorrência valida fit com o mercado

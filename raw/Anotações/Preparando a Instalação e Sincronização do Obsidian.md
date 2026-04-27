@@ -125,3 +125,11 @@ A instalação e configuração do Obsidian no Android abre um mundo de possibil
 Lembre-se, o verdadeiro poder do Obsidian está não apenas na ferramenta em si, mas em como você a utiliza para organizar seus pensamentos, ideias e conhecimentos. À medida que você explora e experimenta com o Obsidian no seu dispositivo Android, você descobrirá novas formas de aprimorar seu fluxo de trabalho e expandir seu "segundo cérebro" digital.
 
 Mantenha-se curioso, continue aprendendo e não hesite em explorar as vastas possibilidades que o Obsidian oferece. Seu cérebro digital está agora ao alcance dos seus dedos, pronto para crescer e evoluir com você.
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/cross-session-protocol]]

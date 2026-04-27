@@ -55,3 +55,9 @@ Conceito Original:
 - [[Aula]]
 - [[Transcrição]]
 - [[Módulo]]
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Evidência diária de progresso
+- [[gestao-de-resultados]] — Cliente Ideal + Venda Alinhada + Atendimento Claro + Resultados Indiscutíveis
+- [[retencao-de-clientes]] — Ansiedade e intangibilidade do serviço

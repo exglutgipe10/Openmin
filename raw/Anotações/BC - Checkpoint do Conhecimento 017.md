@@ -61,3 +61,9 @@ Conceito Original:
 - [[BC - Aula 16 - Boas margens e o por quê só o ROI não importa]]
 - [[Transcrição - BC - Aula 16 - Boas Margens e Por Que Só o ROI Não Importa]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Lucro líquido recorrente vs. métricas de vaidade
+- [[precificacao-estrategica]] — Margens e volume no posicionamento de preço
+- [[funil-de-vendas]] — ROI isolado sem contexto de volume é métrica vazia

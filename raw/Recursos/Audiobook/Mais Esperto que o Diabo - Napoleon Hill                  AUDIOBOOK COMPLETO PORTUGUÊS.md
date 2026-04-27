@@ -14,30 +14,8 @@ tags:
 ![](https://www.youtube.com/watch?v=v-x416Awbvw)
 
 
-Ricardo Hillesheim 🎧 Audiolivro Completo – Mais Esperto que o Diabo | Napoleão Hill  
-💡 O livro proibido que ficou escondido por mais de 70 anos. Agora, você pode ouvir a obra na íntegra.  
-  
-Este é o audiolivro completo e fiel ao texto original de Mais Esperto que o Diabo, escrito por Napoleão Hill, o mesmo autor do clássico Pense e Enriqueça. Embora tenha sido escrito em 1938, o livro só foi publicado oficialmente em 2011. Por mais de sete décadas, a obra permaneceu oculta — considerada polêmica demais por expor as formas como o medo, a religião, a educação e a mídia são usados para controlar a mente humana.  
-  
-📖 Neste livro transformador, Hill encena uma entrevista com o próprio Diabo — uma poderosa metáfora que revela como as forças invisíveis mantêm as pessoas presas à mediocridade e ao conformismo. Um conteúdo essencial para quem busca liberdade mental, autoconhecimento e crescimento pessoal.  
-  
-✅ O que você vai ouvir neste audiobook completo:  
-• As táticas do “Diabo” para dominar a mente humana  
-• O impacto do medo, da dúvida e da procrastinação  
-• O conceito de “derivante”: quem vive no piloto automático  
-• Críticas profundas à escola tradicional e à religião  
-• Como desenvolver disciplina, propósito e poder pessoal  
-  
-🎙️ Esta é a narração integral do livro original, sem cortes ou adaptações, em português, perfeita para quem busca desenvolvimento pessoal, mentalidade de sucesso, inteligência emocional e espiritualidade consciente.  
-  
-🔔 Gostou? Inscreva-se no canal, curta o vídeo e compartilhe com quem precisa despertar.  
-✍️ Comente abaixo: Você está no controle da sua mente ou está sendo controlado?  
-  
-📚 Obra original: Outwitting the Devil – Napoleon Hill  
-🎧 Narração completa e fiel ao texto que ficou oculto por mais de 70 anos.  
-  
-#mais-esperto-que-o-diabo #audiolivro-completo #napoleao-hill #napoleon-hill #desenvolvimento-pessoal #autoconhecimento #mentalidade #inteligencia-emocional #audiobook #livros-de-autoajuda #poder-da-mente #crescimento-pessoal
-
+[[Mais Esperto Que O Diabo]]
+[[mais-esperto-que-o-diabo]]
 ## Transcript
 
 **0:01** · Obrigado por escolher o nosso canal para conhecer um dos livros mais comentados e impactantes dos últimos tempos. Mais esperto que o diabo traz reflexões poderosas que podem transformar sua maneira de pensar, agir e viver. Você está prestes a ouvir um dos livros mais provocadores já escritos. Escondido por mais de 70 anos, ele revela como o medo, a dúvida e a distração nos mantém presos a uma vida sem propósito. Aproveite cada palavra.

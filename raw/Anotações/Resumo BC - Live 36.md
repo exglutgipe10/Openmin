@@ -119,3 +119,9 @@ Imagine que você é um chef que prepara o melhor molho do mundo (seus leads), m
 ## 🔄 REEXPLICAÇÃO ALTERNATIVA
 
 Pense em você como um técnico de um time de futebol. Você não pode apenas contratar os melhores atacantes (gerar leads) e esperar que o time vença. Você precisa garantir que a defesa, o meio-campo e o goleiro (o processo comercial do cliente) também funcionem. Treinar o time comercial é como fazer treinos táticos com a equipe: você analisa as jogadas (o desempenho das vendas), corrige os passes errados (ajusta o roteiro) e garante que todos saibam o que fazer quando a bola chega (o lead entra em contato), para que juntos possam marcar o gol (aumentar a receita).
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Treinamento da equipe de atendimento
+- [[gestao-de-resultados]] — Foco em resultados comerciais mensuráveis
+- [[funil-de-vendas]] — Treinar o cliente para o processo comercial

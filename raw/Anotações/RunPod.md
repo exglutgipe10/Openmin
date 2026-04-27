@@ -6,6 +6,13 @@ atualizado: 2025-04-25T12:42:34-03:00
 Atualizado: 2025-04-25T12:42
 Criado: 2025-04-25T12:28:33-03:00
 ---
+
+## Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/llm-wiki-pattern]]
+
 ## Oque é e como Usar
 
 "Imagine que você quer usar um programa de computador muito pesado, tipo, pra fazer vídeos super elaborados. Seu computador não aguenta? Sem problemas! Você pode alugar um "computador turbinado" na internet, tipo alugar uma placa de vídeo potente só pelo tempo que precisar.

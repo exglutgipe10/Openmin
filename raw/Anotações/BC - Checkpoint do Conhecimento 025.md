@@ -58,3 +58,9 @@ Conceito Original:
 - [[BC - Aula 24 - Escala]]
 - [[Transcrição - BC - Aula 24 - Escala]]
 - [[Módulo - Geração de Resultados]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Escala como terceira etapa do método
+- [[funil-de-vendas]] — Aumentar investimento mantendo conversão
+- [[gestao-de-resultados]] — CPL, ROAS e métricas de escala controlada

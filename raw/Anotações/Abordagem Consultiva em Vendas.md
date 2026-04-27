@@ -17,3 +17,9 @@ A **abordagem consultiva em vendas** é uma metodologia onde o vendedor atua pri
 5.  **Focar no Valor para o Cliente:** A venda só acontece se a solução proposta realmente entregar valor significativo e resolver o problema diagnosticado.
 
 **Em resumo:** É uma abordagem centrada no cliente, baseada em perguntas, escuta ativa e na construção de um relacionamento de confiança, onde a venda é uma consequência natural de ajudar o cliente a tomar a melhor decisão para ele. O vendedor é visto mais como um parceiro estratégico do que apenas alguém querendo vender algo.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/funil-de-vendas]]

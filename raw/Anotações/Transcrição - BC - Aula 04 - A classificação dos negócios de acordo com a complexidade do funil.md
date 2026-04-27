@@ -47,3 +47,6 @@ O exercício mental que quero que você faça agora, no final desta aula, é ref
 Reflita um pouco sobre esse processo. É algo que você vai aprender mais a fundo ao longo da formação, mas nosso objetivo e o indicador de que você realmente passou com sucesso por esta aula é que você tenha entendido de maneira ampla sobre essa classificação, sobre como classificamos os negócios de acordo com a complexidade do funil.
 
 Então, espero que o conceito que tentei te apresentar aqui nesta aula tenha ficado claro. Caso você tenha ficado com alguma dúvida, caso esteja inseguro por não ter entendido alguma coisa específica que falamos aqui – como anúncios, funis de vendas, páginas, *landing pages* – não se preocupe, porque vamos falar sobre todos esses aspectos técnicos nos módulos em que estivermos tratando da execução prática. Este módulo é bem teórico mesmo, é um módulo mais para falar sobre a coisa de um jeito mais amplo, o conceito de uma maneira mais ampla, para que você desenvolva essa visão e para que, quando for para a parte prática, saiba exatamente para que está aprendendo cada uma das coisas que está aprendendo.
+## ἰb Conexões
+- [[funil-de-vendas]] — Classificação por complexidade
+- [[precificacao-estrategica]] — Preço por complexidade do funil

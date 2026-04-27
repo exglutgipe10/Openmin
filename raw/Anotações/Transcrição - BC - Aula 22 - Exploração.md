@@ -62,3 +62,6 @@ Resumindo o que aprendemos hoje: a etapa de Exploração serve para que você fa
 E o indicador de sucesso na Exploração é encontrar um criativo que funcionou bem, trouxe retorno financeiro viável para seu cliente, a um custo que faz sentido.
 
 Como qualquer método relacionado a vendas, não é 100% garantido que entregará resultados financeiros positivos de uma hora para outra. Mas, mais importante, é um método que tem a maior probabilidade de fazer isso. E considerando os pré-requisitos de uma boa empresa, uma oferta relevante, um produto competitivo e as variações possíveis na Exploração, é praticamente certo que você vai conseguir entregar esse resultado para o cliente, retê-lo por muito tempo e entregar a primeira vitória que ele estará tão ansioso para ter.
+## ἰb Conexões
+- [[Metodo-4-Etapas]] — Etapa de Exploração
+- [[prospeccao-b2b-metodologia]] — Diagnóstico do cliente

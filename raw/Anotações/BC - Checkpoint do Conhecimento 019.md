@@ -62,3 +62,9 @@ Isso educa o cliente e aumenta as chances de conversão do produto auxiliar sem 
 - [[BC - Aula 18 - Potencial de venda de produtos auxiliares]]
 - [[Transcrição - BC - Aula 18 -  Potencial de venda de produtos auxiliares]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[funil-de-vendas]] — Esteira de produtos auxiliaries em cada etapa
+- [[proposta-unica-de-valor]] — Diferenciação na extensão natural da transformação
+- [[retencao-de-clientes]] — Progressão guiada aumenta permanência e LTV

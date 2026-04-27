@@ -9,6 +9,12 @@ Atualizado: 2025-05-30T01:17
 ---
 # **Gestão Ágil de Projetos (2025-2030): Panorama Estratégico e Inovações**
 
+## Conexões
+
+- [[wiki/concepts/scrum]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/automacoes]]
+
 A gestão ágil tornou-se mainstream. De 2025 a 2030, organizações adotam **modelos híbridos**, **tecnologias inteligentes** e **frameworks escaláveis** para acelerar resultados, manter compliance e entregar valor real.
 
 ---

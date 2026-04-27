@@ -56,3 +56,9 @@ Conceito Original:
 - [[BC - Aula 28 - Processo de Iteração]]
 - [[Transcrição - BC - Aula 28 - Processo de Iteração]]
 - [[Módulo - Fluxo de Atendimento]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Ajustes rápidos e melhoria contínua
+- [[atendimento-claro]] — Reunião diária e alinhamento de expectativas
+- [[Metodo-4-Etapas]] — Iteração aplicada em cada etapa do método

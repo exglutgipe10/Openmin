@@ -130,3 +130,9 @@ Esses serviços são apresentados como um meio para um fim: gerar caixa rápido.
 *   Os serviços ensinados são uma forma de levantar o capital para participar do Bootcamp.
 *   O Bootcamp foca em ensinar a fechar contratos de R$3.000 mensais de forma consistente.
 *   Diversos bônus para inscritos (especialmente os primeiros) e sorteio de uma bolsa integral para participantes de um evento pré-Bootcamp (MAPA).
+
+## ἰb Conexões
+
+- [[prospeccao-b2b-metodologia]] — Prospecção ativa para serviços rápidos
+- [[gestao-de-resultados]] — Foco em entregas de valor rápido
+- [[precificacao-estrategica]] — Precificação de serviços de R$300–R$600

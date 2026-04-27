@@ -53,7 +53,13 @@ Isso só é possível se você **entende do negócio** do cliente com profundida
 
 ---
 
-- [[🧪 Checkpoint de Entendimento - 002]]
+## 🌉 Conexões
+
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/cinco-as-marketing]]
 
 ---
+
+- [[🧪 Checkpoint de Entendimento - 002]]
 

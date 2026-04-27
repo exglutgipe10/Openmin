@@ -14,3 +14,7 @@ Planejamento mensal
 Qual a meta de faturamento do mes?
 Quantas ligaçoes eu preciso fazer para marcar reunioes?
 Quantas reunioes eu preciso fazer para fechar a venda?
+
+## Conexões
+[[wiki/concepts/gestao-de-resultados]]
+[[wiki/concepts/prospeccao-b2b-metodologia]]

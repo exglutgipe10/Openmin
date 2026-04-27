@@ -68,7 +68,13 @@ Criado: 2025-04-10T09:10:31-03:00
 
 ---
 
-> **Motivação Final:**  
-> "O sucesso não é uma linha reta.  
-> Enquanto você avança 1% por dia (mesmo devagar), está **180% melhor** em 6 meses.  
+> **Motivação Final:**
+> "O sucesso não é uma linha reta.
+> Enquanto você avança 1% por dia (mesmo devagar), está **180% melhor** em 6 meses.
 > Foque nisso, não no ritmo alheio."
+
+## 🌉 Conexões
+
+- [[wiki/concepts/skills-spartanas-analise]]
+- [[wiki/sources/Caixa-Rapido]]
+- [[wiki/concepts/squad-spartana]]

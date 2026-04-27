@@ -55,3 +55,6 @@ Só abri esse parênteses para te mostrar a aplicação da nossa filosofia de tr
 Te dei agora um exemplo prático sobre como tu podes transformar um produto que, por natureza, não é tão facilmente entregável assim, em algo mais facilmente entregável. Mesma coisa que fiz com a assessoria, criando a formação. Antes, era muito difícil formar uma pessoa manualmente para executar o serviço, difícil expandir nossas operações. Hoje, com esta formação (a mesma que forma nossos colaboradores e à qual tu estás tendo acesso), conseguimos transformar uma coisa que antes não era facilmente entregável em algo que é mais facilmente entregável. Agora contrato uma pessoa, a formação treina essa pessoa com o próprio material, e ela, dentro de pouco tempo, consegue gerir projetos aqui dentro.
 
 Percebe que, por natureza, nem todos os negócios vão cumprir esses pontos do checklist, mas tu podes, através de uma estratégia, de um esforço externo, transformar esse negócio em algo que realmente se adeque a isso aqui, que é nossa referência em como construir um bom modelo de negócio, um bom produto.
+## ἰb Conexões
+- [[funil-de-vendas]] — Facilidade de entrega
+- [[gestao-de-resultados]] — Lapidação de processos

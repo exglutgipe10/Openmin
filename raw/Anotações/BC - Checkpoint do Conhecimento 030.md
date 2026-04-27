@@ -57,3 +57,9 @@ Conceito Original:
 - [[BC - Aula 29 - As 3 Perguntas]]
 - [[Transcrição - BC - Aula 29 - As 3 Perguntas]]
 - [[Módulo - Fluxo de Atendimento]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Reflexão diária e filtro de risco
+- [[atendimento-claro]] — Evidência diária de progresso
+- [[retencao-de-clientes]] — Transparência evita cancelamento

@@ -16,3 +16,6 @@ Nesta aula, Lucas Félix apresenta suas credenciais e experiências para justifi
 - Seu compromisso em fornecer conteúdo de qualidade e resultados reais
 
 Lucas enfatiza que não está apenas preenchendo lacunas, mas oferecendo conhecimento valioso que ele mesmo aplica em sua empresa. Ele incentiva os alunos a confiarem no processo e se comprometerem com o aprendizado.
+
+## Conexões
+[[wiki/sources/cursos/sinerg-ia]]

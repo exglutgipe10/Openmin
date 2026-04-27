@@ -6,53 +6,17 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [
-    {
-      "query": "vendas",
-      "color": {
-        "a": 1,
-        "rgb": 14725458
-      }
-    },
-    {
-      "query": "clipping",
-      "color": {
-        "a": 1,
-        "rgb": 11238459
-      }
-    },
-    {
-      "query": "Marketing",
-      "color": {
-        "a": 1,
-        "rgb": 16711680
-      }
-    },
-    {
-      "query": "Agência",
-      "color": {
-        "a": 1,
-        "rgb": 5431473
-      }
-    },
-    {
-      "query": "Bootcamp",
-      "color": {
-        "a": 1,
-        "rgb": 9506301
-      }
-    }
-  ],
+  "colorGroups": [],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "collapse-forces": false,
+  "centerStrength": 0.84375,
+  "repelStrength": 14.375,
   "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.1316872427983562,
+  "linkDistance": 297,
+  "scale": 0.11660891579457386,
   "close": true
 }

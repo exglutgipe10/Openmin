@@ -57,3 +57,6 @@ E as empresas que vão realmente se destacar dos concorrentes, que vão consegui
 Percebe que, se tu olhares para todo o mercado, todas as empresas gigantes estão olhando para a recorrência, criando produtos de recorrência, vendendo produtos de recorrência, buscando cada vez mais ficar presentes na vida dos seus consumidores. Porque recorrência é o que faz uma empresa realmente dominar o mercado, lucrar muito mais do que a outra, conseguir reinvestir e crescer o negócio.
 
 Então, olhar para dentro da empresa desse cliente, olhar para o produto dele, identificar se esse produto tem potencial de recorrência, é uma coisa decisiva para entender quão bom é aquele modelo de negócio e, consequentemente, quão bom vai ser o resultado desse cliente com nosso trabalho.
+## ἰb Conexões
+- [[gestao-de-resultados]] — Potencial de recorrência
+- [[funil-de-vendas]] — Receita recorrente

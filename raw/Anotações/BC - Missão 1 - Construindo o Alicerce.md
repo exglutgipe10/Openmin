@@ -69,11 +69,6 @@ Sugestões de Melhorias:
 * Aumento de faturamento
 
 
-
----
-
-  
-
 # Cliente: **Beleza Radiante.**
 
 Setor: **Clínica de Estética Avançada.**
@@ -292,3 +287,8 @@ Sugestões de Melhorias:
 * Maior interação com pessoas nas redes sociais e Avaliadores
 * Aumento de pessoas em dias que eram mais tranquilos
 * Aumento de faturamento
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/sources/Metodo-4-Etapas]]
+- [[wiki/concepts/retencao-de-clientes]]

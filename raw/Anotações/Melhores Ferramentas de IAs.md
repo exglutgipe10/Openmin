@@ -6,6 +6,13 @@ atualizado: 2024-10-16T16:44:27-03:00
 Atualizado: 2024-10-16T16:44
 Criado: 2024-10-16T16:33:17-03:00
 ---
+
+## Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/llm-wiki-pattern]]
+
 ## Ferramentas Recomendadas
 
 Yo! Seja muito bem-vindo(a)!

@@ -62,3 +62,6 @@ Se eu conseguir fazer isso, vou conseguir um lead mais barato e validado, porque
 E para finalizar, o que seria um **indicador de sucesso** nesta etapa? Via de regra, se você conseguir, pelo menos, **manter o menor custo** que já conseguiu encontrar na etapa de Exploração, sem que esse custo aumente, sem precisar refazer criativos, você já teve uma etapa bem-sucedida. Se conseguir reduzir esse custo, trazer um lead por um valor ainda menor, melhor ainda; cumprimos 100% do nosso objetivo aqui. Nosso objetivo é basicamente extrair o máximo possível do argumento que encontramos como o melhor na primeira etapa.
 
 Quero tirar o máximo possível dessa oportunidade que encontrei quando estava explorando. E se consigo tirar o máximo de proveito, vou conseguir entregar para meu cliente uma oportunidade de venda pelo menor custo possível. Consequentemente, ele vai conseguir fechar mais negócios e ter um retorno financeiro ainda maior através do nosso trabalho.
+## ἰb Conexões
+- [[Metodo-4-Etapas]] — Etapa de Lapidação
+- [[gestao-de-resultados]] — Otimização de processos

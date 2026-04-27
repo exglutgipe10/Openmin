@@ -60,3 +60,10 @@ Conceito Original:
 - [[BC - Aula 08 - Pré-venda (BANT)]]
 - [[Transcrição - BC - Aula 08 - Pré-venda (BANT)]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[prospeccao-b2b-metodologia]] — BANT como framework de qualificação de leads
+- [[atendimento-claro]] — Criar urgência e consciência é papel do vendedor consultivo
+- [[funil-de-vendas]] — Pré-venda filtra leads antes de entrar no funil
+

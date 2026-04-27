@@ -9,6 +9,12 @@ Atualizado: 2025-05-14T17:58
 Criado: 2025-05-14T17:56:54-03:00
 ---
 
+## Conexões
+
+- [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+
 ### 🪜 Etapas do Discurso
 
 ---

@@ -61,3 +61,9 @@ Conceito Original:
 - [[BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
 - [[Transcrição - BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[neuromarketing]] — Estrutura de persuasão 4P's e gatilhos mentais
+- [[proposta-unica-de-valor]] — Promessa única dentro da equação de persuasão
+- [[cinco-as-marketing]] — Prova social como parte da prova inquestionável

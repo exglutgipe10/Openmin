@@ -77,3 +77,9 @@ Ela começa **na escolha certa do cliente.** Sem isso, é como querer construir 
 [[BC - Live 55. ETAPAS de um contrato de R$ 3.000 da PROSPECÇÃO a GESTÃO]]
 [[BC - Checkpoint do Conhecimento 022]]
 [[BC - Ciclo 2]]
+
+## ἰb Conexões
+
+- [[Metodo-4-Etapas]] — Método das 4 etapas para contratos de R$3.000
+- [[prospeccao-b2b-metodologia]] — Etapas da prospecção ao contrato
+- [[gestao-de-resultados]] — Gestão e acompanhamento do cliente

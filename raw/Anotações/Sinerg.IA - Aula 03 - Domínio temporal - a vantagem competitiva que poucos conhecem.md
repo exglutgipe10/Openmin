@@ -28,3 +28,8 @@ Pontos principais:
 	- A aplicação prática do conhecimento solidifica o aprendizado e gera resultados tangíveis.
 
 O instrutor sugere que investir em conhecimento e praticar diretamente o que se quer aprender são as melhores formas de desenvolver essa vantagem competitiva.
+
+## Conexões
+[[wiki/sources/cursos/sinerg-ia]]
+[[wiki/concepts/metodo-pomodoro]]
+[[wiki/concepts/gestao-alta-performance]]

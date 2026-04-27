@@ -171,3 +171,10 @@ Criar seu próprio OSINT envolve uma combinação de aprendizado técnico, prát
 - [Unite.AI - Melhores Ferramentas OSINT de Código Aberto](https://www.unite.ai/pt/melhores-ferramentas-osint-de-intelig%25C3%25AAncia-de-c%25C3%25B3digo-aberto/)
 - [IBM - O que é Inteligência de Código Aberto OSINT](https://www.ibm.com/br-pt/topics/osint)
 - [ClearSale - OSINT Importância para Empresas](https://br.clear.sale/blog/osint)
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/prospeccao-b2b-metodologia]]
+- [[wiki/concepts/icp-cliente-ideal]]

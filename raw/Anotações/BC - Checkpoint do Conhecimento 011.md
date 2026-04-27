@@ -62,3 +62,9 @@ Conceito Original:
 - [[BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
 - [[Transcrição - BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Falhar rápido, ajustar rápido, preservar o cliente
+- [[Metodo-4-Etapas]] — Velocidade aplicada às 4 etapas do método
+- [[funil-de-vendas]] — Execução rápida em cada etapa do funil

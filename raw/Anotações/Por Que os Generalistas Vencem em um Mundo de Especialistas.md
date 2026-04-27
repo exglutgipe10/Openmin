@@ -11,3 +11,11 @@ Criado: 2024-03-24T10:25:37-03:00
 Mídias de apoio:
 https://www.instagram.com/p/CdAB8Q5rC_T/
 
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/squad-spartana]]
+- [[wiki/concepts/skills-spartanas-analise]]
+

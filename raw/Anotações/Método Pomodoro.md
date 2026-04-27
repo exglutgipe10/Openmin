@@ -5,6 +5,12 @@ Atualizado: 2025-04-10T02:43
 Criado: 2025-04-10T02:39:42-03:00
 ---
 
+## Conexões
+
+- [[wiki/concepts/metodo-pomodoro]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/gestao-alta-performance]]
+
 ## Oque é?
 
 O Método Pomodoro é uma técnica de gerenciamento de tempo que utiliza um timer para dividir o trabalho em períodos de foco, tradicionalmente de 25 minutos, separados por pequenos intervalos de descanso. Após quatro "pomodoros" (ciclos de trabalho), faz-se uma pausa mais longa.

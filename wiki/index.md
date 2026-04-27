@@ -1,8 +1,8 @@
 ---
 title: Wiki Index
 date_created: 2026-04-20
-date_updated: 2026-04-22
-source_count: 0
+date_updated: 2026-04-23
+source_count: ~400+
 ---
 
 # Wiki Index
@@ -34,6 +34,8 @@ source_count: 0
 
 - [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]] — Video sobre LLM Wiki pattern
 - [[wiki/sources/Whisper-Local-Tutorial-2026]] — Tutorial Whisper local
+- [[wiki/sources/projetos/How-to-Make-Money-with-AI-Ayush-Singh]] — AI consulting para boring businesses ($1.5-2k/mês)
+- [[wiki/sources/projetos/Easiest-Way-to-Make-Money-with-AI-Iman-Gadzhi]] — Digital products com AI especializada ($111k em 90 dias)
 
 ### Livros
 
@@ -67,6 +69,24 @@ source_count: 0
 - `.claude/skills/mega-brain-planner/` — Skill @mega-brain (Método CLOUD)
 - `.agents/mega-brain-planner/` — Agente @mega-brain (planejamento estratégico)
 
+### Agentes Spartano (agents/)
+
+- [[raw/1. Projetos/Agents/sdr-clone/AGENT]] — **@sdr-clone** — LinkedIn Outbound Specialist (clone de Kelvin Cleto + Ayush Singh)
+  - ICP: boring businesses (legal, contabilidade, consultorias)
+  - Métrica: 800 conexões/mês → 2-3 conversas qualificadas
+  - KPI: 30% taxa aceitação, 5% taxa resposta
+- [[sdr-outreach-templates]] — Templates de outreach LinkedIn
+- [[raw/1. Projetos/Agents/success-clone/AGENT]] — **@success-clone** — Customer Success Specialist
+  - Foco: retenção 90%+, churn <5%, NPS 8+
+  - Táticas: check-in dia 7, review dia 30, surpresa dia 60, upsell dia 90
+
+### Skills Spartano (SKILLS/)
+
+- [[raw/1. Projetos/SKILLS/digital-products-pipeline/SKILL]] — **Digital Products Pipeline** — Criar e monetizar digital products com AI (Iman Gadzhi method)
+  - Pipeline: Identificar oportunidade → Criar com AI → Distribution via Gumroad/Udemy
+  - Fórmula: AI Especializada + Digital Products = Slot Machine Ilimitado
+- [[raw/1. Projetos/SKILLS/ui-ux-pro-max/SKILL]] — **UI/UX Pro Max** — Design intelligence para web e mobile
+
 ### Market Research
 
 
@@ -77,6 +97,167 @@ source_count: 0
 
 - [[wiki/sources/daily/2026-04-17]] — Daily 2026-04-17
 - [[wiki/sources/daily/2026-04-22]] — Daily 2026-04-22
+
+---
+
+## raw/Anotações/ — Base de Conhecimento Completa
+
+> **~200+ arquivos** — Todo o conteúdo do Bootcamp, cursos, metodologias, anotações
+
+### BC - Bootcamp Completo (Ações & Checkpoints)
+
+- `BC - Ação 01` a `BC - Ação 14`
+- `BC - Checkpoint do Conhecimento 001` a `BC - Checkpoint do Conhecimento 034`
+- `BC - Ciclo 1`, `BC - Ciclo 2`
+- `BC - Exercício - A8`
+- `BC - Exploração na prática criativos`
+- `BC - Framework Ciclo 1`
+- `BC - Guia prático - Ciclo 2 Introdução - parte 1 e 2`
+- `BC - Live 4, 5, 28, 35, 36, 55, 56, 79, 98`
+- `BC - Missão 1 - Construindo o Alicerce`
+- `BC - Notas de estudo`
+- `BC - Perguntas e Respostas`
+
+### BC - Transcrições Completas (Aulas 01-29)
+
+- `Transcrição - BC - Aula 01` a `Transcrição - BC - Aula 29`
+- `BC - Aula 01` a `BC - Aula 29` (resumos)
+
+### BC - Áudios
+
+- `BC - Áudio 1` — "Por que devemos aprender em uma ordem específica"
+- `BC - Áudio 17` — "Repertório - o elemento que separa o profissional bom do excepcional"
+
+### Cursos & Mentorias
+
+- `CitizenAI - Aula 01` a `Aula 04` — Curso CitizenAI completo
+- `CitizenAI - Checkpoint 001` a `Checkpoint 004`
+- `Sinerg.IA - Aula 01` a `Aula 03` — IA aplicada a negócios (Lucas Félix)
+- `Sinerg.IA - Checkpoint 001`, `Princípios`, `Prospecção e Captação de Leads`
+- `BootCamp - Módulos`
+
+### Conceitos & Frameworks
+
+- `6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA`
+- `A importância do conhecimento prático de negócios para um growth advisor`
+- `Abordagem Consultiva em Vendas`
+- `Arquitetura de Bots`
+- `Artefatos 35 em 8 categorias`
+- `Automação de Atendimento`, `Automação`, `Automações`
+- `Bolha do Marketing Digital`
+- `Bots de WhatsApp`, `Bots de WhatsApp`
+- `Briefing de Conteúdo`
+- `Captura Inteligente de Leads`
+- `Citizen Developer`
+- `CLIP`, `Codificadores`, `Decodificadores`
+- `CM - Pesquisa Grok`, `CM - Pesquisa Perplexity`
+- `Comunicação Magnética`
+- `Criando seu primeiro projeto com o Stack do Vibe Coding` (175KB)
+- `CRM (Customer Relationship Management)`, `CRM`
+- `Dominando o Obsidian` — Curso completo Adriano de Marque
+- `Eficiência Operacional`
+- `Empreendedorismo Digital`
+- `Engenharia de Prompt não é uma profissão do futuro`
+- `Equação do valor`
+- `Estrategista de Fluxo de Vendas vs. Gestor de Tráfego`
+- `Estrutura Prompt Estudo Richard Feynman`
+- `Evolution API`
+- `Experiência do Cliente`
+- `Método de 4 Etapas` (transcrição completa)
+- `N8N` — Automação visual de processos
+- `Napoleon Hill`
+- `Neuromarketing`
+- `Nimotto - Reunião Perfeita`
+- `No-Code`, `No-Code`
+- `O Profissional Acima da média`
+- `Obsidian - A Ferramenta Ideal para Seu Segundo Cérebro`
+- `Obsidian.md`, `Obsidian`
+- `Os 5 A's do Marketing`
+- `Os 8 Pilares de um produto perfeito`
+- `OSINT`
+- `Perfil de Persona Comprador Ideal - Marcus Natsuke`
+- `Persona com Gemini 1206`, `Persona`
+- `Philip Kotler, Hermawan Kartajaya, Iwan Setiawan`
+- `Planejamento Semanal`, `Planejamento`
+- `Por Que os Generalistas Vencem em um Mundo de Especialistas`
+- `Precificação Estratégica`, `Precificação Estratégica de Serviços`
+- `Preparando a Instalação e Sincronização do Obsidian`
+- `Primeiros passos no ComfyUI`
+- `Processamento`, `Processo Comercial Consultivo`
+- `Product-Market Fit`
+- `Produtividade`, `Prompts`
+- `Proposta única de valor`
+- `Qualidade de Leads` → `Qualificação de Leads`
+- `Redes Neurais`, `Relevância Estatística`
+- `Recursos Avançados de Markdown no Obsidian`
+- `RunPod`
+- `Scrum`
+- `Segundo Cérebro no Obsidian`
+- `Sistemas de Workflow`
+- `Stable Diffusion`
+- `Stack Digital`
+- `Swipe de Títulos`
+- `Teste A-B em Marketing`
+- `Transformar Imaginação em Palavras`
+- `Uma lição de Vendas`
+- `UNet`, `VAE`
+- `Valor percebido x Complexidade de Entrega`, `Valor Percebido`
+- `Venda Consultiva Baseada em Contexto`
+- `Vendas - Categoria 1 - Artefato de Identificacão (4 Artefatos)`
+- `Vendas - Categoria 2 - Artefatos de Diferenciação (5 Artefatos)`
+- `Webhook`
+- `WVE - Workshop Vendas de Elite`
+
+### Livros Resumidos
+
+- `como-viver-24-horas` — Arnold Bennett
+- `mais-esperto-que-o-diabo` — Napoleon Hill
+- `me-poupe` — Nathalia Arcuri
+- `penso-e-acontece` — Bob Proctor
+- `poder-do-foco` — Louise Sallow
+- `procrastinacao` — Lilian Soares
+- `roube-como-artista` — Austin Kleon
+- `seja-foda` — Caio Carneiro
+- `superacao-pessoal` — Steve Allen
+
+### Livros Técnicos (LIVROS/)
+
+- `Influence-Cialdini` — Influência e Persuasão
+- `Psychology-of-Selling-Brian-Tracy` — Psicologia das Vendas
+- `The-Challenger-Sale-Dixon-Pond` — Challenger Sale
+- `The-Ultimate-Sales-Letter-Dan-Lok` — Carta de Vendas
+- `LIVROS/_index` — Índice completo dos livros
+
+---
+
+## spartano-vault/ — Vault Antigo (Backup)
+
+### PROJECTS/
+
+- `Caixa-Rapido.md`
+- `Cerebro-Spartano-Status.md`
+- `Fluxo-Atendimento-15-Dias.md`
+- `Prospeccao-Campanha.md`
+- `Agencia-Spartana/` — 5 arquivos
+- `Caixa-Rapido/WORKFLOWS/` — Workflows N8N completos
+- `finance-control/` — Projeto completo (backend Node.js + frontend)
+
+### wiki/ (spartano-vault)
+
+- `KNOWLEDGE/`, `LEARNING/`, `MAPS/`, `PERMANENT/`
+
+---
+
+## raw/Diário/ — Diários Recentes
+
+- `Diário/2026-04-22.md`
+- `Diário/2026-04-23.md`
+
+---
+
+## raw/.archive/diario-2025/ — Arquivo de Diários
+
+~60 diários de 2024-2025 (outubro a junho)
 
 ---
 
@@ -110,6 +291,9 @@ source_count: 0
 - [[wiki/concepts/product-market-fit]] — Product-Market Fit
 - [[wiki/concepts/proposta-unica-de-valor]] — Proposta Única de Valor (PUV)
 - [[wiki/concepts/prova-social]] — Prova Social
+- [[wiki/concepts/retencao-de-clientes]] — Retenção de Clientes
+- [[wiki/concepts/objetivo-SMART]] — Objetivo SMART (metas efetivas)
+- [[wiki/concepts/atendimento-claro]] — Atendimento Claro (comunicação direta)
 - [[wiki/concepts/funil-de-vendas]] — Funil de Vendas
 - [[wiki/concepts/precificacao-estrategica]] — Precificação Estratégica de Serviços
 - [[wiki/concepts/neuromarketing]] — Neuromarketing
@@ -147,7 +331,7 @@ source_count: 0
 
 ### Especialistas
 
-- [[wiki/entities/rafael-melgaco]] — DNA Cognitivo completo (5 camadas) — Vibe Coding, TomikOS, Programa Elixir
+- [[rafael-melgaco]] — DNA Cognitivo completo (5 camadas) — Vibe Coding, TomikOS, Programa Elixir
 
 ### Pessoas
 

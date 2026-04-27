@@ -58,3 +58,8 @@ Conceito Original:
 - [[BC - Aula 02 - Fundamentos de marketing]]
 - [[BC - Live 4. Jornada do Consumidor]]
 
+## 🌉 Conexões
+
+- [[cinco-as-marketing]] — Os 5 A's de Kotler são o framework central desta aula
+- [[marketing-4-0]] — Contexto estratégico do modelo 5 A's no marketing moderno
+- [[neuromarketing]] — Prova social e comportamento do consumidor na Arguição

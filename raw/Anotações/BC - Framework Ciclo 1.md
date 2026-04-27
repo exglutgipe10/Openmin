@@ -703,3 +703,10 @@ FASE 3: Execução Cíclica e Otimização (Contínuo)
 4. **[Se eu fosse forçado a abandonar minha ferramenta ou método principal, como eu resolveria este problema?]** → ilumina o "entrincheiramento cognitivo" e força a busca por soluções laterais.
     
 5. **[Qual é o experimento de menor custo e mais rápido que posso rodar para testar esta ideia?]** → ilumina o caminho da ação, alinhado com a Velocidade de Execução e o "teste e aprenda".
+
+## 🌉 Conexões
+
+- [[wiki/sources/Metodo-4-Etapas]]
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/automacoes]]

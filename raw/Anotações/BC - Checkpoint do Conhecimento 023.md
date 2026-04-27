@@ -47,4 +47,10 @@ Conceito Original:
 - [[BC - Aula 22 - Exploração]]
 - [[Transcrição - BC - Aula 22 - Exploração]]
 - [[Módulo - Geração de Resultados]]
----
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Exploração como primeira etapa do método
+- [[funil-de-vendas]] — Testar variações em cada etapa do funil
+- [[gestao-de-resultados]] — Velocidade de teste e primeira vitória
+

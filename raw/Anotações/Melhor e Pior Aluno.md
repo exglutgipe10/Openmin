@@ -4,6 +4,13 @@ tags:
 Atualizado: 2025-06-16T13:33
 Criado: 2025-04-10T02:56:34-03:00
 ---
+
+## Conexões
+
+- [[wiki/concepts/metodo-pomodoro]]
+- [[wiki/concepts/gestao-alta-performance]]
+- [[wiki/concepts/gestao-de-resultados]]
+
 ### 📌 **Principais Pontos Adicionados**
 
 1. **Estratégia do "Melhor Aluno" :**

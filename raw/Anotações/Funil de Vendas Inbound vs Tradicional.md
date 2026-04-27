@@ -32,3 +32,9 @@ Aqui está uma tabela comparativa para detalhar:
 *   O **Funil Inbound** foca em criar valor e atrair clientes interessados através de conteúdo relevante. Ele constrói um relacionamento antes da venda, resultando em leads geralmente mais qualificados e um processo de venda mais consultivo.
 
 Muitas empresas hoje utilizam uma **abordagem híbrida**, combinando táticas de ambos os funis para otimizar seus resultados.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-inbound-vs-tradicional]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/cinco-as-marketing]]

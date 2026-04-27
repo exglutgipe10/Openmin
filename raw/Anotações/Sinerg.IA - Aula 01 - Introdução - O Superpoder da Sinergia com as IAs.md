@@ -19,3 +19,7 @@ Principais pontos:
 5. O curso promete ensinar como explorar oportunidades para ganhar mais dinheiro e ser mais eficiente usando IA.
 
 A aula estabelece as bases para o resto do curso, destacando o potencial transformador da IA quando usada de forma sinérgica.
+
+## Conexões
+[[wiki/sources/cursos/sinerg-ia]]
+[[wiki/concepts/automacoes]]

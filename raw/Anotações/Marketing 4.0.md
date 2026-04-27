@@ -217,3 +217,9 @@ No Marketing 4.0, porém, a conectividade exige uma nova postura. As empresas pr
 Afinal, se a tecnologia e a sociedade evoluem, **o Marketing precisa evoluir junto**. É isso que Kotler nos ensina em seus livros.
 
 Mas a transformação digital não abrange apenas o Marketing. É uma mudança estrutural nas empresas, que coloca a tecnologia em um papel central para melhorar seu desempenho.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/cinco-as-marketing]]
+- [[wiki/concepts/automacoes]]

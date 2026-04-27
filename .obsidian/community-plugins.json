@@ -1,10 +1,11 @@
 [
   "dataview",
   "templater-obsidian",
-  "notebook-navigator",
   "copilot",
   "obsidian-excalidraw-plugin",
   "obsidian-kanban",
   "obsidian-git",
-  "obsidian-book-search-plugin"
+  "obsidian-book-search-plugin",
+  "obsidian-tasks-plugin",
+  "obsidian-icon-folder"
 ]

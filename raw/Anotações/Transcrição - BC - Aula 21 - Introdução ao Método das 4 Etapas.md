@@ -28,3 +28,6 @@ Na primeira etapa, vou te explicar o racional por trás dessa metodologia, a ló
 Na segunda parte deste mesmo módulo, você terá aulas práticas direto na tela do computador, onde vamos abrir o gerenciador de anúncios juntos, abrir o planejamento real de um cliente, onde veremos na prática, na tela, como executamos aquilo que você aprendeu conceitualmente nas primeiras aulas.
 
 Então, primeiro, você vai aprender os conceitos, os fundamentos, a parte conceitual da coisa, e depois, vai direto para a prática, para poder consolidar esse conhecimento e entender como ele é aplicado no mundo real, na atividade prática que executamos hoje.
+## ἰb Conexões
+- [[Metodo-4-Etapas]] — Introdução ao método
+- [[funil-de-vendas]] — Processo comercial

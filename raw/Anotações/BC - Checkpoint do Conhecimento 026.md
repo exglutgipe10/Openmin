@@ -55,3 +55,9 @@ Conceito Original:
 - [[BC - Aula 25 - Extração]]
 - [[Transcrição - BC - Aula 25 - Extração]]
 - [[Módulo - Geração de Resultados]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Extração como quarta e última etapa do método
+- [[retencao-de-clientes]] — Relacionamento pós-venda e experiência do cliente
+- [[gestao-de-resultados]] — LTV e métricas de recorrência

@@ -199,3 +199,9 @@ A comunicação magnética em 2025 exige síntese entre arte ancestral e neurote
 48. [https://pubmed.ncbi.nlm.nih.gov/32676019/](https://pubmed.ncbi.nlm.nih.gov/32676019/)
 49. [https://pmc.ncbi.nlm.nih.gov/articles/PMC3120118/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3120118/)
 50. [https://pubmed.ncbi.nlm.nih.gov/23831563/](https://pubmed.ncbi.nlm.nih.gov/23831563/)
+
+## 🌉 Conexões
+
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/segundo-cerebro]]

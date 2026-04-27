@@ -27,7 +27,11 @@ Criado: 2025-04-23T10:35:48-03:00
 - O conteúdo não vai ser só lido — vai ser **digerido, mastigado e transformado em conhecimento utilizável**.
 - Você vai sair não só sabendo _o quê_, mas _por que_ e _como_ aplicar.
 
-### 🔧 Ajuste fino da metodologia:
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]]
+- [[wiki/concepts/gestao-de-resultados]]
 
 - **Notas separadas só quando fizer sentido**: Um conceito novo, uma metáfora rica, algo que precise ser expandido com mais profundidade — ou quando você me sinalizar que quer entender melhor algo. 
 

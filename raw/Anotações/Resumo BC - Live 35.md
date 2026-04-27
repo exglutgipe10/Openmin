@@ -130,3 +130,9 @@ Pense no seu serviço como construir uma ponte de confiança entre o ponto A (on
 [[BC - Checkpoint do Conhecimento 031]]
 [[BC - Live 35. Atendimento de cliente de 3k Mensais]]
 [[BC - Ciclo 2]]
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Evidência diária de progresso e cozinha aberta
+- [[gestao-de-resultados]] — As 3 perguntas e reflexão diária
+- [[retencao-de-clientes]] — Ansiedade da intangibilidade e retenção via comunicação

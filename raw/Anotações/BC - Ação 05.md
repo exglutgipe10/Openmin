@@ -115,3 +115,9 @@ Criado: 2024-03-24T10:07:09-03:00
 - **Consideração**: Taxa de preenchimento de formulários, número de interações no WhatsApp ou chat online, tempo gasto no site.
 - **Ação**: Número de reservas feitas, pedidos realizados online, conversões de promoções.
 - **Apologia**: Número de reviews positivos, menções em redes sociais, taxa de retorno de clientes e compartilhamentos online.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/sources/Metodo-4-Etapas]]
+- [[wiki/concepts/funil-inbound-vs-tradicional]]

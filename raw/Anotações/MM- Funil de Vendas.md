@@ -8,6 +8,13 @@ Criado: 2025-08-11
 Atualizado: 2025-08-11T07:17
 ---
 
+## Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/cinco-as-marketing]]
+
 ---
  Marcio Marçal explicou que o funil de vendas, em um contexto mais avançado, é dividido em três nomes: bofu, mofu e tofu. Ele ressaltou que vender não é convencer, mas guiar alguém por um caminho emocional, e que esse processo, chamado funil de vendas, possui camadas que correspondem a diferentes estágios de consciência do cliente. Por fim, Marcio Marçal detalhou que no topo do funil estão as pessoas que não sabem que têm um problema, enquanto no meio do funil estão as que começam a sentir um incômodo e a procurar por soluções, mesmo sem saber que existe uma solução específica.
 

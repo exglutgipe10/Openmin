@@ -63,3 +63,9 @@ Isso acaba criando um processo exclusivo, que constrói um muro em relação aos
 - [[BC - Aula 20 - Criando um muro para os seus concorrentes]]
 - [[Transcrição - BC - Aula 20 - Criando um muro para os seus concorrentes]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[proposta-unica-de-valor]] — Elementos intransferíveis na entrega
+- [[marketing-4-0]] — Posicionamento competitivo e diferenciação
+- [[product-market-fit]] — Autoridade demonstrada pelo resultado dos clientes

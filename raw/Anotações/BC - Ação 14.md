@@ -16,4 +16,10 @@ Atualizado: 2025-06-16T13:17
 
 É basicamente isso. Agora tu já estás em um nível completamente diferente. Afirmo com total convicção que, se tu seguiste rigorosamente, disciplinadamente, todo o guia dos primeiros 14 dias, tu já és um profissional totalmente fora da curva, capaz de entregar resultados de verdade, gerenciar um projeto complexo, reter teu cliente por anos e conduzir tudo isso com clareza e confiança. E é justamente por isso que só agora tu estás realmente apto para vender isso com a confiança necessária para fechar um projeto de alto valor.
 
+## 🌉 Conexões
+
+- [[wiki/sources/Caixa-Rapido]]
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/skills-spartanas-analise]]
+
 ---

@@ -71,5 +71,11 @@ Criado: 2024-03-19T20:12:35-03:00
     - Monitorar a taxa de retenção de alunos ao longo dos meses e quantos alunos participam do programa de recompensas. Analisar as respostas das pesquisas para entender a satisfação e áreas de melhoria.
     - **Controle de recomendações**: Utilizar um software de CRM para rastrear recomendações e conversões.
 
+## 🌉 Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/sources/Metodo-4-Etapas]]
+- [[wiki/concepts/crm]]
+
 
 

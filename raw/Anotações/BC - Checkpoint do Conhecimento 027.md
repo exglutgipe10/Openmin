@@ -55,3 +55,9 @@ Conceito Original:
 - [[Resumo BC - Live 28]]
 - [[BC - Live 28. Repertório - o que separa o bom do excepcional]]
 - [[Módulo - Lives Semanais]]
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Comunicação consultiva e repertório na venda
+- [[prospeccao-b2b-metodologia]] — Fechar contratos com clientes exigentes
+- [[gestao-de-resultados]] — Repertório como diferencial competitivo

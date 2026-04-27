@@ -53,3 +53,9 @@ Conceito Original:
 - [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
 - [[Transcrição - BC - Aula 06 - O método de 4 etapas para vender através da internet]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Framework das 4 etapas (exploração, lapidação, escala, extração)
+- [[funil-de-vendas]] — Otimização em cada etapa do funil
+- [[gestao-de-resultados]] — Previsibilidade e ciclos de crescimento

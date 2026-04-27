@@ -8,6 +8,12 @@ Criado: 2025-05-20
 Atualizado: 2025-05-20T17:38
 ---
 
+## Conexões
+
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/gestao-de-resultados]]
+
 ---
 ## 🤔 O que é?
 

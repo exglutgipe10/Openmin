@@ -69,3 +69,6 @@ Essa é a importância de seguir o princípio da velocidade de execução. Ele t
 Compartilhe esse princípio com o cliente, explique que faz parte da sua filosofia de trabalho e é um diferencial. Espero que tenha entendido bem esse princípio. Para mim, é um dos mais importantes. Ele está presente em todas as áreas da nossa execução.
 
 Resumo: **Priorize sempre a velocidade de execução. Ela sempre vencerá qualquer genialidade ou ideia mirabolante que alguém possa criar em 15-20 dias. Velocidade de execução é o que vence o jogo.**
+## ἰb Conexões
+- [[gestao-de-resultados]] — Velocidade de execução
+- [[Metodo-4-Etapas]] — Princípio da velocidade

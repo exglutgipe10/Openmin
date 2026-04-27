@@ -54,3 +54,6 @@ O **indicador de sucesso** na etapa de Escala é conseguir aumentar o investimen
 É importante lembrar que, mesmo na Escala, continuamos monitorando. Pode ser que, ao escalar, o anúncio comece a "saturar" (as pessoas já viram muitas vezes) e o resultado comece a cair. É por isso que a etapa de Exploração nunca para completamente. Enquanto estamos escalando o anúncio B3, podemos estar paralelamente explorando novos anúncios (D, E, F) para ter sempre "cartas na manga".
 
 A etapa de Escala é crucial porque é onde o cliente realmente vê o volume de resultados entrando e o impacto financeiro do seu trabalho de forma mais expressiva. É o momento de consolidar a confiança e mostrar que a metodologia funciona para trazer crescimento real.
+## ἰb Conexões
+- [[Metodo-4-Etapas]] — Etapa de Escala
+- [[gestao-de-resultados]] — Crescimento escalável

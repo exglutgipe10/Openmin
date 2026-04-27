@@ -77,3 +77,9 @@ Imagine que sua vida é um videogame e você tem um número limitado de moedas d
 ## 🔄 REEXPLICAÇÃO ALTERNATIVA
 
 Pense no seu tempo como um jardim. Se você não fizer nada, as ervas daninhas da distração e da procrastinação tomarão conta de tudo. "Estar ocupado" é correr pelo jardim apagando pequenos incêndios. Gerenciar o tempo com intenção é decidir de antemão: "Neste canteiro, vou plantar tomates. Naquele, alfaces. E vou arrancar todas as ervas daninhas ao redor". O método de documentar o tempo é o primeiro passo: fazer um mapa de onde as ervas daninhas mais crescem para saber onde concentrar seu esforço.
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Disciplina e gestão do tempo
+- [[segundo-cerebro]] — Google Agenda como ferramenta de documentação
+- [[atendimento-claro]] — Rotinas estruturadas e foco no cliente

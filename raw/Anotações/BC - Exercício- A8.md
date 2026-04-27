@@ -131,3 +131,10 @@ Lembre-se, o objetivo é ir além de "um bom corte de cabelo" e construir uma ex
 **Conclusão para "Barbearia Winchester":**
 
 Ao trabalhar cada um desses 8 pilares, "Barbearia Winchester" deixa de ser apenas mais uma barbearia para se tornar um destino, uma experiência de alto valor. A chave é a integração desses elementos. Uma promessa única só se sustenta com prova inquestionável e uma entrega consistente. Boas margens permitem reinvestir na experiência e em produtos auxiliares, que por sua vez aumentam a recorrência e o LTV. E tudo isso, quando feito de forma coesa e com foco no cliente, constrói um "muro" que dificulta a vida da concorrência, tornando a oferta da "Barbearia Winchester" verdadeiramente irresistível.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/marketing-4-0]]

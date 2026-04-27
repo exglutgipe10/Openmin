@@ -55,3 +55,9 @@ Conceito Original:
 - [[BC - Aula 27 - A importância do Atendimento]]
 - [[Transcrição - BC - Aula 27 - A Importância do Atendimento]]
 - [[Módulo - Fluxo de Atendimento]]
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Atendimento proativo vs reativo
+- [[retencao-de-clientes]] — Reduzir ansiedade e insegurança do cliente
+- [[gestao-de-resultados]] — Visibilidade estratégica do progresso

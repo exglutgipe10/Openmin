@@ -2,11 +2,18 @@
 tags:
   - Growth-Advisor
 Curso: Manual do Marketing
-Módulo: 
+Módulo:
 Categoria: Livro
 Criado: 2025-08-15
 Atualizado: 2025-08-18T07:50
 ---
+
+## Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/product-market-fit]]
 
 ---
 Marcio Marçal iniciou a aula falando sobre a experiência de ter escrito o livro e de como ele impacta as pessoas, proporcionando uma mistura de sentimentos e mostrando que o livro vai além do marketing, sendo um veículo para uma vida melhor. Ele mencionou que o livro aborda diversos aspectos da vida, não se limitando apenas a campanhas de marketing, e que ele é considerado o "growth marketing" em si, não apenas bom nele, pois o livro ensina a arte do crescimento através do marketing. Marcio Marçal também compartilhou que sua mãe, Ita Marçal, escreveu o início do capítulo sobre Growth Marketing, e que o período em que estiveram juntos corrigindo o livro foi o mais longo que passaram juntos na vida, o que os aproximou e fez com que ela compreendesse seu trabalho e até aprendesse a vender.

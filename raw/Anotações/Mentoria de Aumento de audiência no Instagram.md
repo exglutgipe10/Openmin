@@ -9,6 +9,12 @@ Atualizado: 2025-04-29T12:13
 Criado: 2024-10-02T19:48:37-03:00
 ---
 
+## Conexões
+
+- [[wiki/concepts/marketing-4-0]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/retencao-de-clientes]]
+
 ## AULA 01: MO - COMO CRIAR AUDIÊNCIA PARA FATURAR R$10.000 POR MÊS NO INSTAGRAM NO ORGÂNICO (EM 2024)
 
 [Vídeo ](https://www.youtube.com/watch?v=OOEDYjGMESo&list=PLuvJX_w50GYf8YMxsUi9sBLkwtzZwhPSI)

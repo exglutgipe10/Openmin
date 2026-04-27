@@ -3,24 +3,31 @@ tags:
   - livro
 title: Scrum
 author:
-  "{ author }": 
+  "{ author }":
 total:
-  "{ totalPage }": 
+  "{ totalPage }":
 category:
-  "{ category }": 
+  "{ category }":
 publish:
-  "{ publishDate }": 
+  "{ publishDate }":
 status: unread
 created:
-  "{ DATE:YYYY-MM-DD HH:mm:ss }": 
+  "{ DATE:YYYY-MM-DD HH:mm:ss }":
 updated:
-  "{ DATE:YYYY-MM-DD HH:mm:ss }": 
+  "{ DATE:YYYY-MM-DD HH:mm:ss }":
 cover:
-  "{ coverUrl }": 
+  "{ coverUrl }":
 rating: 0
 Atualizado: 2025-05-17T16:23
 Criado: 2024-09-22T02:02:51-03:00
 ---
+
+## Conexões
+
+- [[wiki/concepts/scrum]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/automacoes]]
+
 ![cover|150]({{cover}})
 
 

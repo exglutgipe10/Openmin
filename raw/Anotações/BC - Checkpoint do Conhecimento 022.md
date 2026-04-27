@@ -67,3 +67,9 @@ Atualizado: 2025-06-16T13:21
 - [[BC - Live 55. ETAPAS de um contrato de R$ 3.000 da PROSPECÇÃO a GESTÃO]]
 - [[Resumo BC - Live 55]]
 - [[Módulo - Lives Semanais]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Exploração, lapidação, escala: sequência estratégica
+- [[prospeccao-b2b-metodologia]] — Escolha do cliente e qualificação BANT
+- [[gestao-de-resultados]] — Integração e planejamento estratégico

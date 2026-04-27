@@ -8,6 +8,13 @@ Criado: 2025-08-29
 Atualizado: 2025-08-29T07:25
 ---
 
+## Conexões
+
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/atendimento-claro]]
+
 ---
 
 Marcio Marçal explicou que o capítulo atual, "Conteúdo de Qualificação", agora abordará os canais de distribuição, focando em onde e o que dizer em cada um, com exemplos práticos baseados em vendas. Ele enfatizou que a qualificação pré-compra facilita a venda, pois o cliente se apaixona antes. Marcio Marçal também introduziu o conceito de que o conteúdo de qualificação é estrategicamente plantado, não jogado ao vento, funcionando como pontos de conversão, onde cada peça é uma "bomba emocional silenciosa", e detalhou que o feed serve para reforço simbólico, onde a narrativa é fortalecida e a identidade é injetada através de histórias pessoais que camuflam a própria existência do produtor de conteúdo.

@@ -45,3 +45,7 @@ Responder mensagem do cliente, ser reativo, é um péssimo sinal do desempenho d
 A questão dos obstáculos serve para sinalizar para o cliente caso seja um obstáculo que está na mão dele (ou na tua mão, ou na mão de terceiros). Por exemplo: "Não estou conseguindo acesso à BM do meu cliente porque o gestor de tráfego antigo não está passando". É importante fazer esse processo de atendimento diário para ter clareza sobre esses obstáculos e para que o cliente também tenha, caso o obstáculo seja dele. Se for um obstáculo na tua mão, é importante que faças essa reflexão diária para resolvê-lo o mais rápido possível. Se for de um terceiro, traga isso para a conversa com o cliente, para garantir que todos os envolvidos estejam cientes e trabalhem para a solução.
 
 Este *framework* foi validado por nós aqui dentro, mas é uma coisa criada lá pelos caras que desenvolveram o Manifesto Ágil, pelo Jeff Sutherland (criador do Scrum). É um *framework* já muito utilizado por muitas equipes. Não é uma teoria aleatória; está pautado em teoria feita por pessoas que passaram por desafios muito maiores que os nossos e, ao mesmo tempo, é algo que testamos e validamos todos os dias aqui. Ele vai sanar todos os problemas com relação a atendimento e clareza das atividades que você tem que executar diariamente.
+## ἰb Conexões
+- [[gestao-de-resultados]] — Framework das 3 perguntas
+- [[atendimento-claro]] — Reflexão diária
+- [[Metodo-4-Etapas]] — Gestão ágil

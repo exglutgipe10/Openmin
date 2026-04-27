@@ -16,3 +16,11 @@ Criado: 2025-04-14T11:49:33-03:00
 	* Quanto menor o numero, mais a IA vai seguir o prompt a risca. 
 * Ele precisa ficar no 1.00, Assim ele ignora o prompt negativo que o Flux não precisa usar.
 * No [[Stable Diffusion]] ele Já está integrado no Ksampler na opção "CFG"
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]]

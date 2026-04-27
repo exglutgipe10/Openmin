@@ -92,3 +92,9 @@ Embora tudo que te falei seja transformador, não adianta tentar aplicar sem sab
 
 Se você gostou desta live, deixe um comentário, compartilhe. Entre no nosso grupo de lives de conteúdo. Responda às provas dos estudos de caso para concorrer aos sorteios.
 A gente se vê na próxima live!
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Disciplina e produtividade na gestão de projetos
+- [[atendimento-claro]] — Rotinas estruturadas e foco no cliente
+- [[segundo-cerebro]] — Google Agenda como ferramenta de documentação

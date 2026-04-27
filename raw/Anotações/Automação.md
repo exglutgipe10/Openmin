@@ -35,3 +35,8 @@ Imagine um **sistema de irrigação automática** no jardim:
 ## 🧩 Palavras-chave internas
 `workflow`, `gatilho`, `n8n`, `nó`, `repetição`, `eficiência`, `processo automatizado`
 
+## 🌉 Conexões
+
+- [[wiki/concepts/automacoes]] — Conceito de Automações
+- [[wiki/sources/projetos/Caixa-Rapido]] — Workflows de automação (N8N)
+

@@ -42,3 +42,7 @@ Esse consumidor já descobriu a existência daquele produto, sentiu-se atraído 
 Então, nosso objetivo máximo – tanto com o nosso trabalho, quanto com o trabalho dos nossos clientes, e com a venda dos serviços e produtos dos nossos clientes – tem que ser trazer todos os consumidores para essa etapa. Fazer com que eles percorram esse fluxo de informações, esse fluxo de etapas, até se tornarem defensores da marca, advogados dessa empresa, pessoas que vão falar bem do produto dela para outras pessoas.
 
 Resumindo para você a nossa primeira aula do Módulo de Fundamentos: a ideia é que você entenda a jornada do consumidor, todo o processo pelo qual ele pode passar e os níveis de relacionamento que podemos levá-lo a ter com aquela marca. Desde o momento em que ele não conhece essa marca ainda, não sabe do que se trata, até o momento em que ele já comprou esse produto e se tornou um defensor, um advogado dessa marca, uma fonte de aquisição de clientes para a empresa que você está atendendo – ou até mesmo para você, quando presta um bom serviço e seu cliente se torna um ativista da sua marca, um defensor, um indicador ativo do seu trabalho.
+## ἰb Conexões
+- [[marketing-4-0]] — Fundamentos de marketing e gestão
+- [[gestao-de-resultados]] — Visão estratégica de negócios
+- [[proposta-unica-de-valor]] — Diferenciação como profissional

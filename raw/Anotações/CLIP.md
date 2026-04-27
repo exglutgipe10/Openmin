@@ -44,3 +44,9 @@ Depois, o Stable Diffusion usa essa "tradução" para criar uma imagem **que com
 ### ✨ Resumo curto pra você anotar:
 
 > **CLIP** é o componente que **conecta texto e imagem**. Ele traduz o texto que você escreve para que a IA consiga criar a imagem certa com base nisso.
+
+## 🌉 Conexões
+
+- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]]
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/automacoes]]

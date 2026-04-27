@@ -66,3 +66,9 @@ Conceito Original:
 - [[Transcrição - BC - Aula 14 - Total Addressable Market (TAM)]]
 - [[BC - Aula 14 - Total Addressable Market (TAM)]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[product-market-fit]] — TAM alinhado à acessibilidade do público
+- [[prospeccao-b2b-metodologia]] — Nichar para depois expandir
+- [[marketing-4-0]] — Análise de mercado e acessibilidade

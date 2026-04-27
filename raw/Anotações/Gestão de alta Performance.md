@@ -8,6 +8,12 @@ Criado: 2024-03-24T10:17:13-03:00
 ---
 ![](https://t8426834.p.clickup-attachments.com/t8426834/25edbc85-1689-4656-a85b-d79bf7dfa067/71KnkSHhpgL.jpg)
 
+## Conexões
+
+- [[wiki/concepts/gestao-alta-performance]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/retencao-de-clientes]]
+
 
 
 # Gestão de Alta Performance: Principais conceitos do livro para usar no seu negócio

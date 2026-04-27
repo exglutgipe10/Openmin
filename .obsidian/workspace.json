@@ -11,14 +11,10 @@
             "id": "efbee4f3d3d4edb7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "wiki/sources/blackbook/BlackCamp-Mes2-Acoes35-60.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "BlackCamp-Mes2-Acoes35-60"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ]
@@ -72,16 +68,6 @@
               "state": {},
               "icon": "lucide-bookmark",
               "title": "Marcadores"
-            }
-          },
-          {
-            "id": "76f10f0df9272bac",
-            "type": "leaf",
-            "state": {
-              "type": "notebook-navigator",
-              "state": {},
-              "icon": "notebook-navigator",
-              "title": "Notebook Navigator"
             }
           }
         ]
@@ -164,7 +150,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/sources/blackbook/BlackCamp-Mes2-Acoes35-60.md",
+                "file": "wiki/sources/blackbook/BlackBook-Oferta-100M.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -192,7 +178,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de BlackCamp-Mes2-Acoes35-60"
+              "title": "Gráfico de BlackBook-Oferta-100M"
             }
           },
           {
@@ -225,7 +211,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 690.5
+    "width": 690.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -237,7 +224,6 @@
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
       "templater-obsidian:Templater": false,
-      "notebook-navigator:Notebook Navigator": false,
       "copilot:Open Copilot Chat": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-kanban:Criar um novo quadro": false,
@@ -247,42 +233,42 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
-    "wiki/sources/livros/penso-e-acontece.md.tmp.45464.1776954920898",
-    "wiki/entities/pessoas/kelvin-clone/01-PERSONA.md.tmp.45464.1776954901577",
-    "wiki/questions/dores-nicho-oticas.md.tmp.45464.1776954805060",
-    "raw/Diário/2026-04-23.md",
-    "wiki/concepts/Guia completo de Markdown no Obsidian.md",
-    "wiki/concepts/A Revolução do Seu Segundo Cérebro.md",
-    "wiki/concepts/Guia Completo para começar no Obsidian.md",
-    "wiki/concepts/O que é o Segundo Cérebro.md",
-    "wiki/concepts/O que é o Obsidian.md",
-    "wiki/concepts/Dominando as Tags.md",
-    "wiki/concepts/Guia completo da interface do Obsidian.md",
-    "raw/Recursos/Links-Referencia.md",
-    "docker-compose.yml",
-    "raw/Recursos/Modelos/Nota.md",
-    "raw/Recursos/Modelos/Nota Diária.md",
-    "raw/Recursos/Modelos/Nota Diária (funcionando).md",
-    "raw/Recursos/Modelos/Livro.md",
-    "raw/Recursos/Modelos/Estudo Richard Feynman.md",
-    "raw/Recursos/Modelos/Checkpoint.md",
-    "raw/Recursos/Modelos/Autor.md",
-    "raw/Anotações/Napoleon Hill.md",
-    "raw/Recursos/Livros/Mais Esperto Que O Diabo.md",
+    "raw/Youtube/Vou gerar R$33 milhões pelo Instagram seguindo esses 6 passos.md",
+    "wiki/sources/Agencia-Spartana-Compilacao.md",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/02-Analise-Dores.md",
+    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/01-Pesquisa-Inteligente.md",
+    "wiki/sources/projetos/Easiest-Way-to-Make-Money-with-AI-Iman-Gadzhi.md",
+    "wiki/sources/projetos/How-to-Make-Money-with-AI-Ayush-Singh.md",
+    "wiki/sources/wve/Bootcamp-WVE1/WVE2-Transcricao-parcial.md",
+    "wiki/sources/wve/Bootcamp-WVE1/WVE2-Transcricao-Completa.md",
+    "wiki/sources/wve/Bootcamp-WVE1/WVE1-Transcricao-Parte1-4.md",
+    "wiki/sources/wve/Bootcamp-WVE1/WVE1-Transcricao-Completa.md",
+    "wiki/Cerebro-Spartano-Status.md",
+    "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
+    "wiki/sources/blackbook/BlackBook-Oferta-100M.md",
+    "wiki/sources/blackbook/BlackCamp-Mes1-Acoes1-34.md",
+    "wiki/sources/blackbook/BlackCamp-Mes2-Acoes35-60.md",
+    "wiki/sources/blackbook/L3 Ação 16 a 24 do BlackBook.pdf",
+    "wiki/sources/blackbook/L4 Ação 25 a 34 do BlackBook.pdf",
+    "wiki/sources/blackbook/pdfcoffee.com_oferta-de-100m-3-pdf-free.pdf",
+    "wiki/sources/blackbook/bb-8.md",
+    "wiki/sources/blackbook/bb-3.md",
+    "wiki/sources/blackbook/bb-2.md",
+    "wiki/sources/blackbook/bb-1.md",
+    "wiki/sources/blackbook/Ação 1 a 7 do BlackBook.pdf",
+    "wiki/sources/blackbook/06 - Ações 44 a 52 do BlackBook.pdf",
+    "wiki/sources/blackbook/05 - Ações 35 a 44 do BlackBook.pdf",
+    "wiki/sources/blackbook/02 - Ação 8 a 15 do BlackBook.pdf",
+    "wiki/sources/blackbook/1_5181539002200622637.pdf",
+    "raw/Anotações/Sem título.md",
+    "raw/Recursos/Livros/Marketing 4.0.md",
+    "wiki/concepts/Colorimetria.md",
     "Biblioteca/+ Lista Livros.md",
-    "raw/Recursos/Livros/A mágica de pensar grande.md",
-    "raw/1. Projetos/Agência Spartana/OFFER-OTICAS.md",
-    "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS-V2.md",
-    "raw/1. Projetos/Agência Spartana/PORTFOLIO-SERVICOS-OTICAS.md",
-    "raw/1. Projetos/IA/Automações/CitizenBot.md",
-    "raw/1. Projetos/Agência Spartana",
-    "wiki/sources/projetos/Agencia-Spartana/Ofertas-Servicos.md",
-    "wiki/index.md.tmp.43204.1776941363539",
-    "wiki/sources/Mercado-Optico-Analise.md.tmp.43204.1776941345235",
-    "Diário",
-    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/04-Follow-Up.json",
-    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/03-Mensagem-Envio.json",
-    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/01-Pesquisa-Inteligente.json",
+    "raw/Anotações/Philip Kotler, Hermawan Kartajaya, Iwan Setiawan.md",
+    "wiki/concepts/marketing-4-0.md",
+    "wiki/sources/livros/LIVROS/Influence-Cialdini.md",
+    "raw/Anotações/sedZ0p0mA",
+    "raw/Recursos/Aprendizados",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",

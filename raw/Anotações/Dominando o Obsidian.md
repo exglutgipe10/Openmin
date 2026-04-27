@@ -13,6 +13,19 @@ Atualizado: 2025-05-28T08:32
 
 - Este é o primeiro vídeo do curso "Dominando Obsidian", ministrado por Adriano de Marque.
 - O objetivo do curso é ensinar como usar a ferramenta Obsidian para criar um "segundo cérebro" e potencializar seu aprendizado e produtividade.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]] — Conceito de Segundo Cérebro (Tiago Forte)
+- [[wiki/concepts/Guia completo da interface do Obsidian]] — Guia da interface do Obsidian
+- [[wiki/concepts/Dominando as Tags]] — Sistema de tags no Obsidian
+- [[wiki/concepts/Guia completo de Markdown no Obsidian]] — Markdown no Obsidian
+- [[wiki/concepts/Guia Completo para começar no Obsidian]] — Guia para iniciantes
+
+- [[wiki/concepts/segundo-cerebro]] — Conceito de Segundo Cérebro (Tiago Forte)
+- [[wiki/concepts/Guia completo da interface do Obsidian]] — Guia da interface do Obsidian
+- [[wiki/concepts/Dominando as Tags]] — Sistema de tags no Obsidian
+- [[wiki/concepts/Guia completo de Markdown no Obsidian]] — Markdown no Obsidian
 - O curso tem uma estrutura bem definida, com aulas curtas e objetivas, combinando teoria e prática.
 - Ao final do curso, o aluno terá uma experiência de aprendizado rápida e acelerada, algo que talvez não conseguisse naturalmente.
 

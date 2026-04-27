@@ -32,3 +32,9 @@ O seu próximo passo é descobrir essas respostas, no módulo em que a nossa **c
 - **[evento]** Participe de um dos Encontros Semanais na Comunidade do Discord.
 - _Os Encontros Semanais são todas as segundas e quartas-feiras, às 19h, e você pode acessá-los nesse link:_ [https://discord.com/channels/1144288118216868000/1263933472737591297](https://discord.com/channels/1144288118216868000/1263933472737591297)
 - _Nota: não negligencie os encontros semanais - é comum que alunos avançados, mentores e especialistas se unam nos encontros para compartilharem suas melhores estratégias que estão utilizando com seus clientes para gerar resultados._
+
+## 🌉 Conexões
+
+- [[wiki/sources/Caixa-Rapido]]
+- [[wiki/concepts/paperclip-org-spartana]]
+- [[wiki/concepts/skills-spartanas-analise]]

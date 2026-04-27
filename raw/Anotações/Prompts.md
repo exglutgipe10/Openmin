@@ -15,3 +15,6 @@ Video do Roboneo/meta IA
 A ação da modelo: [virando-se lentamente / arrumando o cabelo / sorrindo suavemente / respirando fundo / olhando para os lados / dando um pequeno passo à frente].
 
 Mantenha exatamente todas as características da modelo e de suas roupas, sem alterações de aparência, estilo ou detalhes visuais.
+
+## Conexões
+[[wiki/concepts/automacoes]]

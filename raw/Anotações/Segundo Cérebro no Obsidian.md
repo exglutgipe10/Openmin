@@ -22,3 +22,6 @@ Atualizado: 2025-05-28T08:39
 
 - Na próxima aula, o instrutor irá mostrar como fazer a instalação correta do Obsidian, evitando os problemas comuns que as pessoas enfrentam.
 - Ele também irá aprofundar a explicação sobre como usar essa ferramenta para construir seu próprio "segundo cérebro" de forma eficiente.
+
+## Conexões
+[[wiki/concepts/segundo-cerebro]]

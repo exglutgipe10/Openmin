@@ -7,6 +7,13 @@ Curso: Bootcamp - Growth Advisor
 Criado: 2024-09-24T16:31:24-03:00
 Atualizado: 2025-05-14T15:43
 ---
+
+## Conexões
+
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/product-market-fit]]
+
 ## O que é ser um Growth Advisor (de verdade)?
 
 ### 🧩 Conceito-Chave: O que é um Growth Advisor?

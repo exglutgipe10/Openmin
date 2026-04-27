@@ -427,3 +427,10 @@ Empresas excelentes e duradouras preservam valores centrais e objetivos fundamen
 Tamanho Irrelevante
 
 A excelência não depende do tamanho da empresa.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/proposta-unica-de-valor]]

@@ -102,3 +102,9 @@ A formação em si dura 45 dias para cumprir os quatro ciclos e te tornar um pro
 [Explicação final do gráfico do plano de 45 dias da formação, enfatizando o aprendizado imersivo inicial antes da prospecção, e a importância do conteúdo vivo (lives, estudos de caso atualizados) para o desenvolvimento contínuo do repertório.]
 
 Pessoal, é basicamente isso. Se tiverem qualquer dúvida, mandem mensagem no nosso WhatsApp. Vejam a página, o vídeo. Contem conosco para o que precisarem. Este é o maior de todos os mercados; não tem razão para não conseguirmos prosperar aqui. Basta que você realmente queira e execute o que tem que ser executado.
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Equação do Projeto de Alto Valor (CI + VA + AC + RI)
+- [[retencao-de-clientes]] — Evidência diária de progresso e transparência
+- [[gestao-de-resultados]] — As 3 perguntas do atendimento diário

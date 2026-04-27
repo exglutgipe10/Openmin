@@ -61,3 +61,7 @@ E aqui chega num ponto fundamental do nosso trabalho, um dos grandes agregadores
 Isso é um grande agregador de valor no nosso trabalho, um grande ponto de influência nos resultados financeiros desse projeto. É uma das coisas que mais vai impactar nos resultados do projeto. Então, isso vai te trazer uma série de vantagens: vai te fazer conseguir fechar valores mais altos de contrato, vai melhorar os resultados do seu projeto (o que, consequentemente, vai fazer com que esse cliente permaneça contigo durante mais tempo, porque ele vai estar vendendo mais) e vai garantir que você esteja realmente envolvido em todas as etapas. Você não será, por exemplo, o profissional que está gerando muito *lead* para esse cliente, mas no fim das contas o time comercial dele não tem capacidade de vender, não está vendendo para essas pessoas, e a culpa do resultado final vai cair sobre você.
 
 Então, se envolvendo em todas as etapas, você tem muito mais chance de garantir o resultado do projeto, de realmente se certificar do sucesso desse projeto. Você consegue influenciar, impactar muito mais nos resultados financeiros desse cliente e, consequentemente, consegue vender o seu serviço por um valor muito mais elevado. Você consegue ter um serviço muito mais valorizado, muito mais difícil de substituir, muito mais procurado e muito mais escasso no mercado.---
+## ἰb Conexões
+- [[funil-de-vendas]] — Funil como guia do trabalho
+- [[cinco-as-marketing]] — 5 As de Kotler
+- [[gestao-de-resultados]] — Etapas do processo de vendas

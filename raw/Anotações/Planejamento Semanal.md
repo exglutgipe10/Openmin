@@ -32,3 +32,10 @@ due tomorrow
 not done
 due happens this week
 ```
+
+---
+
+## 🌉 Conexões
+
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/squad-spartana]]

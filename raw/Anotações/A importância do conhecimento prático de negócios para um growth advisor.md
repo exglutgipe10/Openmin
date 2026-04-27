@@ -52,3 +52,10 @@ Veja por que esse conhecimento é crucial e como ele influencia a capacidade de 
       
 
 Em suma, o conhecimento prático de negócios permite que o growth advisor transcenda a simples execução de tarefas de marketing. Ele se torna capaz de diagnosticar problemas de forma mais completa, desenhar estratégias verdadeiramente eficazes, comunicar-se de forma mais convincente com o cliente e, o mais importante, **alinhar cada ação de marketing com os objetivos financeiros e de crescimento da empresa**, gerando resultados que vão muito além de métricas superficiais e impactam diretamente o faturamento e a lucratividade do cliente.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/growth-advisor]]
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/crm]]
+- [[wiki/concepts/gestao-de-resultados]]

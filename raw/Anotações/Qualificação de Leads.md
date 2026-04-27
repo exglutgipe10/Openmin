@@ -8,6 +8,14 @@ atualizado: 2025-04-29T14:22:32-03:00
 Atualizado: 2025-04-29T14:22
 Criado: 2025-04-26T00:25:45-03:00
 ---
+
+## Conexões
+
+- [[wiki/concepts/prospeccao-b2b-metodologia]]
+- [[wiki/concepts/funil-de-vendas]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/precificacao-estrategica]]
+
 ## Definição é:
 
 **Qualificação de Leads** é o processo de determinar se um lead (um contato inicial, alguém que demonstrou algum interesse) tem **potencial real para se tornar um cliente pagante**.

@@ -75,3 +75,8 @@ A **Proposta Única de Valor (PUV)** é uma estratégia de marketing que express
 - [Agendor: O que é proposta única de valor?](https://www.agendor.com.br/blog/proposta-unica-de-valor/)
 - [Rock Content: Como criar uma proposta de valor poderosa](https://rockcontent.com/br/blog/proposta-de-valor/)
 - [HeroSpark: Como criar uma proposta de valor única](https://herospark.com/blog/proposta-de-valor-unica/)
+
+## Conexões
+[[wiki/concepts/proposta-unica-de-valor]]
+[[wiki/concepts/icp-cliente-ideal]]
+[[wiki/concepts/marketing-4-0]]

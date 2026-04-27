@@ -33,3 +33,6 @@ Este módulo vai matar esses dois desafios:
 2.  E este módulo também vai te garantir um cenário em que, diariamente, você saberá exatamente o que tem que executar naquele dia, o que precisa fazer para garantir o sucesso daquele projeto.
 
 Te vejo nas próximas aulas.
+## ἰb Conexões
+- [[atendimento-claro]] — Fluxo de atendimento
+- [[gestao-de-resultados]] — Gestão de projetos

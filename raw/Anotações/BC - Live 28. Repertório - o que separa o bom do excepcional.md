@@ -101,3 +101,9 @@ Se estás começando do zero, prospectar antes de aprender os fundamentos é des
 [Informações finais sobre a formação e a mentoria em grupo]
 
 Fechou? Até mais, pessoal. Obrigado por terem ficado até aqui. Até a próxima quarta-feira.
+
+## 🌉 Conexões
+
+- [[atendimento-claro]] — Repertório na comunicação consultiva
+- [[gestao-de-resultados]] — Diferença entre gestor bom e excepcional
+- [[prospeccao-b2b-metodologia]] — Fechar com clientes que já reuniram com outras empresas

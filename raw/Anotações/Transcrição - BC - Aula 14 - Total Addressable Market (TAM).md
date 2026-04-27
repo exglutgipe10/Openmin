@@ -67,3 +67,6 @@ Em alguns casos, não haverá muito o que você possa fazer. Esse é o caso espe
 Basicamente, essa é a análise que tu precisas fazer, lembrando que isso é útil tanto para usar com teu cliente, para identificar o tamanho do mercado dele, quanto para avaliar possíveis oportunidades de negócio para ti como empreendedor, ou mesmo dentro da empresa onde trabalhas. Usar o conceito de TAM e de público acessível trará mais clareza sobre o tamanho do mercado, e pode até te fazer pensar em mudar um pouco esse mercado, criar um produto diferente que atenda um mercado maior, ou um produto que atenda inicialmente um mercado específico para ganhar diferencial competitivo e depois expandir.
 
 Dentro deste segundo ponto, tu vais observar qual o tamanho e a acessibilidade do público do teu cliente, de modo que consigas entender se realmente faz sentido para aquele cliente ter aquele produto estruturado daquela maneira, ou se faz sentido uma estruturação diferente para atingir outros objetivos.
+## ἰb Conexões
+- [[marketing-4-0]] — TAM e mercado total
+- [[gestao-de-resultados]] — Análise de mercado

@@ -21,7 +21,13 @@ O dinheiro que sai (contas, salários, compras) são **furos no balde**.
 
 Agora me diz:
 
-> De que adianta fazer propaganda pra jogar mais água no balde…  
+> De que adianta fazer propaganda pra jogar mais água no balde…
 > …se ele está furado e você nem sabia?
 
 Você precisa entender **onde estão os furos**, e se a quantidade de água que entra é maior do que a que sai. Se você não faz isso, o balde seca. E adivinha? O cliente acha que a culpa foi sua.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/gestao-de-resultados]]
+- [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/concepts/funil-de-vendas]]

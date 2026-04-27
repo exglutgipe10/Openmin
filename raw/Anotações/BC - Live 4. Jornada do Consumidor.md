@@ -138,6 +138,13 @@ A maior parte das coisas que eu queria te passar, consegui. Espero que tenha fei
 
 (Informações sobre o final da live, agradecimentos e próxima aula).
 
+## 🌉 Conexões
+
+- [[cinco-as-marketing]] — Os 5 As de Kotler como base da jornada
+- [[funil-de-vendas]] — Funil multifatorial e etapas do consumidor
+- [[marketing-4-0]] — Comportamento humano e fluxo de compra
+- [[neuromarketing]] — Prova social e decisão de compra
+
 
 
 

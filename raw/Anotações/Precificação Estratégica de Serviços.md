@@ -18,3 +18,8 @@ Em essência, não se trata apenas de cobrir custos, mas de usar o preço como u
 - Comunicar o valor entregue ao cliente.
 
 A nota menciona que isso envolve considerar diferentes abordagens como precificação baseada em valor, custo-plus (custo + margem), baseada na concorrência, dinâmica, freemium, por níveis (tiered), entre outras, sempre com o objetivo de otimizar os resultados do negócio a longo prazo.
+
+## Conexões
+[[wiki/concepts/precificacao-estrategica]]
+[[wiki/concepts/proposta-unica-de-valor]]
+[[wiki/concepts/product-market-fit]]

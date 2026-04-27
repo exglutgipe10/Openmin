@@ -21,6 +21,12 @@ Atualizado: 2025-05-28T08:46
 
 ---
 
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]]
+
+---
+
 ---
 
 ---

@@ -60,3 +60,6 @@ Mas, via de regra, o que eu queria que você aprendesse, que levasse desta nossa
 Os outros dois, **Necessidade** e **Tempo**, você consegue moldá-los no momento da reunião. Então, se conseguiu várias empresas que cumprem os quatro requisitos, maravilha, a probabilidade de eles fecharem é muito maior. Se conseguiu várias empresas, mas a maioria só cumpre os dois primeiros pré-requisitos (Orçamento e Autoridade), não acham tão necessário agora e querem fazer mais para frente, traga esse cliente para a reunião. Seu papel como vendedor será criar essa necessidade e essa urgência na cabeça dele.
 
 Então, espero que você tenha entendido nosso processo de pré-venda. Tenho certeza que fará uma diferença muito grande na sua prospecção ativa, nos seus fechamentos e nos seus futuros contratos.
+## ἰb Conexões
+- [[prospeccao-b2b-metodologia]] — Qualificação BANT
+- [[Metodo-4-Etapas]] — Método de 4 etapas

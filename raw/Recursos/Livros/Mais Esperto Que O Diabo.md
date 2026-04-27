@@ -18,6 +18,8 @@ Criado: 2024-09-27T17:37:43-03:00
 ![cover|150](http://books.google.com/books/content?id=D_kCEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api)
 
 
+> [[Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS]]
+
 ## 💡 Ideia Principal
 
 A principal ideia do livro _Mais Esperto que o Diabo_ (1938), de Napoleon Hill, gira em torno do conceito de "O Medo" como o maior obstáculo que impede as pessoas de alcançarem o sucesso. Hill apresenta uma entrevista fictícia com o Diabo, que revela como ele usa o medo, a dúvida e a indecisão para manter a humanidade em um estado de "deriva" – uma condição em que as pessoas são facilmente controladas por forças externas, tornando-as incapazes de tomar decisões e viver de acordo com seus propósitos.

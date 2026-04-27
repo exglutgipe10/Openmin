@@ -32,3 +32,7 @@ O webhook é essa **campainha inteligente** que só toca quando algo relevante a
 - Quando alguém preenche um formulário, o webhook aciona o n8n para processar os dados
 - Ao receber um pagamento, o sistema envia um webhook para atualizar o estoque
 - Plataformas como Stripe, GitHub, Notion, etc. usam webhooks para avisar sobre eventos
+
+## Conexões
+[[wiki/concepts/automacoes]]
+[[wiki/sources/projetos/Caixa-Rapido]]

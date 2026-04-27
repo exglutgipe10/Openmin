@@ -57,3 +57,9 @@ Conceito Original:
 - [[BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
 - [[Transcrição - BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Adaptação baseada em dados, não achismos
+- [[Metodo-4-Etapas]] — Iteração e quebra de plano nas 4 etapas
+- [[segundo-cerebro]] — Documentar plano e ajustes para aprendizado contínuo

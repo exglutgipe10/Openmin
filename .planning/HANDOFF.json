@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-04-23T19:32:09.647Z",
+  "phase": "01",
+  "phase_name": "extrair-leads",
+  "phase_dir": ".planning/phases/01-extrair-leads",
+  "plan": "01",
+  "task": 1,
+  "total_tasks": 5,
+  "status": "in_progress",
+  "completed_tasks": [],
+  "remaining_tasks": [
+    {"id": 1, "name": "Apify: Extrair ópticas BH", "status": "not_started"},
+    {"id": 2, "name": "Apify: Extrair Uberlândia/JF", "status": "not_started"},
+    {"id": 3, "name": "Coletar telefones válidos", "status": "not_started"},
+    {"id": 4, "name": "Classificar por score", "status": "not_started"},
+    {"id": 5, "name": "Gerar leads.csv", "status": "not_started"}
+  ],
+  "blockers": [
+    {"description": "Git index corrupt — cannot commit", "type": "technical", "workaround": "Run git reset in worktree"}
+  ],
+  "human_actions_pending": [
+    {"action": "Config PostgreSQL para Phase 4 CRM", "context": "CRM code created but no database running", "blocking": false},
+    {"action": "Import N8N workflow manually", "context": "Workflow JSON created, needs manual import at localhost:5678", "blocking": false}
+  ],
+  "decisions": [
+    {"decision": "Phase 3 Follow-Up via N8N cron schedule (hourly)", "rationale": "Simpler than event-based for MVP", "phase": "03"},
+    {"decision": "Phase 4 CRM via psycopg2 with context managers", "rationale": "Lightweight, no ORM overhead", "phase": "04"},
+    {"decision": "Tracking CSV before PostgreSQL (Phase 4 migrates)", "rationale": "Iterative approach — CSV works immediately, DB later", "phase": "03"}
+  ],
+  "uncommitted_files": [
+    "backend/data/followup-templates.json",
+    "backend/data/followup_status.csv",
+    "backend/n8n/follow-up-workflow.json",
+    "backend/crm/schema.sql",
+    "backend/crm/connection.py",
+    "backend/crm/crud.py",
+    "backend/crm/import_from_csv.py",
+    "backend/crm/verify.py"
+  ],
+  "next_action": "/gsd-execute-phase 1 E:/AI/Spartano/Openmind",
+  "context_notes": "Session completed phases 3 and 4 planning+execution. Phase 1 extrair-leads plan exists but not executed. Git index corrupt in worktree."
+}

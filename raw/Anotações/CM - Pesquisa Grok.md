@@ -136,3 +136,9 @@ Uma rotina consistente é essencial para desenvolver habilidades de comunicaçã
 - Experimente estilos até encontrar o que é natural.
 - Incorpore feedback de colegas ou mentores.
 - Mantenha consistência, mas permita evolução.
+
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/atendimento-claro]]
+- [[wiki/concepts/neuromarketing]]

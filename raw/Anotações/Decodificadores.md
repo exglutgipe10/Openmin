@@ -17,3 +17,10 @@ Depois que o UNet gera uma representação latente da imagem, o VAE converte ess
 Alterações no VAE impactam diretamente na nitidez, brilho, saturação e qualidade geral da imagem. É nele que detalhes finais de cor e iluminação são aplicados.
 
 Eles precisam ser de acordo com o modelo inicial selecionado de SD ou Flux
+
+## 🌉 Conexões
+
+- [[wiki/concepts/llm-wiki-pattern]] — Padrões de construção de conhecimento com LLMs
+- [[Codificadores]] — Codecs e codificadores (par complementar)
+- [[UNet]] — Arquitetura de rede neural para geração de imagens
+- [[Modelos Base]] — Modelos foundation para IA generativa

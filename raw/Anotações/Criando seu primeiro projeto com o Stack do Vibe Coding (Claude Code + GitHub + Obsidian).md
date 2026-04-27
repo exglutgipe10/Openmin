@@ -1418,4 +1418,11 @@ Entre para a nossa Comunidade, com acesso à todas gravações, cursos e formaç
 
 **3:43:07** · Free content marketplace.
 
+## 🌉 Conexões
+
+- [[wiki/concepts/segundo-cerebro]] — Conceito de segundo cérebro no Obsidian
+- [[wiki/concepts/llm-wiki-pattern]] — Padrão LLM Wiki para construção de knowledge base
+- [[wiki/concepts/karpathy-llm-wiki]] — Andrew Karpathy e o método de construir wiki com LLMs
+- [[Inteligência Artificial]] — IA aplicada a workflows e automações
+
 **3:43:15** · E aí vai. Beleza, estamos junto.

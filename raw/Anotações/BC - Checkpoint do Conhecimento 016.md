@@ -62,3 +62,9 @@ Conceito Original:
 - [[BC - Aula 15 - Outros produtos quentes no mercado]]
 - [[Transcrição - BC - Aula 15 - Outros produtos quentes no mercado]]
 - [[Módulo - Copywriting, Oferta e Produtos]]
+
+## 🌉 Conexões
+
+- [[proposta-unica-de-valor]] — Promessa única em mercados aquecidos
+- [[product-market-fit]] — Encontrar dores existentes e apresentar alívio novo
+- [[marketing-4-0]] — Análise competitiva e posicionamento

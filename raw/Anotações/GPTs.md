@@ -7,7 +7,11 @@ Criado: 2025-06-11
 Atualizado: 2025-06-13T14:59
 ---
 
----
+## Conexões
+
+- [[wiki/concepts/automacoes]]
+- [[wiki/concepts/segundo-cerebro]]
+- [[wiki/concepts/llm-wiki-pattern]]
 ## GPTs por Link
 
 ### Oceano Azul - Igoriano

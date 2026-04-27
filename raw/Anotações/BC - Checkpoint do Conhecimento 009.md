@@ -57,3 +57,9 @@ Conceito Original:
 - [[BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Módulo - Construindo o Alicerce]]
+
+## 🌉 Conexões
+
+- [[gestao-de-resultados]] — Reunião de apresentação e alinhamento semanal
+- [[atendimento-claro]] — Clareza e direção para o cliente em cada etapa
+- [[retencao-de-clientes]] — Integração e alinhamento reduzem churn

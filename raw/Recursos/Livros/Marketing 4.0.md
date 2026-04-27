@@ -61,7 +61,7 @@ Citações famosas do livro que encapsulam boas ideias ou lições.
 ### Assuntos Relacionados
 
 
-Autor:  [[Philip Kotler, Hermawan Kartajaya, Iwan Setiawan]]
+Autor:  [[Philip Kotler]],  [[Hermawan Kartajaya]], [[Iwan Setiawan]]
 
 
 **Livros do Autor:**
@@ -69,6 +69,6 @@ Autor:  [[Philip Kotler, Hermawan Kartajaya, Iwan Setiawan]]
 
 ```dataview 
 Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliação 
-From "Recursos/Livros" 
+From "raw/Recursos/Livros" 
 WHERE contains(Autor, "Philip Kotler, Hermawan Kartajaya, Iwan Setiawan") 
 ```

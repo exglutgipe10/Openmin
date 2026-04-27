@@ -96,3 +96,10 @@ Impressão do Consumidor: **Vou Recomendar**
 
 
 ![[Fluxo - Rugido.png]]
+
+## 🌉 Conexões
+
+- [[funil-de-vendas]] — Jornada do consumidor como fluxo de vendas
+- [[cinco-as-marketing]] — 5 etapas da jornada (Kotler)
+- [[marketing-4-0]] — Foco em experiência e engajamento digital
+- [[neuromarketing]] — Comportamento do consumidor por fase

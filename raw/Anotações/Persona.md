@@ -325,6 +325,11 @@ Criado: 2024-09-23T12:38:38-03:00
     1. “O mercado é volátil e imprevisível, mas você pode aprender a dominá-lo.”
     2. “As dificuldades econômicas afetam a todos, mas você pode sair na frente se continuar persistindo.”
 
+---
 
+## 🌉 Conexões
 
-
+- [[wiki/concepts/icp-cliente-ideal]]
+- [[wiki/concepts/neuromarketing]]
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/sources/Metodo-4-Etapas]]

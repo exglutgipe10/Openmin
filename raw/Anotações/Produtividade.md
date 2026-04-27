@@ -49,3 +49,7 @@ A gente come muito e se nutre pouco
 ----
 
 As pessoas sabem muitos sobre os outros e pouco sabem sobre si mesmo
+
+## Conexões
+[[wiki/concepts/metodo-pomodoro]]
+[[wiki/concepts/gestao-alta-performance]]

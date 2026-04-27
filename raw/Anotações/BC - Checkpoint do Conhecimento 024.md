@@ -65,3 +65,9 @@ Conceito Original:
 - [[BC - Aula 23 - Lapidação]]
 - [[Transcrição - BC - Aula 23 - Lapidação]]
 - [[Módulo - Geração de Resultados]]
+
+## 🌉 Conexões
+
+- [[Metodo-4-Etapas]] — Lapidação como segunda etapa do método
+- [[funil-de-vendas]] — Teste A/B isolando variáveis por etapa
+- [[gestao-de-resultados]] — Otimização baseada em dados, não em achismo
