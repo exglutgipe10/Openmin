@@ -45,7 +45,6 @@ Ela é usada principalmente com **Stable Diffusion**, um modelo que gera imagens
 - [[Stable Diffusion]]
 - [[Flux]]
 - [[VAE]]
-- [[Fluxo por Nós]]
 
 ---
 

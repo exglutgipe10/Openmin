@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Anotações/2026-04-26.md",
+                "file": "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-26"
+              "title": "SKILL"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Anotações/2026-04-26.md",
+                "file": "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-26"
+              "title": "Gráfico de SKILL"
             }
           },
           {
@@ -236,11 +236,17 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
-    "raw/Anotações/2026-04-25.md",
+    "wiki/concepts/automacoes.md",
+    "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
+    "raw/Recursos/Aprendizados/Session-2026-04-23-2301.md",
+    "raw/1. Projetos/IA/ComfyUI/ComfyUI.md",
+    "raw/Diário/2026-04-22.md",
+    "raw/Diário/2026-04-26.md",
+    "raw/Diário/2026-04-27.md",
+    "raw/Diário/2026-04-25.md",
     "raw/Diário/2026-04-24.md",
     "raw/Diário/2026-04-23.md",
-    "raw/Anotações/2026-04-26.md",
-    "raw/Diário/2026-04-27.md",
+    "raw/Anotações/2026-04-28.md",
     "raw/Recursos/Modelos/BlackCamp - Dia.md",
     "raw/Recursos/Modelos/Livro.md",
     "raw/Recursos/Links-Referencia.md",
@@ -257,11 +263,6 @@
     "wiki/concepts/ultra-aprendizado.md",
     "wiki/concepts/treinamento-vendas.md",
     "wiki/concepts/psicologia-consumidor.md",
-    "wiki/concepts/gestao-negocios.md",
-    "wiki/concepts/eficiencia-operacional.md",
-    "wiki/concepts/sistemas-workflow.md",
-    "wiki/concepts/produtividade.md",
-    "wiki/concepts/oratoria.md",
     "raw/_debug_snippet.txt",
     "raw/Anotações/sedgIrsAs",
     "raw/Anotações/sedSN9VSL",
@@ -281,7 +282,6 @@
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-035.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-034.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-033.jpg",
-    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-032.jpg",
-    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-031.jpg"
+    "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-032.jpg"
   ]
 }
