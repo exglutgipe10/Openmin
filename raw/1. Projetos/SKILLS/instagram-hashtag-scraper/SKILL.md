@@ -1,9 +1,19 @@
 ---
-tags: [skill, instagram, scraper, hashtag, apify, prospeccao, social-media, discovery]
-criado: 2026-04-23
-atualizado: 2026-04-23
-aliases: [instagram-hashtag, hashtag-scraper, hashtag-instagram, posts com #]
-Tags: [hashtag, posts com #, conteudo por hashtag, descobrir posts Instagram, explorar hashtag]
+tags:
+  - skill
+  - instagram
+  - scraper
+  - hashtag
+  - apify
+  - prospeccao
+  - social-media
+  - discovery
+date_created: 2026-04-23
+date_updated: 2026-04-27
+aliases:
+  - instagram-hashtag
+  - hashtag-scraper
+  - hashtag-instagram
 ---
 
 # Instagram Hashtag Scraper
