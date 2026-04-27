@@ -35,7 +35,7 @@ A experiência do cliente é como ir a um restaurante. O sabor da comida importa
 ---
 ## 🌉 Conexões
 
-- [[BC - Live 4. Jornada do Consumidor]]
+- [[wiki/sources/bootcamp/BC-Live-4-Jornada-do-Consumidor|BC - Live 4. Jornada do Consumidor]] — criado
 - [[Fidelização]]
 
 ---

@@ -4,7 +4,7 @@ tags:
   - Automação
   - Aprofundamento
 criado: 2025-04-29T08:41:09-03:00
-atualizado: 2025-05-14T17:30:48-03:00
+atualizado: 2026-04-27
 Atualizado: 2025-05-14T17:29
 Criado: 2025-04-29T08:41:09-03:00
 ---
@@ -33,9 +33,9 @@ Imagine chegar a uma empresa e ser recebido por um robô simpático que entende 
 ---
 ## 🌉 Conexões
 
-- [[Automação de Atendimento]]
-- [[Experiência do Cliente]]
-- [[Inteligência Artificial]]
+- [[wiki/concepts/automacao-de-atendimento|Automação de Atendimento]] — criado
+- [[wiki/concepts/experiencia-do-cliente|Experiência do Cliente]] — criado
+- [[wiki/concepts/inteligencia-artificial|Inteligência Artificial]] — criado
 
 ---
 ## 🌟 Resumo

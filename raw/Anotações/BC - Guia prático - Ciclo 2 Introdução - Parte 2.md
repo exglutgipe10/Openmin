@@ -6,13 +6,13 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Guia
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:20
+Atualizado: 2026-04-27
 ---
 
 ---
 ## Notas Relacionadas 
 [[Módulo - Geração de Resultados]]
-[[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Ciclo-2|BC - Ciclo 2]] — criado
 
 ---
 ## Transcrição

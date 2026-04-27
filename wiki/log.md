@@ -26,6 +26,43 @@ source_count: 0
 
 ---
 
+## 2026-04-27 — wiki-linker batch | 10 notas criadas | 334+ links atualizados
+
+### Notes Criadas (wiki-linker skill)
+
+**Sources (bootcamp):**
+- `wiki/sources/bootcamp/BC-Ciclo-2.md` — Ciclo 2: Excelência em Gestão e Geração de Resultados
+- `wiki/sources/bootcamp/modulo-copywriting-oferta-produtos.md` — Módulo: Copywriting, Oferta e Produtos
+- `wiki/sources/bootcamp/modulo-construindo-o-alicerce.md` — Módulo: Construindo o Alicerce
+- `wiki/sources/bootcamp/modulo-geracao-de-resultados.md` — Módulo: Geração de Resultados
+- `wiki/sources/bootcamp/modulo-fluxo-de-atendimento.md` — Módulo: Fluxo de Atendimento
+- `wiki/sources/bootcamp/BC-Live-4-Jornada-do-Consumidor.md` — Live 4: Jornada do Consumidor
+
+**Concepts:**
+- `wiki/concepts/automacao-de-atendimento.md` — Automação de Atendimento
+- `wiki/concepts/inteligencia-artificial.md` — Inteligência Artificial
+- `wiki/concepts/experiencia-do-cliente.md` — Experiência do Cliente
+
+### Arquivos raw Atualizados
+
+- `BC - Guia prático - Ciclo 2 Introdução - Parte 1.md` — link atualizado
+- `BC - Guia prático - Ciclo 2 Introdução - Parte 2.md` — link atualizado
+- `Módulo - Construindo o Alicerce.md` — link atualizado
+- `Módulo - Copywriting, Oferta e Produtos.md` — link atualizado
+- `Módulo - Geração de Resultados.md` — link atualizado
+- `Módulo - Fluxo de Atendimento.md` — link atualizado
+- `Automação de Atendimento.md` — links atualizados (Experiência do Cliente, IA)
+- `Inteligência Artificial.md` — link atualizado
+- `Experiência do Cliente.md` — link atualizado
+- `Bots de WhatsApp.md` — links atualizados
+- `Arquitetura de Bots.md` — links atualizados
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp e Sales & Business atualizados
+
+---
+
 ## 2026-04-23 — ghost pages | 3 notas criadas
 
 ### Ghost Pages Fix

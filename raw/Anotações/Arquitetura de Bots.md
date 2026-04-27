@@ -4,7 +4,7 @@ tags:
   - Atendimento
   - conceito
 criado: 2025-04-29T10:22:22-03:00
-atualizado: 2025-05-14T17:30:48-03:00
+atualizado: 2026-04-27
 Atualizado: 2025-05-14T17:29
 Criado: 2025-04-29T10:22:22-03:00
 ---
@@ -42,10 +42,10 @@ Em vez de pensar só na "carinha que conversa com o usuário", você entende **o
 ---
 ## 🌉 Conexões
 
-- [[Bots de WhatsApp]]
-- [[Automação de Atendimento]]
+- [[wiki/concepts/bots-whatsapp|Bots de WhatsApp]] — criado
+- [[wiki/concepts/automacao-de-atendimento|Automação de Atendimento]] — criado
 - [[Citizen Developer]]
-- [[Inteligência Artificial]]
+- [[wiki/concepts/inteligencia-artificial|Inteligência Artificial]] — criado
 - [[N8N]]
 
 ---

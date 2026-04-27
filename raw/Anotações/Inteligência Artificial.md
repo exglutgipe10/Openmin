@@ -4,7 +4,7 @@ tags:
   - Aprofundamento
   - conceito
 criado: 2025-04-29T02:29:36-03:00
-atualizado: 2025-05-14T17:30:48-03:00
+atualizado: 2026-04-27
 Atualizado: 2025-05-14T17:29
 Criado: 2025-04-29T02:29:36-03:00
 ---
@@ -31,7 +31,7 @@ Imagine um estagiário que você treina com milhões de exemplos. Ele nunca se c
 ---
 ## 🌉 Conexões
 
-- [[Automação de Atendimento]]
+- [[wiki/concepts/automacao-de-atendimento|Automação de Atendimento]] — criado
 - [[Experiência do Cliente]]
 - [[Machine Learning (Aprendizado de Máquina)]]
 - [[Redes Neurais]]

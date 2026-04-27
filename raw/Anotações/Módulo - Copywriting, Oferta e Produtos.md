@@ -27,5 +27,5 @@ Domínio de copywriting persuasivo e estruturação de ofertas irresistíveis.
 
 ## Relacionado
 
-- [[Módulo - Construindo o Alicerce]]
+- [[wiki/sources/bootcamp/modulo-construindo-o-alicerce|Módulo - Construindo o Alicerce]] — criado
 - [[Módulo - Geração de Resultados]]

@@ -35,8 +35,8 @@ Pense em um robô que trabalha no atendimento. Ele estudou milhares de atendimen
 ---
 ## 🌉 Conexões
 
-- [[Experiência do Cliente]]
-- [[Inteligência Artificial]]
+- [[wiki/concepts/experiencia-do-cliente|Experiência do Cliente]] — criado
+- [[wiki/concepts/inteligencia-artificial|Inteligência Artificial]] — criado
 - [[Eficiência Operacional]]
 
 ---

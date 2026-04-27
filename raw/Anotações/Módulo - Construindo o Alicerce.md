@@ -27,5 +27,5 @@ Este módulo aborda os fundamentos essenciais para construir uma base sólida na
 
 ## Relacionado
 
-- [[Módulo - Copywriting, Oferta e Produtos]]
+- [[wiki/sources/bootcamp/modulo-copywriting-oferta-produtos|Módulo - Copywriting, Oferta e Produtos]] — criado
 - [[BootCamp - Módulos]]

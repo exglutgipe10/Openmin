@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/Fluxo-Atendimento-15-Dias.md",
+                "file": "wiki/concepts/Colorimetria.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fluxo-Atendimento-15-Dias"
+              "title": "Colorimetria"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/sources/blackbook/BlackBook-Oferta-100M.md",
+                "file": "wiki/concepts/Colorimetria.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de BlackBook-Oferta-100M"
+              "title": "Gráfico de Colorimetria"
             }
           },
           {
@@ -215,8 +215,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 690.5,
-    "collapsed": true
+    "width": 690.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -237,6 +236,16 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "wiki/Fluxo-Atendimento-15-Dias.md",
+    "wiki/concepts/experiencia-do-cliente.md",
+    "wiki/sources/bootcamp/BC-Live-4-Jornada-do-Consumidor.md",
+    "wiki/concepts/inteligencia-artificial.md",
+    "wiki/concepts/automacao-de-atendimento.md",
+    "wiki/sources/bootcamp/modulo-fluxo-de-atendimento.md",
+    "wiki/sources/bootcamp/modulo-geracao-de-resultados.md",
+    "wiki/sources/bootcamp/modulo-construindo-o-alicerce.md",
+    "wiki/sources/bootcamp/modulo-copywriting-oferta-produtos.md",
+    "wiki/sources/bootcamp/BC-Ciclo-2.md",
     "wiki/Cerebro-Spartano-Status.md",
     "raw/Anotações/Resumo BC - Live 5.md",
     "raw/Anotações/BC - Aula 09 - Princípio Nº1 - Velocidade de Execução.md",
@@ -253,16 +262,6 @@
     "raw/Youtube/Vou gerar R$33 milhões pelo Instagram seguindo esses 6 passos.md",
     "wiki/sources/Agencia-Spartana-Compilacao.md",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/02-Analise-Dores.md",
-    "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/01-Pesquisa-Inteligente.md",
-    "wiki/sources/projetos/Easiest-Way-to-Make-Money-with-AI-Iman-Gadzhi.md",
-    "wiki/sources/projetos/How-to-Make-Money-with-AI-Ayush-Singh.md",
-    "wiki/sources/wve/Bootcamp-WVE1/WVE2-Transcricao-parcial.md",
-    "wiki/sources/wve/Bootcamp-WVE1/WVE2-Transcricao-Completa.md",
-    "wiki/sources/wve/Bootcamp-WVE1/WVE1-Transcricao-Parte1-4.md",
-    "wiki/sources/wve/Bootcamp-WVE1/WVE1-Transcricao-Completa.md",
-    "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
-    "wiki/sources/blackbook/BlackBook-Oferta-100M.md",
-    "wiki/sources/blackbook/BlackCamp-Mes1-Acoes1-34.md",
     "wiki/sources/blackbook/L3 Ação 16 a 24 do BlackBook.pdf",
     "wiki/sources/blackbook/L4 Ação 25 a 34 do BlackBook.pdf",
     "wiki/sources/blackbook/pdfcoffee.com_oferta-de-100m-3-pdf-free.pdf",

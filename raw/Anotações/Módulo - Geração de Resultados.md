@@ -27,5 +27,5 @@ Como entregar e demonstrar resultados consistentes para clientes.
 
 ## Relacionado
 
-- [[Módulo - Copywriting, Oferta e Produtos]]
-- [[Módulo - Fluxo de Atendimento]]
+- [[wiki/sources/bootcamp/modulo-copywriting-oferta-produtos|Módulo - Copywriting, Oferta e Produtos]] — criado
+- [[wiki/sources/bootcamp/modulo-fluxo-de-atendimento|Módulo - Fluxo de Atendimento]] — criado

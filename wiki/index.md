@@ -1,7 +1,7 @@
 ---
 title: Wiki Index
 date_created: 2026-04-20
-date_updated: 2026-04-23
+date_updated: 2026-04-27
 source_count: ~400+
 ---
 
@@ -14,6 +14,12 @@ source_count: ~400+
 
 - [[wiki/sources/bootcamp/bootcamp-resumo]] — Resumo + referências para `raw/Anotações/`
 - [[wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto]] — Aula 07: linha do tempo do projeto (pré-venda → execução)
+- [[wiki/sources/bootcamp/BC-Ciclo-2]] — Ciclo 2: Excelência em Gestão e Geração de Resultados
+- [[wiki/sources/bootcamp/modulo-copywriting-oferta-produtos]] — Módulo: Copywriting, Oferta e Produtos
+- [[wiki/sources/bootcamp/modulo-construindo-o-alicerce]] — Módulo: Construindo o Alicerce
+- [[wiki/sources/bootcamp/modulo-geracao-de-resultados]] — Módulo: Geração de Resultados
+- [[wiki/sources/bootcamp/modulo-fluxo-de-atendimento]] — Módulo: Fluxo de Atendimento
+- [[wiki/sources/bootcamp/BC-Live-4-Jornada-do-Consumidor]] — Live 4: Jornada do Consumidor
 
 ### Sales & Persuasion
 
@@ -303,6 +309,9 @@ source_count: ~400+
 - [[wiki/concepts/crm]] — CRM
 - [[wiki/concepts/automacoes]] — Automações
 - [[wiki/concepts/bots-whatsapp]] — Bots de WhatsApp
+- [[wiki/concepts/automacao-de-atendimento]] — Automação de Atendimento
+- [[wiki/concepts/inteligencia-artificial]] — Inteligência Artificial
+- [[wiki/concepts/experiencia-do-cliente]] — Experiência do Cliente
 - [[wiki/concepts/no-code-citizen-developer]] — No-Code e Citizen Developer
 - [[wiki/concepts/lei-pareto-cubica]] — Lei de Pareto ao Cubo
 - [[wiki/concepts/spartano-intelligence]] — Sistema de Prospecção Consultiva + Gestão de Clientes
