@@ -143,7 +143,7 @@ A maior parte das coisas que eu queria te passar, consegui. Espero que tenha fei
 - [[cinco-as-marketing]] — Os 5 As de Kotler como base da jornada
 - [[funil-de-vendas]] — Funil multifatorial e etapas do consumidor
 - [[marketing-4-0]] — Comportamento humano e fluxo de compra
-- [[neuromarketing]] — Prova social e decisão de compra
+- [[raw/Anotações/Neuromarketing]] — Prova social e decisão de compra
 
 
 

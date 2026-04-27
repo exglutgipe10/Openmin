@@ -47,4 +47,4 @@ O [[wiki/concepts/growth-advisor]] ensina que:
 
 ## Fonte
 
-- [[raw/Anotações/Precificação Estratégica de Serviços]]
+- [[Precificação Estratégica de Serviços]]

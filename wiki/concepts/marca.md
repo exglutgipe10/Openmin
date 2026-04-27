@@ -24,8 +24,8 @@ Conjunto de percepções, emoções e experiências que os clientes têm com uma
 
 ## Fontes Principais
 
-- [[raw/Anotações/Marketing 4.0.md]]
-- [[raw/Anotações/BC - Aula 01 - INTRODUÇÃO.md]]
+- [[raw/Anotações/Marketing 4.0]]
+- [[BC - Aula 01 - INTRODUÇÃO]]
 
 ## Notas
 

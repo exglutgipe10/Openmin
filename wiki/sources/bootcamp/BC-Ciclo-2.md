@@ -92,4 +92,4 @@ Dois princípios fundamentais:
 
 ## Fonte
 
-- [[raw/Anotações/BC - Ciclo 2]]
+- [[BC - Ciclo 2]]

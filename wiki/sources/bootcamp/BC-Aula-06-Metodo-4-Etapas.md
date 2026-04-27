@@ -63,4 +63,4 @@ Pense como um garimpeiro:
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 06 - O método de 4 etapas para vender através da internet]]
+[[BC - Aula 06 - O método de 4 etapas para vender através da internet]]

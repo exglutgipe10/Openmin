@@ -125,7 +125,7 @@ O swipe file alimenta o [[wiki/concepts/copywriting|copywriting]] — quanto mai
 
 ## Fonte
 
-- [[raw/Anotações/Swipe de Títulos]] — Swipe de Títulos (Coleção de fórmulas e exemplos)
+- [[Swipe de Títulos]] — Swipe de Títulos (Coleção de fórmulas e exemplos)
 
 ## Backlinks
 

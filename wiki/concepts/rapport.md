@@ -103,4 +103,4 @@ No meio digital, rapport se constrói por:
 - [[wiki/concepts/venda-consultiva]] — Venda Consultiva (rapport é pré-requisito)
 - [[wiki/concepts/follow-up]] — Follow-up (rapport mantido pós-fechamento)
 - [[wiki/sources/Livros-Vendas-Persuasao]] — The Sales Bible (Gitomer) — capítulo sobre construção de relacionamento
-- [[raw/Anotações/Processo Comercial Consultivo]] — Venda Consultiva e rapport
+- [[Processo Comercial Consultivo]] — Venda Consultiva e rapport

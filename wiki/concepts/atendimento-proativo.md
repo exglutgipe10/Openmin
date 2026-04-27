@@ -38,8 +38,8 @@ status: stub
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 29 - As 3 Perguntas]]
-- [[raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
+- [[BC - Aula 29 - As 3 Perguntas]]
+- [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
 - [[raw/1. Projetos/Agents/success-clone/AGENT]] (Customer Success Specialist)
 
 ## Notas

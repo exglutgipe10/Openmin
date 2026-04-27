@@ -24,8 +24,8 @@ Canal de comunicação direta via e-mail para nutrir leads, converter vendas e r
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - Conteúdo de Qualificação.md]]
-- [[raw/Anotações/Captura Inteligente de Leads.md]]
+- [[MM - Conteúdo de Qualificação]]
+- [[Captura Inteligente de Leads]]
 - [[raw/Youtube/Como eu fiz R$100k com Cold Email (curso grátis).md]]
 
 ## Notas

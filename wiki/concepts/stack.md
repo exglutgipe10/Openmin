@@ -80,7 +80,7 @@ Um bom profissional não carrega um caminhão de ferramentas. Carrega apenas o *
 
 ## Fonte
 
-- [[raw/Anotações/Stack Digital]] — Fonte primária
+- [[Stack Digital]] — Fonte primária
 
 ## Backlinks
 

@@ -58,7 +58,7 @@ O [[wiki/concepts/growth-advisor]] aplica o método de 4 etapas (Exploração �
 
 ## Fonte
 
-- [[raw/Anotações/Product-Market Fit]] — Fonte primária
+- [[Product-Market Fit]] — Fonte primária
 
 ## Backlinks
 

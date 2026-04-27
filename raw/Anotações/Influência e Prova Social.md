@@ -38,7 +38,7 @@ Um restaurante sem fila pode ser ótimo, mas o com fila parece melhor. A **fila 
 
 - [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 - [[BC - Live 4. Jornada do Consumidor]]
-- [[Neuromarketing]]
+- [[raw/Anotações/Neuromarketing]]
 
 ---
 ## 🌟 Resumo

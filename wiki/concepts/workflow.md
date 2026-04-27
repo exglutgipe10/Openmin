@@ -40,7 +40,7 @@ Ferramenta no-code/low-code para criar automações entre serviços.
 - Sincronização entre CRM e planilhas
 - Notificações em canais
 
-Ver [[raw/Anotações/N8N]] e [[raw/Anotações/Sistemas de Workflow]].
+Ver [[N8N]] e [[Sistemas de Workflow]].
 
 ### Fluxo de Follow-up
 
@@ -60,8 +60,8 @@ Implementado em [[raw/1. Projetos/backend/n8n/follow-up-workflow.json]].
 
 ## Fontes
 
-- [[raw/Anotações/N8N]]
-- [[raw/Anotações/Sistemas de Workflow]]
-- [[raw/Anotações/Automações]]
+- [[N8N]]
+- [[Sistemas de Workflow]]
+- [[Automações]]
 - [[raw/1. Projetos/backend/n8n/follow-up-workflow.json]]
-- [[raw/Anotações/Stack Digital]]
+- [[Stack Digital]]

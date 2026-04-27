@@ -94,4 +94,4 @@ Lucas ensina um framework de 3 perguntas que estrutura a reunião de descoberta:
 - [[wiki/concepts/objeção]] — Objeção (perguntas revelam objeções reais)
 - [[wiki/sources/Livros-Vendas-Persuasao]] — The Sales Bible (Gitomer) — tipos de perguntas
 - [[raw/Anotações/BC - Aula 29]] — As 3 Perguntas (BC)
-- [[raw/Anotações/Venda Consultiva Baseada em Contexto]] — perguntas na venda consultiva contextualizada
+- [[Venda Consultiva Baseada em Contexto]] — perguntas na venda consultiva contextualizada

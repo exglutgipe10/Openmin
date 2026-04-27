@@ -109,4 +109,4 @@ Não existe um estilo de gestão "perfeito". O TRM combina:
 
 ## Fonte
 
-- [[raw/Anotações/Gestão de alta Performance]] — Fonte primária (resumo do livro)
+- [[Gestão de alta Performance]] — Fonte primária (resumo do livro)

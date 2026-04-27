@@ -50,5 +50,5 @@ Um **sistema** é uma estrutura organizacional que coordena inputs, processos e 
 
 ## Fontes
 
-- [[raw/Anotações/Sistemas de Workflow]]
-- [[raw/Anotações/Eficiência Operacional]]
+- [[Sistemas de Workflow]]
+- [[Eficiência Operacional]]

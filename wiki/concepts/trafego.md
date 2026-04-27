@@ -25,8 +25,8 @@ Volume de visitantes que chegam a um ponto de captura ou página de vendas. Pode
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - Growth Marketing.md]]
-- [[raw/Anotações/BC - Aula 06 - O método de 4 etapas para vender através da internet.md]]
+- [[MM - Growth Marketing]]
+- [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
 
 ## Notas
 

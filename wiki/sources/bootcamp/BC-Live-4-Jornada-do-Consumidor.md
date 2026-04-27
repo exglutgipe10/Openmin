@@ -84,4 +84,4 @@ A grande maioria das 10 milhões de PMEs brasileiras pode ser atendida por um ú
 
 ## Fonte
 
-- [[raw/Anotações/BC - Live 4. Jornada do Consumidor]]
+- [[BC - Live 4. Jornada do Consumidor]]

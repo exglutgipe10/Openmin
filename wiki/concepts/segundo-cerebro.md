@@ -70,7 +70,7 @@ wiki/                   → Camada de compilação (LLM mantém)
 ## Fonte
 
 - [[raw/Anotações/O que é o Segundo Cérebro]] — Curso BootCamp
-- [[raw/Anotações/Obsidian - A Ferramenta Ideal para Seu Segundo Cérebro]] — Introdução ao Obsidian
+- [[Obsidian - A Ferramenta Ideal para Seu Segundo Cérebro]] — Introdução ao Obsidian
 - [[wiki/concepts/Dominando as Tags]] — Sistema de tags no Obsidian
 - [[wiki/concepts/Guia completo de Markdown no Obsidian]] — Syntax do Markdown
 

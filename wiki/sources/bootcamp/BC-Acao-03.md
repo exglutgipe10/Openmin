@@ -50,4 +50,4 @@ status: draft
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 03]]
+[[BC - Ação 03]]

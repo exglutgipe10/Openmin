@@ -82,6 +82,6 @@ O follow-up mais consistente vem de sistemas automatizados:
 - [[wiki/concepts/relacionamento]] — Relacionamento (follow-up constrói relação de longo prazo)
 - [[wiki/concepts/crm]] — CRM (sistema que governa follow-up)
 - [[wiki/concepts/prospeccao-b2b-metodologia]] — Prospecção (follow-up é parte da prospecção)
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Follow-up no ciclo comercial
+- [[BC - Framework Ciclo 1]] — Follow-up no ciclo comercial
 - [[raw/Anotações/BC - Live 55]] — Etapas de um contrato — inclui follow-up
 - [[raw/1. Projetos/backend/n8n/follow-up-workflow.json]] — Automação de follow-up

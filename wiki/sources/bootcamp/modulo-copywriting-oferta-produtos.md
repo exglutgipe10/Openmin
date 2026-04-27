@@ -69,4 +69,4 @@ Estrutura para avaliar e criar ofertas hot/warm/cold:
 
 ## Fonte
 
-- [[raw/Anotações/Módulo - Copywriting, Oferta e Produtos]]
+- [[Módulo - Copywriting, Oferta e Produtos]]

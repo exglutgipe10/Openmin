@@ -55,6 +55,6 @@ Ver [[wiki/concepts/landing-page]] para detalhes da página de captura.
 
 ## Fontes
 
-- [[raw/Anotações/Captura Inteligente de Leads]]
-- [[raw/Anotações/Live - Automações no Make para páginas de captura]]
-- [[raw/Anotações/MM - Aquisição]]
+- [[Captura Inteligente de Leads]]
+- [[Live - Automações no Make para páginas de captura]]
+- [[MM - Aquisição]]

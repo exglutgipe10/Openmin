@@ -63,7 +63,7 @@ Na prática, é como projetar um edifício: você define a estrutura antes de co
 
 ## Fonte
 
-- [[raw/Anotações/Arquitetura de Bots]] — Fonte primária
+- [[Arquitetura de Bots]] — Fonte primária
 
 ## Backlinks
 

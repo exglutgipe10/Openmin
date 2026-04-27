@@ -97,5 +97,5 @@ Exploração = escuta profunda para entender o contexto completo do cliente ante
 - [[wiki/concepts/diagnostico]] — Diagnóstico (escuta é a base do diagnóstico)
 - [[wiki/concepts/venda-consultiva]] — Venda Consultiva (escuta ativa é pilar central)
 - [[wiki/concepts/atendimento-claro]] — Atendimento Claro (escuta pós-venda)
-- [[raw/Anotações/Venda Consultiva Baseada em Contexto]] — Escuta contextual ativa
-- [[raw/Anotações/Processo Comercial Consultivo]] — Escuta como característica principal
+- [[Venda Consultiva Baseada em Contexto]] — Escuta contextual ativa
+- [[Processo Comercial Consultivo]] — Escuta como característica principal

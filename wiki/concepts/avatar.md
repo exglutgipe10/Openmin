@@ -23,9 +23,9 @@ Representação semi-fictícia do cliente ideal de um negócio —包含 caracte
 
 ## Fontes Principais
 
-- [[raw/Anotações/Persona com Gemini 1206.md]]
-- [[raw/Anotações/Perfil de Persona Comprador Ideal - Marcus Natsuke.md]]
-- [[raw/Anotações/BC - Exercício- A8.md]]
+- [[Persona com Gemini 1206]]
+- [[Perfil de Persona Comprador Ideal - Marcus Natsuke]]
+- [[BC - Exercício- A8]]
 
 ## Notas
 

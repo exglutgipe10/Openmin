@@ -43,7 +43,7 @@ Técnica de gerenciamento de tempo que usa um timer para dividir trabalho em per
 
 ## Fonte
 
-- [[raw/Anotações/Método Pomodoro]] — Fonte primária
+- [[Método Pomodoro]] — Fonte primária
 
 ## Backlinks
 

@@ -99,7 +99,7 @@ Profundos especialistas criativos são raros e caros. Para a maioria das empresa
 
 ## Fontes
 
-- [[raw/Anotações/BC - Exploração na prática criativos]] — Processo criativo real para advogados
+- [[BC - Exploração na prática criativos]] — Processo criativo real para advogados
 - [[wiki/sources/bootcamp/BC-Checkpoint-006]] — Live 5: Criatividade e resultado
 - [[wiki/sources/bootcamp/BC-Checkpoint-009]] — Design funcional vs artístico
 - [[wiki/sources/bootcamp/BC-Checkpoint-022]] — Exploração criativa em prática

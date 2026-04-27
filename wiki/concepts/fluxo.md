@@ -38,7 +38,7 @@ O termo vem do inglês *flow* e é central em:
 Lead entra → Triagem (n8n) → IA evalua → [Qualificado: escalar] / [Não qualificado: nutrir]
 ```
 
-Ver [[raw/Anotações/Módulo - Fluxo de Atendimento]] e [[raw/Anotações/Fluxos conversacionais inteligentes]].
+Ver [[Módulo - Fluxo de Atendimento]] e [[Fluxos conversacionais inteligentes]].
 
 ## Backlinks
 
@@ -49,7 +49,7 @@ Ver [[raw/Anotações/Módulo - Fluxo de Atendimento]] e [[raw/Anotações/Fluxo
 
 ## Fontes
 
-- [[raw/Anotações/Módulo - Fluxo de Atendimento]]
+- [[Módulo - Fluxo de Atendimento]]
 - [[raw/Anotações/BC - Introdução Fluxo de Atendimento]]
-- [[raw/Anotações/Fluxo Multifatorial]]
-- [[raw/Anotações/Fluxos conversacionais inteligentes]]
+- [[Fluxo Multifatorial]]
+- [[Fluxos conversacionais inteligentes]]

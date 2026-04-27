@@ -70,5 +70,5 @@ Cliente que vendia hot dog criou delivery 100% manual no início. Com o tempo, a
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]
-[[raw/Anotações/Transcrição - BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]
+[[BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]
+[[Transcrição - BC - Aula 19 - Facilidade de entrega e a lapidação aplicada aos processos]]

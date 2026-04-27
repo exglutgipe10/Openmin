@@ -72,4 +72,4 @@ O Growth Advisor domina o fluxo completo:
 
 ## Fonte
 
-- [[raw/Anotações/Módulo - Construindo o Alicerce]]
+- [[Módulo - Construindo o Alicerce]]

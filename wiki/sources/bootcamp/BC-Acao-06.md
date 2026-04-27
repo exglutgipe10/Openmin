@@ -87,4 +87,4 @@ Com base no fluxo da academia de.boxe (Ação 04), escolher um novo setor/nicho 
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 06]]
+[[BC - Ação 06]]

@@ -18,7 +18,7 @@ Artefato| Quando Aplicar| Como Explicar
 
 | Artefato                     | Quando Aplicar                                    | Como Explicar                                                               |
 | ---------------------------- | ------------------------------------------------- | --------------------------------------------------------------------------- |
-| [[Marketing 4.0]] - (Kotler) | Cliente conhece Markrting tradicional             | "Uma coisa que kotler fala que se alinha perfeitamente..."                  |
+| [[raw/Anotações/Marketing 4.0]] - (Kotler) | Cliente conhece Markrting tradicional             | "Uma coisa que kotler fala que se alinha perfeitamente..."                  |
 | [[Jornada de 5 Etapas ]]     | Cliente não entende complexidade de venda moderna | Desenhar o diagrama: Descoberta >Atração > Consideração > Ação > Propagação |
 | [[Scrum]]/Sprint             | Cliente tem backgound tech/ágil.                  | "Essa visão de iteração, de refinamento constante..."                       |
 | Project Model Canvas         | Cliente quer ver gestão estruturada               | Mostrar template e explicar cada quadrante                                  |

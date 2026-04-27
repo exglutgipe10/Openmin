@@ -45,5 +45,5 @@ O produto é o corpo humano. O framework é o **raio-X completo**: mostra se há
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 12 - O framework de produto que será o seu guia]]
-[[raw/Anotações/Transcrição - BC - Aula 12 - O framework de produto que será o seu guia]]
+[[BC - Aula 12 - O framework de produto que será o seu guia]]
+[[Transcrição - BC - Aula 12 - O framework de produto que será o seu guia]]

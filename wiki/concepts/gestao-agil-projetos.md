@@ -42,9 +42,9 @@ status: draft
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 28 - Processo de Iteração]]
-- [[raw/Anotações/BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
-- [[raw/Anotações/Artefatos 35 em 8 categorias]]
+- [[BC - Aula 28 - Processo de Iteração]]
+- [[BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
+- [[Artefatos 35 em 8 categorias]]
 
 ## Notas
 

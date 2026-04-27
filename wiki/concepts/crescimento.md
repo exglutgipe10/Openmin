@@ -47,7 +47,7 @@ Crescimento é a **expansão de uma métrica de negócio ao longo do tempo**. Po
 
 ## Crescimento Sustentável
 
-O teste de [[raw/Anotações/Product-Market Fit]]: o crescimento se sustenta **sem marketing pago agressivo**, porque:
+O teste de [[Product-Market Fit]]: o crescimento se sustenta **sem marketing pago agressivo**, porque:
 - O produto resolve um problema real
 - Clientes indicam outros clientes
 - O product-market fit é comprovado
@@ -62,7 +62,7 @@ O teste de [[raw/Anotações/Product-Market Fit]]: o crescimento se sustenta **s
 
 ## Fontes
 
-- [[raw/Anotações/Growth Advisor]]
-- [[raw/Anotações/MM - Growth Marketing]]
-- [[raw/Anotações/BC - Framework Ciclo 1]]
-- [[raw/Anotações/BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
+- [[Growth Advisor]]
+- [[MM - Growth Marketing]]
+- [[BC - Framework Ciclo 1]]
+- [[BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]

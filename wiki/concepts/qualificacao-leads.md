@@ -26,8 +26,8 @@ Processo de identificar quais visitantes anônimos ou contatos são realmente op
 
 ## Fontes Principais
 
-- [[raw/Anotações/Qualificação de Leads.md]]
-- [[raw/Anotações/Transcrição - BC - Aula 08 - Pré-venda (BANT).md]]
+- [[Qualificação de Leads]]
+- [[Transcrição - BC - Aula 08 - Pré-venda (BANT)]]
 
 ## Notas
 

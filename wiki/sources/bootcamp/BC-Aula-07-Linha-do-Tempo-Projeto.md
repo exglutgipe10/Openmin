@@ -100,5 +100,5 @@ Aula que apresenta o **caminho completo que um cliente percorre** desde o primei
 
 ## Source
 
-[[raw/Anotações/BC - Aula 07 - Visão macro da linha do tempo do projeto]]
-[[raw/Anotações/Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
+[[BC - Aula 07 - Visão macro da linha do tempo do projeto]]
+[[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]

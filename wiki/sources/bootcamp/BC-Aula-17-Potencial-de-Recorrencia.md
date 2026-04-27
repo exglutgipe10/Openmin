@@ -64,5 +64,5 @@ Um produto sem recorrência é como vender uma garrafa d'água. Um produto com r
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 17 - Potencial de recorrência]]
-[[raw/Anotações/Transcrição - BC - Aula 17 - Potencial de recorrência]]
+[[BC - Aula 17 - Potencial de recorrência]]
+[[Transcrição - BC - Aula 17 - Potencial de recorrência]]

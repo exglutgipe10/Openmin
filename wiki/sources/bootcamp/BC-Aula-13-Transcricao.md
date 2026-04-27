@@ -56,7 +56,7 @@ Os 4 Ps da equação de persuasão de Bencivenga: **PIRE** — Problema Urgente,
 
 ## Conexões
 
-- [[neuromarketing]] — Equação de persuasão
+- [[raw/Anotações/Neuromarketing]] — Equação de persuasão
 - [[marketing-4-0]] — 4Ps de copywriting
 - [[proposta-unica-de-valor]] — Proposta única de valor
 - [[product-market-fit]] — Encaixe produto-mercado

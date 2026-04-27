@@ -21,7 +21,7 @@ Habilidade de articular ideias, histórias e argumentos em texto. No marketing d
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - AIDA e STORYTALLING.md]]
+- [[MM - AIDA e STORYTALLING]]
 - [[raw/Recursos/Livros/A Bíblia de Vendas.md]]
 
 ## Notas

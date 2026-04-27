@@ -43,8 +43,8 @@ status: stub---
 
 ## Fontes
 
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 003]] (menciona Treinamento Comercial de Alta Performance)
-- [[raw/Anotações/BC - Live 36. Como treinar um time comercial]]
+- [[BC - Checkpoint do Conhecimento 003]] (menciona Treinamento Comercial de Alta Performance)
+- [[BC - Live 36. Como treinar um time comercial]]
 
 ## Notas
 

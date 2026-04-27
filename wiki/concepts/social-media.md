@@ -21,7 +21,7 @@ Plataformas de interação social online (Instagram, LinkedIn, Facebook, TikTok,
 
 ## Fontes Principais
 
-- [[raw/Anotações/Mentoria de Aumento de audiência no Instagram.md]]
+- [[Mentoria de Aumento de audiência no Instagram]]
 - [[raw/1. Projetos/SQUADS/INTELIGENCIA/config.md]]
 
 ## Notas

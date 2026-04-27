@@ -23,7 +23,7 @@ status: draft---
 
 - [[metricas]] — Métricas ganham valor quando estatisticamente válidas
 - [[teste-ab]] — Testes A/B requerem relevância estatística para serem conclusivos
-- [[produtividade]] — Decisões rápidas são melhores quando baseadas em dados confiáveis
+- [[wiki/concepts/produtividade]] — Decisões rápidas são melhores quando baseadas em dados confiáveis
 - [[relevancia-estatistica]] — (mesma página — autorreferência OK em wiki)
 
 ## Quando Considerar Dados Confiáveis
@@ -46,12 +46,12 @@ Um teste A/B tem relevância estatística quando:
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 23 - Lapidação]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 024]]
-- [[raw/Anotações/BC - Framework Ciclo 1]]
-- [[raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
-- [[raw/Anotações/Relevância Estatística.md]]
-- [[raw/Anotações/BC - Perguntas e Respostas]]
+- [[BC - Aula 23 - Lapidação]]
+- [[BC - Checkpoint do Conhecimento 024]]
+- [[BC - Framework Ciclo 1]]
+- [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
+- [[Relevância Estatística]]
+- [[BC - Perguntas e Respostas]]
 
 ## Notas
 

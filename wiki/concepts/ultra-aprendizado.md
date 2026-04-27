@@ -17,7 +17,7 @@ status: stub
 
 - [[aprendizado]] — Ultra-aprendizado é uma forma intensificada de aprendizado
 - [[segundo-cerebro]] — O segundo cérebro suporta ultra-aprendizado ao organizar conhecimento
-- [[produtividade]] — Produtividade no aprendizado é o foco do método
+- [[wiki/concepts/produtividade]] — Produtividade no aprendizado é o foco do método
 
 ## Os 9 Princípios do Ultra-aprendizado (Scott H Young)
 
@@ -40,7 +40,7 @@ status: stub
 ## Fontes
 
 - [[raw/Recursos/Livros/Ultra-aprendizado.md]]
-- [[raw/Anotações/BC - Ação 01]] ( Bootcamp inicia com Ultra-aprendizado)
+- [[BC - Ação 01]] ( Bootcamp inicia com Ultra-aprendizado)
 - [[raw/.archive/diario-2025/2025-04-09]] (estudo do livro Ultra-aprendizado)
 
 ## Notas

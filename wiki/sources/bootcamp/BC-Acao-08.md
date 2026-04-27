@@ -65,4 +65,4 @@ Calcular o Total Addressable Market (TAM) do mercado de prestação de serviços
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 08]]
+[[BC - Ação 08]]

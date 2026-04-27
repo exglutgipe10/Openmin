@@ -51,4 +51,4 @@ status: draft
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 05]]
+[[BC - Ação 05]]

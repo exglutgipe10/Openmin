@@ -31,10 +31,10 @@ status: stub
 
 ## Fontes
 
-- [[raw/Anotações/Automações.md]]
-- [[raw/Anotações/Stack Digital.md]]
+- [[Automações]]
+- [[Stack Digital]]
 - [[wiki/sources/campanhas/N8N-Workflows]]
 
 ## Notas
 
-Relacionado a `Sistemas de Workflow` em `Automações.md` e `Stack Digital.md`. Veja também [[n8n]] para workflows de automação visual.
+Relacionado a `Sistemas de Workflow` em `Automações.md` e `Stack Digital.md`. Veja também [[N8N]] para workflows de automação visual.

@@ -71,5 +71,5 @@ Terceira fase do método. Momento de **aumentar significativamente o investiment
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 24 - Escala]]
-[[raw/Anotações/Transcrição - BC - Aula 24 - Escala]]
+[[BC - Aula 24 - Escala]]
+[[Transcrição - BC - Aula 24 - Escala]]

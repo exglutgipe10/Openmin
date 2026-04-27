@@ -71,4 +71,4 @@ Participar dos Encontros Semanais na Comunidade do Discord (segundas e quartas �
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 11]]
+[[BC - Ação 11]]

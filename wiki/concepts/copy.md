@@ -24,9 +24,9 @@ Arte e técnica de escrever texto persuasivo para vender produtos, serviços ou 
 
 ## Fontes Principais
 
-- [[raw/Anotações/BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting.md]]
-- [[raw/Anotações/Módulo - Copywriting, Oferta e Produtos.md]]
-- [[raw/Anotações/MM - AIDA e STORYTALLING.md]]
+- [[BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
+- [[Módulo - Copywriting, Oferta e Produtos]]
+- [[MM - AIDA e STORYTALLING]]
 
 ## Notas
 

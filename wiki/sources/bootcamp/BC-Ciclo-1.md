@@ -80,4 +80,4 @@ O que separa o Growth Advisor de profissionais tradicionais:
 
 ## Fonte
 
-[[raw/Anotações/BC - Ciclo 1]]
+[[BC - Ciclo 1]]

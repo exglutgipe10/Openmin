@@ -100,4 +100,4 @@ Apresentação comercial (pitch) é o momento estruturado onde você comunica:
 - [[wiki/concepts/escuta]] — Escuta (usar linguagem do cliente na apresentação)
 - [[wiki/concepts/orcamento]] — Orçamento (parte da apresentação comercial)
 - [[wiki/concepts/proposta-comercial]] — Proposta Comercial (documento pós-apresentação)
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Apresentação no Ciclo 1
+- [[BC - Framework Ciclo 1]] — Apresentação no Ciclo 1

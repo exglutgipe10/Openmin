@@ -92,5 +92,5 @@ No ciclo comercial BC, credibilidade é construída ao longo do funil:
 - [[wiki/concepts/entrega]] — Entrega (resultados reais confirmam ou destroem credibilidade)
 - [[wiki/concepts/apresentacao]] — Apresentação (credibilidade demonstrada)
 - [[wiki/sources/Livros-Vendas-Persuasao]] — The Sales Bible (Gitomer) — credibilidade em vendas
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Credibilidade no ciclo BC
+- [[BC - Framework Ciclo 1]] — Credibilidade no ciclo BC
 - [[raw/Anotações/BC - Live 5]] — Autoridade e credibilidade no marketing digital

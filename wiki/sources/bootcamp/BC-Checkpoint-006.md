@@ -40,4 +40,4 @@ Checkpoint sobre as 5 etapas do fluxo de vendas estratégico (Descoberta, Atraç
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 006]]
+[[BC - Checkpoint do Conhecimento 006]]

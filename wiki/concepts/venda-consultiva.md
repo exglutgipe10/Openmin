@@ -24,8 +24,8 @@ Metodologia de vendas onde o profissional primeiro compreende profundamente a si
 
 ## Fontes Principais
 
-- [[raw/Anotações/Venda Consultiva Baseada em Contexto.md]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 027.md]]
+- [[Venda Consultiva Baseada em Contexto]]
+- [[BC - Checkpoint do Conhecimento 027]]
 
 ## Notas
 

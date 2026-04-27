@@ -66,7 +66,7 @@ Isso garante que não há ruído de comunicação entre quem solicita e quem cri
 
 ## Fonte
 
-[[raw/Anotações/Briefing de Conteúdo]]
+[[Briefing de Conteúdo]]
 
 ## Backlinks
 

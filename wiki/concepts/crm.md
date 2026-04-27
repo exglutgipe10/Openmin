@@ -84,7 +84,7 @@ O stack inclui:
 
 ## Fonte
 
-- [[raw/Anotações/CRM (Customer Relationship Management)]] — Fonte primária
+- [[CRM (Customer Relationship Management)]] — Fonte primária
 
 ## Backlinks
 

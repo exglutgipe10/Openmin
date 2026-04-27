@@ -49,7 +49,7 @@ Imagine que seu negócio é um balde e seus clientes são a água. Você pode ga
 
 ## 🛠️ APLICAÇÃO IMEDIATA
 
-**Hoje você pode:** Mapear a jornada de um cliente atual usando os 5 A's (Assimilação, Atração, Arregimentação, Ação, Apologia). Ele já se tornou um defensor da sua marca? Se não, o que falta para que ele chegue lá? **Esta semana:** Identifique um cliente e desenhe uma estratégia de "Extração" para ele. Existe uma oportunidade para ele vender mais vezes para a base de clientes que você já ajudou a construir? Apresente essa ideia. **Conecta com:** [[BC - Aula 06 - O método de 4 etapas para vender através da internet|método de 4 etapas]]| [[BC - Live 4. Jornada do Consumidor|jornada do consumidor]] |[[funil de vendas]]`
+**Hoje você pode:** Mapear a jornada de um cliente atual usando os 5 A's (Assimilação, Atração, Arregimentação, Ação, Apologia). Ele já se tornou um defensor da sua marca? Se não, o que falta para que ele chegue lá? **Esta semana:** Identifique um cliente e desenhe uma estratégia de "Extração" para ele. Existe uma oportunidade para ele vender mais vezes para a base de clientes que você já ajudou a construir? Apresente essa ideia. **Conecta com:** [[BC - Aula 06 - O método de 4 etapas para vender através da internet|método de 4 etapas]]| [[BC - Live 4. Jornada do Consumidor|jornada do consumidor]] |[[Funil de Vendas]]`
 
 ## 🔄 REEXPLICAÇÃO ALTERNATIVA
 

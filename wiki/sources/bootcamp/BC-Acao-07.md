@@ -57,4 +57,4 @@ Se chegou até aqui e finalizou as primeiras 7 ações, assistir a primeira aula
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 07]]
+[[BC - Ação 07]]

@@ -65,5 +65,5 @@ Você não compra só a carne e o pão. Você compra o conjunto: embalagem, refr
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 11 - Definição de produto e por quê entender isso]]
-[[raw/Anotações/Transcrição - BC - Aula 11 - Definição de produto e por quê entender isso]]
+[[BC - Aula 11 - Definição de produto e por quê entender isso]]
+[[Transcrição - BC - Aula 11 - Definição de produto e por quê entender isso]]

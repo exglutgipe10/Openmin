@@ -15,7 +15,7 @@ status: stub
 
 ## Conceitos-Chave
 
-- [[neuromarketing]] — Neuromarketing é uma aplicação direta da psicologia do consumidor
+- [[wiki/concepts/neuromarketing]] — Neuromarketing é uma aplicação direta da psicologia do consumidor
 - [[gatilhos-mentais]] — Gatilhos são ferramentas da psicologia do consumidor em ação
 - [[jornada-do-consumidor]] — A jornada é o mapa comportamental do consumidor
 - [[percepcao]] — Percepção é o filtro pelo qual o consumidor processa mensagens
@@ -30,9 +30,9 @@ status: stub
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 02 - Fundamentos de marketing]]
-- [[raw/Anotações/BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
-- [[raw/Anotações/Captura Inteligente de Leads]]
+- [[BC - Aula 02 - Fundamentos de marketing]]
+- [[BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
+- [[Captura Inteligente de Leads]]
 - [[raw/1. Projetos/Marketing e Vendas/EVD/Aqui primeiro/A Ferramenta Mais Importante do Jogo]]
 
 ## Notas

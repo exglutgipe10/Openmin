@@ -88,7 +88,7 @@ No N8N, o nó **HTTP Request** permite:
 
 ## Fonte
 
-- [[raw/Anotações/API (Interface de Programação de Aplicações)]] — Fonte primária
+- [[API (Interface de Programação de Aplicações)]] — Fonte primária
 
 ## Backlinks
 

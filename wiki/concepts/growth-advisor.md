@@ -80,7 +80,7 @@ Implementar rápido, coletar feedback real do mercado. "O plano existe para ser 
 
 ## Fonte
 
-- [[raw/Anotações/Growth Advisor]] — Fonte primária (BootCamp)
+- [[Growth Advisor]] — Fonte primária (BootCamp)
 - [[wiki/sources/Guia-Essencial-Growth-Advisor]] — Quiz e gabarito
 - [[wiki/sources/Metodo-4-Etapas]] — Método 4 etapas
 - [[wiki/sources/Equacao-Persuasao-PIRE]] — Framework de persuasão

@@ -62,4 +62,4 @@ Conceito Original:
 
 - [[cinco-as-marketing]] — Os 5 A's de Kotler são o framework central desta aula
 - [[marketing-4-0]] — Contexto estratégico do modelo 5 A's no marketing moderno
-- [[neuromarketing]] — Prova social e comportamento do consumidor na Arguição
+- [[raw/Anotações/Neuromarketing]] — Prova social e comportamento do consumidor na Arguição

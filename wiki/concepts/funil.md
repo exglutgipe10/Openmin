@@ -45,7 +45,7 @@ Ver [[wiki/concepts/funil-de-vendas]] para o conceito completo com modelo AIDA e
 
 ## Fontes
 
-- [[raw/Anotações/Funil de Vendas]]
-- [[raw/Anotações/MM- Funil de Vendas]]
+- [[Funil de Vendas]]
+- [[MM- Funil de Vendas]]
 - [[raw/Anotações/BC - O funil de vendas como um guia do seu trabalho]]
-- [[raw/Anotações/Funil de Vendas Inbound vs Tradicional]]
+- [[Funil de Vendas Inbound vs Tradicional]]

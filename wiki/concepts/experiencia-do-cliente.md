@@ -55,4 +55,4 @@ Cada etapa da jornada do consumidor deixa uma impressão. A **soma dessas impres
 
 ## Fonte
 
-- [[raw/Anotações/Experiência do Cliente]]
+- [[Experiência do Cliente]]

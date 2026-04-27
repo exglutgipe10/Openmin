@@ -26,9 +26,9 @@ Material educacionais, informativos ou entretenimento criado para atrair, engaja
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - Conteúdo de Qualificação.md]]
-- [[raw/Anotações/Briefing de Conteúdo.md]]
-- [[raw/Anotações/BC - Guia prático - Ciclo 2 Introdução - Parte 1.md]]
+- [[MM - Conteúdo de Qualificação]]
+- [[Briefing de Conteúdo]]
+- [[BC - Guia prático - Ciclo 2 Introdução - Parte 1]]
 
 ## Notas
 

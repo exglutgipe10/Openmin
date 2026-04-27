@@ -11,7 +11,7 @@ Criado: 2025-04-25T21:14:25-03:00
 
 ## 💡 Explicação Simplificada
 
-No **[[Marketing 4.0]]**, Philip Kotler propôs o modelo dos **5 As** para explicar a **jornada do consumidor** adaptada à era digital.  
+No **[[raw/Anotações/Marketing 4.0]]**, Philip Kotler propôs o modelo dos **5 As** para explicar a **jornada do consumidor** adaptada à era digital.  
 Esses cinco passos descrevem como uma pessoa passa de desconhecer uma marca a se tornar seu defensor.
 
 ---

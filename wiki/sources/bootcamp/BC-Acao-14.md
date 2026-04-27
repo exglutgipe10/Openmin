@@ -52,4 +52,4 @@ Após 14 dias rigorosos, o profissional que seguiu o guia:
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 14]]
+[[BC - Ação 14]]

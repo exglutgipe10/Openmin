@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Recursos/Modelos/Livro.md",
+                "file": "raw/Anotações/2026-04-26.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Livro"
+              "title": "2026-04-26"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Recursos/Modelos/Livro.md",
+                "file": "raw/Anotações/2026-04-26.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Livro"
+              "title": "Gráfico de 2026-04-26"
             }
           },
           {
@@ -236,9 +236,15 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Anotações/2026-04-25.md",
+    "raw/Diário/2026-04-24.md",
+    "raw/Diário/2026-04-23.md",
+    "raw/Anotações/2026-04-26.md",
+    "raw/Diário/2026-04-27.md",
+    "raw/Recursos/Modelos/BlackCamp - Dia.md",
+    "raw/Recursos/Modelos/Livro.md",
     "raw/Recursos/Links-Referencia.md",
     "wiki/sources/bootcamp/BC-Aula-29.md",
-    "raw/Recursos/Modelos/BlackCamp - Dia.md",
     "wiki/concepts/landing-page.md",
     "wiki/concepts/contrato.md",
     "wiki/concepts/valor-percebido-vs-entregue.md",
@@ -256,12 +262,6 @@
     "wiki/concepts/sistemas-workflow.md",
     "wiki/concepts/produtividade.md",
     "wiki/concepts/oratoria.md",
-    "wiki/concepts/credibilidade.md",
-    "wiki/concepts/confianca.md",
-    "wiki/concepts/relacionamento.md",
-    "wiki/concepts/follow-up.md",
-    "wiki/concepts/proposta.md",
-    "wiki/concepts/apresentacao.md",
     "raw/_debug_snippet.txt",
     "raw/Anotações/sedgIrsAs",
     "raw/Anotações/sedSN9VSL",

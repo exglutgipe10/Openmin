@@ -41,4 +41,4 @@ Checkpoint sobre a estrutura da Jornada do Consumidor em 5 etapas: Descoberta, A
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 005]]
+[[BC - Checkpoint do Conhecimento 005]]

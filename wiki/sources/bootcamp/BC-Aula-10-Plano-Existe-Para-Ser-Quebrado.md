@@ -62,5 +62,5 @@ Ambos os princípios priorizam **ação rápida baseada em feedback real**, não
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
-[[raw/Anotações/Transcrição - BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
+[[BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]
+[[Transcrição - BC - Aula 10 - Princípio Nº2 - O Plano existe para ser Quebrado]]

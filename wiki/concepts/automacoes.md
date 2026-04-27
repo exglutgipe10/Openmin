@@ -40,4 +40,4 @@ A [[wiki/concepts/lei-pareto-cubica]] diz: automatizar o 80% (zona de merda) par
 
 ## Fonte
 
-- [[raw/Anotações/Automações]]
+- [[Automações]]

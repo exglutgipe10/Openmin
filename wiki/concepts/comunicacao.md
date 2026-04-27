@@ -24,8 +24,8 @@ Capacidade de transmitir mensagens de forma clara, persuasiva e estratégica par
 
 ## Fontes Principais
 
-- [[raw/Anotações/Comunicação Magnética.md]]
-- [[raw/Anotações/A Nova Comunicação IA.md]]
+- [[Comunicação Magnética]]
+- [[A Nova Comunicação IA]]
 
 ## Notas
 

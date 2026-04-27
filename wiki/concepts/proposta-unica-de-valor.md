@@ -70,7 +70,7 @@ A PUV é central para:
 
 ## Fonte
 
-- [[raw/Anotações/Proposta única de valor]] — Fonte primária
+- [[Proposta única de valor]] — Fonte primária
 
 ## Backlinks
 

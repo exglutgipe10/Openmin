@@ -57,4 +57,4 @@ Ver [[wiki/concepts/cinco-as-marketing]] — inclui apologia como etapa final.
 
 ## Fonte
 
-- [[raw/Anotações/Funil de Vendas]]
+- [[Funil de Vendas]]

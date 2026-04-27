@@ -50,7 +50,7 @@ Nosso cérebro adora atalhos. Em vez de pensar demais em cada decisão, ele usa 
 
 ## Fonte
 
-[[raw/Anotações/Gatilhos Mentais]]
+[[Gatilhos Mentais]]
 
 ## Backlinks
 

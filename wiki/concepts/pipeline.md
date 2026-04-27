@@ -55,7 +55,7 @@ Diferença:
 
 ## Fontes
 
-- [[raw/Anotações/WVE - Workshop Vendas de Elite]]
-- [[raw/Anotações/BC - Ciclo 1]]
+- [[WVE - Workshop Vendas de Elite]]
+- [[BC - Ciclo 1]]
 - [[raw/1. Projetos/backend/crm/schema.sql]]
-- [[raw/Anotações/Funil de Vendas]]
+- [[Funil de Vendas]]

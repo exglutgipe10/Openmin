@@ -64,5 +64,5 @@ Segunda fase do método. Usada para **testar pequenas variações** do criativo 
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 23 - Lapidação]]
-[[raw/Anotações/Transcrição - BC - Aula 23 - Lapidação]]
+[[BC - Aula 23 - Lapidação]]
+[[Transcrição - BC - Aula 23 - Lapidação]]

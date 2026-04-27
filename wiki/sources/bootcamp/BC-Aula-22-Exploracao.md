@@ -63,5 +63,5 @@ Encontrar um **criativo que traz resultado real a um custo financeiramente viáv
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 22 - Exploração]]
-[[raw/Anotações/Transcrição - BC - Aula 22 - Exploração]]
+[[BC - Aula 22 - Exploração]]
+[[Transcrição - BC - Aula 22 - Exploração]]

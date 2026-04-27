@@ -64,6 +64,6 @@ Conceito Original:
 
 ## 🌉 Conexões
 
-- [[neuromarketing]] — Estrutura de persuasão 4P's e gatilhos mentais
+- [[raw/Anotações/Neuromarketing]] — Estrutura de persuasão 4P's e gatilhos mentais
 - [[proposta-unica-de-valor]] — Promessa única dentro da equação de persuasão
 - [[cinco-as-marketing]] — Prova social como parte da prova inquestionável

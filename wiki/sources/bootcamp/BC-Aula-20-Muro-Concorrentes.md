@@ -74,5 +74,5 @@ Criar um muro **não é esconder sua oferta**, e sim **elevar o custo para copia
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 20 - Criando um muro para os seus concorrentes]]
-[[raw/Anotações/Transcrição - BC - Aula 20 - Criando um muro para os seus concorrentes]]
+[[BC - Aula 20 - Criando um muro para os seus concorrentes]]
+[[Transcrição - BC - Aula 20 - Criando um muro para os seus concorrentes]]

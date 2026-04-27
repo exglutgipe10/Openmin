@@ -93,7 +93,7 @@ A prova social é um dos 6 princípios de persuasão de Robert Cialdini:
 
 ## Fonte
 
-- [[raw/Anotações/Influência e Prova Social]] — Fonte primária
+- [[Influência e Prova Social]] — Fonte primária
 
 ## Backlinks
 

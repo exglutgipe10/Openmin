@@ -40,4 +40,4 @@ Avaliação focada do checkpoint sobre os 5 A's do Marketing de Kotler — atra�
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 002]]
+[[BC - Checkpoint do Conhecimento 002]]

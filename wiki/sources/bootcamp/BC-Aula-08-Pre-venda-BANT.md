@@ -69,5 +69,5 @@ Aula sobre pré-venda usando o framework BANT para filtrar leads antes de marcar
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 08 - Pré-venda (BANT)]]
-[[raw/Anotações/Transcrição - BC - Aula 08 - Pré-venda (BANT)]]
+[[BC - Aula 08 - Pré-venda (BANT)]]
+[[Transcrição - BC - Aula 08 - Pré-venda (BANT)]]

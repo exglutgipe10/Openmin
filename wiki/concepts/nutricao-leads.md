@@ -25,8 +25,8 @@ Processo de construir relacionamento progressivo com leads ao longo do tempo atr
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - Conteúdo de Qualificação.md]]
-- [[raw/Anotações/Funil de Vendas Inbound vs Tradicional.md]]
+- [[MM - Conteúdo de Qualificação]]
+- [[Funil de Vendas Inbound vs Tradicional]]
 
 ## Notas
 

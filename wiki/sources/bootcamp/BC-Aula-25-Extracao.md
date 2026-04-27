@@ -72,5 +72,5 @@ Você fez todo o esforço para abrir o poço. Agora, em vez de cavar outro, voc�
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 25 - Extração]]
-[[raw/Anotações/Transcrição - BC - Aula 25 - Extração]]
+[[BC - Aula 25 - Extração]]
+[[Transcrição - BC - Aula 25 - Extração]]

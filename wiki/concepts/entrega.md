@@ -61,7 +61,7 @@ A **Extração** (última etapa) é onde happens the entrega e coleta de resulta
 
 ## Fontes
 
-- [[raw/Anotações/BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
-- [[raw/Anotações/BC - Aula 25 - Extração]]
-- [[raw/Anotações/Valor percebido x Complexidade de Entrega]]
-- [[raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
+- [[BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
+- [[BC - Aula 25 - Extração]]
+- [[Valor percebido x Complexidade de Entrega]]
+- [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]

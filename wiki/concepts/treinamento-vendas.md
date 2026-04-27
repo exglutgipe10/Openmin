@@ -35,9 +35,9 @@ status: stub---
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 03 - O funil de vendas como um guia do seu trabalho]]
-- [[raw/Anotações/BC - Live 36. Como treinar um time comercial]]
-- [[raw/Anotações/Persona com Gemini 1206]] (seção sobre treinamento de vendas)
+- [[BC - Aula 03 - O funil de vendas como um guia do seu trabalho]]
+- [[BC - Live 36. Como treinar um time comercial]]
+- [[Persona com Gemini 1206]] (seção sobre treinamento de vendas)
 - [[wiki/sources/WVE-Workshop-Vendas-Resumo]]
 
 ## Notas

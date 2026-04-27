@@ -40,7 +40,7 @@ Exploração → Lapidação → Escala → Extração
 
 A **produção** acontece na etapa de **Lapidação** (entendimento profundo do cliente) e **Escala** (execução em volume).
 
-Ver [[raw/Anotações/BC - Aula 23 - Lapidação]] e [[raw/Anotações/BC - Aula 24 - Escala]].
+Ver [[BC - Aula 23 - Lapidação]] e [[BC - Aula 24 - Escala]].
 
 ## Backlinks
 
@@ -51,6 +51,6 @@ Ver [[raw/Anotações/BC - Aula 23 - Lapidação]] e [[raw/Anotações/BC - Aula
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 23 - Lapidação]]
-- [[raw/Anotações/BC - Aula 24 - Escala]]
-- [[raw/Anotações/Valor percebido x Complexidade de Entrega]]
+- [[BC - Aula 23 - Lapidação]]
+- [[BC - Aula 24 - Escala]]
+- [[Valor percebido x Complexidade de Entrega]]

@@ -21,8 +21,8 @@ Conjunto de práticas para melhorar posicionamento de um site em buscas orgânic
 
 ## Fontes Principais
 
-- [[raw/Anotações/Manual do Marketing.md]]
-- [[raw/Anotações/BC - Aula 02 - Fundamentos de marketing.md]]
+- [[Manual do Marketing]]
+- [[BC - Aula 02 - Fundamentos de marketing]]
 
 ## Notas
 

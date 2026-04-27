@@ -62,4 +62,4 @@ Lead envia mensagem → EvolutionAPI → n8n workflow → [IA evaluation] → re
 
 ## Fonte
 
-- [[raw/Anotações/Automação de Atendimento]]
+- [[Automação de Atendimento]]

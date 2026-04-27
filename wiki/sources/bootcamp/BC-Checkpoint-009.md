@@ -39,4 +39,4 @@ Avaliação focada do checkpoint sobre a linha do tempo do projeto (pré-venda, 
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 009]]
+[[BC - Checkpoint do Conhecimento 009]]

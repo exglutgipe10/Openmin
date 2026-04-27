@@ -21,9 +21,9 @@ Canal de aquisição de tráfego onde o anunciante paga por cliques ou impressõ
 
 ## Fontes Principais
 
-- [[raw/Anotações/MM - Aquisição.md]]
+- [[MM - Aquisição]]
 - [[raw/1. Projetos/SQUADS/MIDIA-PAGA/config.md]]
-- [[raw/Anotações/MM - Growth Marketing.md]]
+- [[MM - Growth Marketing]]
 
 ## Notas
 

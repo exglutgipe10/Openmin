@@ -96,6 +96,6 @@ Confiança não é familiaridade. Você pode ser amigão do cliente e ele não c
 - [[wiki/concepts/integridade]] — Integridade (componente de behavioral trust)
 - [[wiki/concepts/venda-consultiva]] — Venda Consultiva (baseada em confiança)
 - [[wiki/concepts/prova-social]] — Prova Social (ferramenta de construir confiança)
-- [[raw/Anotações/Processo Comercial Consultivo]] — Confiança como característica principal
+- [[Processo Comercial Consultivo]] — Confiança como característica principal
 - [[raw/Anotações/BC - Live 28]] — Repertório — confiança como diferencial
 - [[raw/Recursos/Livros/A Bíblia de Vendas]] — Gitomer: confiança como fundamento

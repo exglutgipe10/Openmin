@@ -35,4 +35,4 @@ Módulo rascunho sobre compilação de áudios para estudo aprofundado dos conce
 
 ## Fonte
 
-[[raw/Anotações/Módulo - Áudios de Aprofundamento]]
+[[Módulo - Áudios de Aprofundamento]]

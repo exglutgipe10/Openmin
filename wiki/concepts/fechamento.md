@@ -92,4 +92,4 @@ O momento imediatamente após o "sim" é crítico:
 - [[wiki/concepts/escuta]] — Escuta (habilidade crítica para identificar sinais de fechamento)
 - [[wiki/concepts/follow-up]] — Follow-up (como fechar quem não fechou no momento)
 - [[wiki/sources/Livros-Vendas-Persuasao]] — The Sales Bible (Gitomer)
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Ciclo 1 BC
+- [[BC - Framework Ciclo 1]] — Ciclo 1 BC

@@ -66,4 +66,4 @@ As três perguntas que norteiam o atendimento diário: (1) O que fiz ontem? (2) 
 - [[gestao-de-resultados]] — Framework das 3 perguntas
 - [[atendimento-claro]] — Reflexão diária
 - [[Metodo-4-Etapas]] — Gestão ágil
-- [[scrum]] — Origem do framework (Jeff Sutherland)
+- [[Scrum]] — Origem do framework (Jeff Sutherland)

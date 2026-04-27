@@ -90,5 +90,5 @@ Proposta comercial é o documento escrito que formaliza o que foi discutido verb
 - [[wiki/concepts/negociacao]] — Negociação (proposta é negociada)
 - [[wiki/concepts/contrato]] — Contrato (proposta vira contrato quando fechada)
 - [[wiki/concepts/orcamento]] — Orçamento (parte da proposta)
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Proposta no Ciclo 1 BC
+- [[BC - Framework Ciclo 1]] — Proposta no Ciclo 1 BC
 - [[raw/Anotações/BC - Live 55]] — Etapas de um contrato de R$ 3.000 — a proposta faz parte

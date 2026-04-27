@@ -59,5 +59,5 @@ Esta abordagem é **racional, conceitual e atualizável**: mesmo que as ferramen
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 21 - Introdução ao Método das 4 Etapas]]
-[[raw/Anotações/Transcrição - BC - Aula 21 - Introdução ao Método das 4 Etapas]]
+[[BC - Aula 21 - Introdução ao Método das 4 Etapas]]
+[[Transcrição - BC - Aula 21 - Introdução ao Método das 4 Etapas]]

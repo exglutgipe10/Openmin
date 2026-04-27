@@ -42,4 +42,4 @@ Pessoa não-técnica que cria soluções tecnológicas sem depender de TI. Muito
 
 ## Fonte
 
-- [[raw/Anotações/No-Code]]
+- [[No-Code]]

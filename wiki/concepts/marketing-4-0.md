@@ -88,7 +88,7 @@ Modelo da jornada do consumidor na era da conectividade:
 - [[wiki/sources/Equacao-Persuasao-PIRE]] — Framework de persuasão PIRE
 - [[wiki/sources/Metodo-4-Etapas]] — Método de 4 etapas (Exploração, Lapidação, Escala, Extração)
 - [[raw/Anotações/Marketing 4.0]] — Fonte primária
-- [[raw/Anotações/Philip Kotler, Hermawan Kartajaya, Iwan Setiawan]] — Fonte complementar
+- [[Philip Kotler, Hermawan Kartajaya, Iwan Setiawan]] — Fonte complementar
 
 ## Backlinks
 

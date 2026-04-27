@@ -70,4 +70,4 @@ Ler artigo: "Análise SWOT: o que é e como usá-la com exemplos"
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 12]]
+[[BC - Ação 12]]

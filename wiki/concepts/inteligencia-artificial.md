@@ -58,4 +58,4 @@ Ela não "entende" como nós entendemos, mas sim **reconhece padrões** e execut
 
 ## Fonte
 
-- [[raw/Anotações/Inteligência Artificial]]
+- [[Inteligência Artificial]]

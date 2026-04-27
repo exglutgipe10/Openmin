@@ -68,4 +68,4 @@ Fluxo de caixa é o **pulmão da empresa** — não é o quanto o cliente conseg
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 001]]
+[[BC - Checkpoint do Conhecimento 001]]

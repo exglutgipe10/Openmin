@@ -74,5 +74,5 @@ Uma mesa com 4 pernas. Se uma quebra, a mesa desaba. A estabilidade da oferta de
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
-[[raw/Anotações/Transcrição - BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
+[[BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
+[[Transcrição - BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]

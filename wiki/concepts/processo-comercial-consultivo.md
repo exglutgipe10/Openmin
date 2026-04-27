@@ -62,7 +62,7 @@ Abordagem de vendas onde o vendedor atua como **consultor especialista**, não c
 
 ## Fonte
 
-[[raw/Anotações/Processo Comercial Consultivo]]
+[[Processo Comercial Consultivo]]
 
 ## Backlinks
 

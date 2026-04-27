@@ -63,5 +63,5 @@ ROI alto com pouco investimento = balde pequeno que enche rápido mas não resol
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 16 - Boas margens e o por quê só o ROI não importa]]
-[[raw/Anotações/Transcrição - BC - Aula 16 - Boas Margens e Por Que Só o ROI Não Importa]]
+[[BC - Aula 16 - Boas margens e o por quê só o ROI não importa]]
+[[Transcrição - BC - Aula 16 - Boas Margens e Por Que Só o ROI Não Importa]]

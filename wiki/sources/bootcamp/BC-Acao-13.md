@@ -44,4 +44,4 @@ Elaborar um planejamento para:
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 13]]
+[[BC - Ação 13]]

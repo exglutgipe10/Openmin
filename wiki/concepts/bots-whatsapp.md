@@ -45,4 +45,4 @@ Lead envia mensagem → EvolutionAPI → n8n workflow → [IA evaluation] → re
 
 ## Fonte
 
-- [[raw/Anotações/Bots de WhatsApp]]
+- [[Bots de WhatsApp]]

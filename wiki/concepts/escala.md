@@ -37,7 +37,7 @@ Exploração → Lapidação → Escala → Extração
 
 **Escala** é a terceira etapa — onde o processo validado na Lapidação é replicado em volume para gerar resultados significativos.
 
-Ver [[raw/Anotações/BC - Aula 24 - Escala]] e [[raw/Anotações/Transcrição - BC - Aula 24 - Escala]].
+Ver [[BC - Aula 24 - Escala]] e [[Transcrição - BC - Aula 24 - Escala]].
 
 ## Vetores de Escala
 
@@ -56,6 +56,6 @@ Ver [[raw/Anotações/BC - Aula 24 - Escala]] e [[raw/Anotações/Transcrição 
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 24 - Escala]]
-- [[raw/Anotações/Transcrição - BC - Aula 24 - Escala]]
-- [[raw/Anotações/BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
+- [[BC - Aula 24 - Escala]]
+- [[Transcrição - BC - Aula 24 - Escala]]
+- [[BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]

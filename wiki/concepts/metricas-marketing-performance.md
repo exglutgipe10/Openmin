@@ -51,10 +51,10 @@ status: stub---
 
 ## Fontes
 
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 003]]
-- [[raw/Anotações/Módulo - Geração de Resultados]]
-- [[raw/Anotações/WVE - Workshop Vendas de Elite]]
-- [[raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
+- [[BC - Checkpoint do Conhecimento 003]]
+- [[Módulo - Geração de Resultados]]
+- [[WVE - Workshop Vendas de Elite]]
+- [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
 
 ## Notas
 

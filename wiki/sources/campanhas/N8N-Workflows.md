@@ -78,7 +78,7 @@ O projeto de prospecção para ópticas MG utiliza n8n extensivamente:
 
 ## Fonte
 
-[[raw/Anotações/N8N]]
+[[N8N]]
 
 ## Backlinks
 

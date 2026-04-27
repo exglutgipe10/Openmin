@@ -45,11 +45,11 @@ status: draft---
 
 ## Fontes
 
-- [[raw/Anotações/Abordagem Consultiva em Vendas.md]]
-- [[raw/Anotações/Venda Consultiva Baseada em Contexto.md]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 004]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 007]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 012]]
+- [[Abordagem Consultiva em Vendas]]
+- [[Venda Consultiva Baseada em Contexto]]
+- [[BC - Checkpoint do Conhecimento 004]]
+- [[BC - Checkpoint do Conhecimento 007]]
+- [[BC - Checkpoint do Conhecimento 012]]
 - [[wiki/sources/cinco-as-marketing]] (Kotler — abordagem consultiva integrada)
 
 ## Notas

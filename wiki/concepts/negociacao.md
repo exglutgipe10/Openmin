@@ -85,4 +85,4 @@ Não ceder → Entender a objeção → Reframing de valor → Concessão com tr
 - [[wiki/concepts/contrato]] — Contrato (resultado da negociação bem-sucedida)
 - [[wiki/concepts/orcamento]] — Orçamento (negociação de valores)
 - [[wiki/sources/Livros-Vendas-Persuasao]] — The Sales Bible (Gitomer)
-- [[raw/Anotações/BC - Framework Ciclo 1]] — Ciclo 1 BC: Gestão e Geração de Resultados
+- [[BC - Framework Ciclo 1]] — Ciclo 1 BC: Gestão e Geração de Resultados

@@ -38,4 +38,4 @@ Módulo rascunho sobre estrutura e execução de lives semanais para engajamento
 
 ## Fonte
 
-[[raw/Anotações/Módulo - Lives Semanais]]
+[[Módulo - Lives Semanais]]

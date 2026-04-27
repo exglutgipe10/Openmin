@@ -91,6 +91,6 @@ Não existe uma fórmula, não existe uma equação mais do que isto. Já é uma
 
 E esse foi só o primeiro ponto do nosso checklist de 8 passos. Os outros não são tão grandes assim, talvez um ou outro que seja, mas este é o primeiro e provavelmente um dos mais importantes, principalmente no que se refere à composição da oferta, daquilo que é o conjunto de coisas que a gente vai utilizar para mostrar para o cliente do nosso cliente o que estamos oferecendo e fazer com que ele de fato consiga comprar, fazer com que teu cliente consiga realmente vender para o maior número possível de pessoas.
 ## ἰb Conexões
-- [[neuromarketing]] — Equação de persuasião
+- [[raw/Anotações/Neuromarketing]] — Equação de persuasião
 - [[marketing-4-0]] — 4Ps de copywriting
 - [[proposta-unica-de-valor]] — Proposta única de valor

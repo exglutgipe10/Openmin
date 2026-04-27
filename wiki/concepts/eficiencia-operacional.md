@@ -16,7 +16,7 @@ status: draft
 ## Conceitos-Chave
 
 - [[processo]] — Eficiência operacional emerge de processos bem definidos
-- [[produtividade]] — Eficiência é produtividade em escala organizacional
+- [[wiki/concepts/produtividade]] — Eficiência é produtividade em escala organizacional
 - [[automacao-de-atendimento]] — Automação é um vetor de eficiência operacional
 - [[gestao-de-resultados]] — Eficiência operacional serve à gestão de resultados
 
@@ -36,9 +36,9 @@ status: draft
 
 ## Fontes
 
-- [[raw/Anotações/Eficiência Operacional.md]]
-- [[raw/Anotações/Automação de Atendimento.md]]
-- [[raw/Anotações/Citizen Developer.md]]
+- [[Eficiência Operacional]]
+- [[Automação de Atendimento]]
+- [[Citizen Developer]]
 
 ## Notas
 

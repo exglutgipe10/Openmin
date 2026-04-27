@@ -82,4 +82,4 @@ Método matemático para transformar trabalho subjetivo em processo estruturado 
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 09]]
+[[BC - Ação 09]]

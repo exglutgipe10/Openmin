@@ -50,7 +50,7 @@ Ver [[wiki/concepts/captacao-leads]], [[wiki/concepts/qualificacao-leads]] e [[w
 
 ## Fontes
 
-- [[raw/Anotações/MM - Aquisição]]
-- [[raw/Anotações/MM - Growth Marketing]]
-- [[raw/Anotações/BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
-- [[raw/Anotações/Captura Inteligente de Leads]]
+- [[MM - Aquisição]]
+- [[MM - Growth Marketing]]
+- [[BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
+- [[Captura Inteligente de Leads]]

@@ -73,5 +73,5 @@ R$ 5/mês → Familiarização → Venda de produto de R$ 2.500
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 18 - Potencial de venda de produtos auxiliares]]
-[[raw/Anotações/Transcrição - BC - Aula 18 -  Potencial de venda de produtos auxiliares]]
+[[BC - Aula 18 - Potencial de venda de produtos auxiliares]]
+[[Transcrição - BC - Aula 18 -  Potencial de venda de produtos auxiliares]]

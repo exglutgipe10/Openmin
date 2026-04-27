@@ -73,5 +73,5 @@ Mar imenso (TAM enorme), mas sem porto para atracar. Você sabe que há peixes, 
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 14 - Total Addressable Market (TAM)]]
-[[raw/Anotações/Transcrição - BC - Aula 14 - Total Addressable Market (TAM)]]
+[[BC - Aula 14 - Total Addressable Market (TAM)]]
+[[Transcrição - BC - Aula 14 - Total Addressable Market (TAM)]]

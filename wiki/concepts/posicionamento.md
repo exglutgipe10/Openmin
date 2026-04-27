@@ -25,8 +25,8 @@ Lugar mental que uma marca ocupa na mente do público-alvo. Define o que a empre
 
 ## Fontes Principais
 
-- [[raw/Anotações/Proposta única de valor.md]]
-- [[raw/Anotações/BC - Missão 1 - Construindo o Alicerce.md]]
+- [[Proposta única de valor]]
+- [[BC - Missão 1 - Construindo o Alicerce]]
 
 ## Notas
 

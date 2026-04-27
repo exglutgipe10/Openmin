@@ -38,7 +38,7 @@ Diferenças-chave:
 
 ## Modelo BC — Processo Comercial
 
-O [[raw/Anotações/BC - Ciclo 1]] define o processo de vendas em ciclos iterativos:
+O [[BC - Ciclo 1]] define o processo de vendas em ciclos iterativos:
 
 ```
 Exploração → Lapidação → Escala → Extração
@@ -55,7 +55,7 @@ Cada ciclo refina o entendimento do cliente e do problema antes de escalar a sol
 
 ## Fontes
 
-- [[raw/Anotações/BC - Ciclo 1]]
-- [[raw/Anotações/BC - Ciclo 2]]
-- [[raw/Anotações/Processo Comercial Consultivo]]
-- [[raw/Anotações/BC - Ação 01]]
+- [[BC - Ciclo 1]]
+- [[BC - Ciclo 2]]
+- [[Processo Comercial Consultivo]]
+- [[BC - Ação 01]]

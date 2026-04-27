@@ -90,7 +90,7 @@ Pareto³:           0.8% dos esforços → 51% dos resultados
 
 ## Fonte
 
-- [[raw/Anotações/LEI DE PARETO AO CUBO - INSIGHTS ESSENCIAIS]] — Fonte primária
+- [[LEI DE PARETO AO CUBO - INSIGHTS ESSENCIAIS]] — Fonte primária
 
 ## Backlinks
 

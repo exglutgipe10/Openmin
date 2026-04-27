@@ -57,4 +57,4 @@ Conceito Original:
 
 - [[proposta-unica-de-valor]] — Diferenciação frente a profissionais que fazem "o mesmo serviço"
 - [[atendimento-claro]] — Metáfora da balança e comunicação de valor
-- [[neuromarketing]] — Retorno vs. custo na percepção do cliente
+- [[raw/Anotações/Neuromarketing]] — Retorno vs. custo na percepção do cliente

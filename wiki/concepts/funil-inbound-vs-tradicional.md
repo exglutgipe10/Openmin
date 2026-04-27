@@ -56,7 +56,7 @@ A principal diferença é **quem inicia a interação:**
 
 ## Fonte
 
-- [[raw/Anotações/Funil de Vendas Inbound vs Tradicional]] — Fonte primária
+- [[Funil de Vendas Inbound vs Tradicional]] — Fonte primária
 
 ## Backlinks
 

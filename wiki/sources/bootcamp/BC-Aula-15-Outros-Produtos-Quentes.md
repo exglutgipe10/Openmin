@@ -66,5 +66,5 @@ Produtos de social media vendem bem (posts, artes, tráfego local), mas a maiori
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 15 - Outros produtos quentes no mercado]]
-[[raw/Anotações/Transcrição - BC - Aula 15 - Outros produtos quentes no mercado]]
+[[BC - Aula 15 - Outros produtos quentes no mercado]]
+[[Transcrição - BC - Aula 15 - Outros produtos quentes no mercado]]

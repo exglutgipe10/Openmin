@@ -78,4 +78,4 @@ Descrever um possível fluxo de 5 etapas para uma academia de.boxe, com:
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 04]]
+[[BC - Ação 04]]

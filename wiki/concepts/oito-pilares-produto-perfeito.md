@@ -68,7 +68,7 @@ Criar um **muro como barreira de entrada** para competidores. O diferencial comp
 
 ## Fonte
 
-[[raw/Anotações/Os 8 Pilares de um produto perfeito]]
+[[Os 8 Pilares de um produto perfeito]]
 
 ## Backlinks
 

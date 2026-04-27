@@ -48,11 +48,11 @@ status: draft
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 003]]
-- [[raw/Anotações/Valor percebido x Complexidade de Entrega.md]]
-- [[raw/Anotações/Precificação Estratégica de Serviços.md]]
-- [[raw/Anotações/Precificação Estratégica.md]]
+- [[BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
+- [[BC - Checkpoint do Conhecimento 003]]
+- [[Valor percebido x Complexidade de Entrega]]
+- [[Precificação Estratégica de Serviços]]
+- [[Precificação Estratégica]]
 
 ## Notas
 

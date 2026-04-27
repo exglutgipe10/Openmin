@@ -40,4 +40,4 @@ Checkpoint sobre a relação do cliente com o dinheiro: investimento vs. custo, 
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 007]]
+[[BC - Checkpoint do Conhecimento 007]]

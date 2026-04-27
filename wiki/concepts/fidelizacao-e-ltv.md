@@ -60,7 +60,7 @@ O valor financeiro total que um cliente gera durante todo o relacionamento com a
 
 ## Fonte
 
-[[raw/Anotações/Fidelização e LTV]]
+[[Fidelização e LTV]]
 
 ## Backlinks
 

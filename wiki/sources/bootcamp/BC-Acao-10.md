@@ -61,4 +61,4 @@ Por mais capaz que seja, existe um problema: o trabalho ainda é subjetivo para 
 
 ## Fonte
 
-[[raw/Anotações/BC - Ação 10]]
+[[BC - Ação 10]]

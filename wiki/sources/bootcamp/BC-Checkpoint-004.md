@@ -39,4 +39,4 @@ Checkpoint sobre a classificação de negócios por complexidade do funil — si
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 004]]
+[[BC - Checkpoint do Conhecimento 004]]

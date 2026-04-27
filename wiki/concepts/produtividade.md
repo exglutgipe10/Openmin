@@ -18,7 +18,7 @@ status: draft
 - [[gestao-de-resultados]] — A produtividade é um meio para a gestão de resultados
 - [[metodo-pomodoro]] — Técnica específica para manter foco e productivity
 - [[segundo-cerebro]] — O segundo cérebro potencializa produtividade ao reduzir atrito cognitivo
-- [[planejamento]] — Produtividade começa com planejamento (semanal, daily)
+- [[Planejamento]] — Produtividade começa com planejamento (semanal, daily)
 - [[processo]] — Processos otimizados ampliam produtividade sistematicamente
 
 ## Princípios
@@ -30,12 +30,12 @@ status: draft
 
 ## Fontes
 
-- [[raw/Anotações/BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
-- [[raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
-- [[raw/Anotações/Produtividade.md]]
+- [[BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS]]
+- [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
+- [[raw/Anotações/Produtividade]]
 - [[raw/Anotações/6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA]]
-- [[raw/Anotações/Automações.md]]
-- [[raw/Anotações/Dominando o Obsidian]]
+- [[Automações]]
+- [[Dominando o Obsidian]]
 
 ## Notas
 

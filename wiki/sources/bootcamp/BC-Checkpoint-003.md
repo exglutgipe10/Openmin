@@ -39,4 +39,4 @@ Checkpoint sobre o funil de vendas como ferramenta estratégica de trabalho. Ava
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 003]]
+[[BC - Checkpoint do Conhecimento 003]]

@@ -62,5 +62,5 @@ Primeiro princípio central: é mais eficiente **executar rápido, testar com o 
 
 ## Fonte
 
-[[raw/Anotações/BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
-[[raw/Anotações/Transcrição - BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
+[[BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]
+[[Transcrição - BC - Aula 09 - Princípio Nº1 - Velocidade de Execução]]

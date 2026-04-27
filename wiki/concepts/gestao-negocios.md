@@ -33,10 +33,10 @@ status: stub---
 
 ## Fontes
 
-- [[raw/Anotações/BC - Aula 01 - INTRODUÇÃO]]
-- [[raw/Anotações/BC - Checkpoint do Conhecimento 001]]
-- [[raw/Anotações/Growth Advisor.md]]
-- [[raw/Anotações/Transcrição - BC - Aula 01 - INTRODUÇÃO]]
+- [[BC - Aula 01 - INTRODUÇÃO]]
+- [[BC - Checkpoint do Conhecimento 001]]
+- [[Growth Advisor]]
+- [[Transcrição - BC - Aula 01 - INTRODUÇÃO]]
 
 ## Notas
 

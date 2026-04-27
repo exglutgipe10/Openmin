@@ -40,4 +40,4 @@ Checkpoint sobre o Método das 4 Etapas (Exploração, Lapidação, Escala, Extr
 
 ## Fonte
 
-[[raw/Anotações/BC - Checkpoint do Conhecimento 008]]
+[[BC - Checkpoint do Conhecimento 008]]
