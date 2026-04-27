@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Recursos/Modelos/📋 Planner Semanal.md",
+                "file": "raw/Recursos/Modelos/Missao-4K-Mensais.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📋 Planner Semanal"
+              "title": "Missao-4K-Mensais"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Recursos/Modelos/📋 Planner Semanal.md",
+                "file": "raw/Recursos/Modelos/Missao-4K-Mensais.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 📋 Planner Semanal"
+              "title": "Gráfico de Missao-4K-Mensais"
             }
           },
           {
@@ -234,10 +234,13 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "c7c1f5aa8144dba8",
+  "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
-    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
+    "raw/Aprendizados/Session-2026-04-27-1700.md",
+    "raw/Aprendizados",
     "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
+    "raw/Recursos/Modelos/📋 Planner Semanal.md",
+    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
     "raw/Recursos/Modelos/Planner Semanal.md",
     "raw/Diário/2026-04-27.md",
     "raw/Diário/2026-04-26.md",
@@ -261,8 +264,6 @@
     "wiki/concepts/contrato.md",
     "wiki/concepts/valor-percebido-vs-entregue.md",
     "wiki/concepts/relevancia-estatistica.md",
-    "wiki/concepts/atendimento-proativo.md",
-    "wiki/concepts/treinamento-comercial.md",
     "raw/_debug_snippet.txt",
     "raw/Anotações/sedgIrsAs",
     "raw/Anotações/sedSN9VSL",
@@ -272,7 +273,6 @@
     "raw/Anotações/sedNW9Isb",
     "wiki/sources/blackbook/L3 Ação 16 a 24 do BlackBook.pdf",
     "wiki/sources/blackbook/L4 Ação 25 a 34 do BlackBook.pdf",
-    "wiki/sources/blackbook/pdfcoffee.com_oferta-de-100m-3-pdf-free.pdf",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",
