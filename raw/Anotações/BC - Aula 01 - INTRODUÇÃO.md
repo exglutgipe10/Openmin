@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
-Atualizado: 2025-06-21T01:40
+Atualizado: 2026-04-27
 Criado: 2025-04-23T13:08:33-03:00
 ---
 

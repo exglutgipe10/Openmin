@@ -5,7 +5,7 @@ tags:
   - Processos
 criado: 2025-04-29T11:57:26-03:00
 atualizado: 2025-05-14T17:30:48-03:00
-Atualizado: 2025-05-14T17:30
+Atualizado: 2026-04-27
 Criado: 2025-04-29T11:57:26-03:00
 ---
 ## 🤔 O que é?

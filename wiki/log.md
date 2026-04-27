@@ -7,6 +7,56 @@ source_count: 0
 
 # Wiki Log
 
+## 2026-04-27 — wiki-linker batch 20 | 15 concepts orphans finais (negocio/marketing/vendas)
+
+### Concepts Criados
+
+- `wiki/concepts/oratoria.md` — Oratória (arte da comunicação oral persuasiva, El Professor da Oratória)
+- `wiki/concepts/produtividade.md` — Produtividade (resultados relevantes com menos esforço, status: draft)
+- `wiki/concepts/sistemas-workflow.md` — Sistemas de Workflow (workflows organizados entre etapas)
+- `wiki/concepts/eficiencia-operacional.md` — Eficiência Operacional (fazer mais com menos recursos, status: draft)
+- `wiki/concepts/gestao-negocios.md` — Gestão de Negócios (planejar, organizar, dirigir e controlar recursos)
+- `wiki/concepts/psicologia-consumidor.md` — Psicologia do Consumidor (processos mentais que levam à compra)
+- `wiki/concepts/treinamento-vendas.md` — Treinamento de Vendas (desenvolver habilidades comerciais)
+- `wiki/concepts/ultra-aprendizado.md` — Ultra-aprendizado (Scott H Young — aprendizado autodirigido)
+- `wiki/concepts/gestao-agil-projetos.md` — Gestão Ágil de Projetos (Scrum, Kanban, iterações, status: draft)
+- `wiki/concepts/abordagem-consultiva-vendas.md` — Abordagem Consultiva em Vendas (consultor antes de vendedor, status: draft)
+- `wiki/concepts/metricas-marketing-performance.md` — Métricas de Marketing de Performance (indicadores de eficácia)
+- `wiki/concepts/treinamento-comercial.md` — Treinamento Comercial de Alta Performance
+- `wiki/concepts/atendimento-proativo.md` — Atendimento Proativo e Preventivo (antecipar necessidades)
+- `wiki/concepts/relevancia-estatistica.md` — Relevância Estatística (quando dados são confiáveis, status: draft)
+- `wiki/concepts/valor-percebido-vs-entregue.md` — Valor Percebido vs Valor Entregue (matriz de pricing, status: draft)
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA (filosofia aplicada).md` — oratória
+- `Automações.md` — produtividade, sistemas-workflow
+- `Eficiência Operacional.md` — produtividade, eficiencia-operacional
+- `BC - Aula 02 - Fundamentos de marketing.md` — psicologia-consumidor
+- `BC - Aula 01 - INTRODUÇÃO.md` — gestao-negocios
+- `BC - Checkpoint do Conhecimento 001.md` — gestao-negocios
+- `BC - Checkpoint do Conhecimento 003.md` — metricas-marketing-performance, treinamento-comercial, valor-percebido-vs-entregue
+- `BC - Aula 03 - O funil de vendas como um guia do seu trabalho.md` — treinamento-vendas
+- `BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil.md` — valor-percebido-vs-entregue
+- `BC - Aula 28 - Processo de Iteração.md` — gestao-agil-projetos
+- `BC - Aula 29 - As 3 Perguntas.md` — atendimento-proativo
+- `BC - Ação 01.md` — ultra-aprendizado
+- `Abordagem Consultiva em Vendas.md` — abordagem-consultiva-vendas
+- `Valor percebido x Complexidade de Entrega.md` — valor-percebido-vs-entregue
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado com 16 novas entries (batch 20)
+
+### Notes
+
+- 5 A's do Marketing e Gestão Alta Performance JÁ EXISTIAM — verificados antes de criar
+- `cinco-as-marketing` (existe) + `gestao-alta-performance` (existe) — não recriados
+- Template: YAML frontmatter completo (type: concept, status: stub/draft, source_count, aliases)
+- 15 arquivos raw atualizados com frontmatter `Atualizado: 2026-04-27`
+
+---
+
 ## 2026-04-27 — wiki-linker batch 15 | 14 concepts orphans restantes (Sistemas/Processos/Vendas)
 
 ### Concepts Criados

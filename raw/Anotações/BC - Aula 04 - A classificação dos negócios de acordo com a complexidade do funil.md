@@ -7,7 +7,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
 Criado: 2025-05-17T13:10:48-03:00
-Atualizado: 2025-06-16T13:29
+Atualizado: 2026-04-27
 ---
 ---
 # A classificação dos negócios de acordo com a complexidade do funil

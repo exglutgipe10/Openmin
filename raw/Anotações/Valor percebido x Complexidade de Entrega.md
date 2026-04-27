@@ -4,7 +4,7 @@ tags:
   - Aprofundamento
 criado: 2025-04-26T00:13:40-03:00
 atualizado: 2025-04-29T14:23:06-03:00
-Atualizado: 2025-04-29T14:23
+Atualizado: 2026-04-27
 Criado: 2025-04-26T00:13:40-03:00
 ---
 Ah, "Valor Percebido versus Complexidade de Entrega"! Vamos desmembrar isso, sem complicação. Imagine que você está mostrando algo para alguém – pode ser uma ideia, um truque, uma ferramenta que você construiu.

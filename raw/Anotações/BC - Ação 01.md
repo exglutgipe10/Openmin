@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
-Atualizado: 2025-06-16T13:32
+Atualizado: 2026-04-27
 Criado: 2024-03-15T13:30:35-03:00
 ---
 ---

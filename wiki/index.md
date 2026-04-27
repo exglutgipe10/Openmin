@@ -492,6 +492,21 @@ source_count: ~400+
 - [[wiki/concepts/no-code-citizen-developer]] — No-Code e Citizen Developer
 - [[wiki/concepts/lei-pareto-cubica]] — Lei de Pareto ao Cubo
 - [[wiki/concepts/spartano-intelligence]] — Sistema de Prospecção Consultiva + Gestão de Clientes
+- [[wiki/concepts/oratoria]] — Oratória (arte da comunicação oral persuasiva)
+- [[wiki/concepts/produtividade]] — Produtividade (resultados relevantes com menos esforço)
+- [[wiki/concepts/sistemas-workflow]] — Sistemas de Workflow (workflows organizados entre etapas)
+- [[wiki/concepts/eficiencia-operacional]] — Eficiência Operacional (fazer mais com menos recursos)
+- [[wiki/concepts/gestao-negocios]] — Gestão de Negócios (planejar, organizar, dirigir e controlar recursos)
+- [[wiki/concepts/psicologia-consumidor]] — Psicologia do Consumidor (processos mentais que levam à compra)
+- [[wiki/concepts/treinamento-vendas]] — Treinamento de Vendas (desenvolver habilidades comerciais)
+- [[wiki/concepts/ultra-aprendizado]] — Ultra-aprendizado (Scott H Young — aprendizado autodirigido)
+- [[wiki/concepts/gestao-agil-projetos]] — Gestão Ágil de Projetos (Scrum, Kanban, iterações)
+- [[wiki/concepts/abordagem-consultiva-vendas]] — Abordagem Consultiva em Vendas (consultor antes de vendedor)
+- [[wiki/concepts/metricas-marketing-performance]] — Métricas de Marketing de Performance (indicadores de eficácia)
+- [[wiki/concepts/treinamento-comercial]] — Treinamento Comercial de Alta Performance
+- [[wiki/concepts/atendimento-proativo]] — Atendimento Proativo e Preventivo (antecipar necessidades)
+- [[wiki/concepts/relevancia-estatistica]] — Relevância Estatística (quando dados são confiáveis)
+- [[wiki/concepts/valor-percebido-vs-entregue]] — Valor Percebido vs Valor Entregue (matriz de pricing)
 
 ### MOCs (Maps of Content)
 
