@@ -82,7 +82,7 @@ Pense numa fábrica:
 
 - [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
 - [[Funil Estratégico]]
-- [[ Jornada do Cliente B2B]]
+- [[BC - Live 4. Jornada do Consumidor]]
 - [[ Organização e Previsibilidade de Projetos]]
   [[BC - Checkpoint do Conhecimento 009]]
 - [[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
