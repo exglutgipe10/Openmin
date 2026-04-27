@@ -34,4 +34,17 @@ Em resumo, é um processo onde a **venda é consequência de um bom diagnóstico
 - [[wiki/concepts/proposta-unica-de-valor]]
 - [[wiki/concepts/atendimento-claro]]
 - [[wiki/concepts/retencao-de-clientes]]
+- [[wiki/concepts/negociacao|Negociação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/fechamento|Fechamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/objeção|Objeção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/rapport|Rapport]] — ✅ criado 2026-04-27
+- [[wiki/concepts/escuta|Escuta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/pergunta|Pergunta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/apresentacao|Apresentação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/proposta|Proposta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/contrato|Contrato]] — ✅ criado 2026-04-27
+- [[wiki/concepts/follow-up|Follow-up]] — ✅ criado 2026-04-27
+- [[wiki/concepts/relacionamento|Relacionamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/confianca|Confiança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/credibilidade|Credibilidade]] — ✅ criado 2026-04-27
 - [[wiki/concepts/processo|Processo]] — ✅ criado 2026-04-27

@@ -34,6 +34,10 @@ Atualizado: 2026-04-27
 - [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
 - [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
+- [[wiki/concepts/negociacao|Negociação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/fechamento|Fechamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/follow-up|Follow-up]] — ✅ criado 2026-04-27
+- [[wiki/concepts/relacionamento|Relacionamento]] — ✅ criado 2026-04-27
 ---
 
 >[[Resumo BC - Live 5]]

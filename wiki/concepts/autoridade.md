@@ -4,9 +4,9 @@ title: "Autoridade"
 aliases: [autoridade, authority, autoridade digital, credibilidade, expert, posicionamento de autoridade]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags: [autoridade, expert, credibilidade, posicionamento, autoridade digital, marketing, vendas, Cialdini]
-status: draft
+status: stable
 ---
 
 # Autoridade
@@ -119,3 +119,5 @@ Ambos são gatilhos de Cialdini, mas operam de formas diferentes:
 - [[wiki/sources/bootcamp/BC-Checkpoint-017]] — autoridade e recorrência
 - [[wiki/concepts/copywriting]] — copy que ativa autoridade
 - [[wiki/concepts/funil-de-vendas]] — autoridade em cada etapa do funil
+- [[wiki/concepts/credibilidade]] — Credibilidade (sub-conceito: credibilidade é a percepção de expertise, autoridade é reconhecimento por terceiros)
+- [[wiki/concepts/confianca]] — Confiança (credibilidade + integridade = confiança)

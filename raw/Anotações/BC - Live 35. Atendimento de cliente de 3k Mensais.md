@@ -8,7 +8,18 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-06-14
-Atualizado: 2025-06-18T01:30
+Atualizado: 2026-04-27
+
+---
+
+## Conexões
+
+- [[wiki/concepts/atendimento-claro|Atendimento Claro]] — ✅ criado 2026-04-22
+- [[wiki/concepts/retencao-de-clientes|Retenção de Clientes]] — ✅ criado 2026-04-22
+- [[wiki/concepts/confianca|Confiança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/relacionamento|Relacionamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/entrega|Entrega]] — ✅ criado 2026-04-27
+- [[wiki/concepts/follow-up|Follow-up]] — ✅ criado 2026-04-27
 ---
 
 ---

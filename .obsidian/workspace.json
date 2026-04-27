@@ -11,10 +11,14 @@
             "id": "efbee4f3d3d4edb7",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "markdown",
+              "state": {
+                "file": "wiki/concepts/contrato.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "contrato"
             }
           }
         ]
@@ -150,6 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "wiki/concepts/contrato.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -177,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "title": "Gráfico de contrato"
             }
           },
           {
@@ -231,6 +236,13 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "wiki/concepts/credibilidade.md",
+    "wiki/concepts/confianca.md",
+    "wiki/concepts/relacionamento.md",
+    "wiki/concepts/follow-up.md",
+    "wiki/concepts/contrato.md",
+    "wiki/concepts/proposta.md",
+    "wiki/concepts/apresentacao.md",
     "wiki/concepts/pergunta.md",
     "wiki/concepts/escuta.md",
     "wiki/concepts/rapport.md",
@@ -257,13 +269,6 @@
     "wiki/concepts/decisao.md",
     "wiki/concepts/habitos.md",
     "wiki/concepts/motivacao.md",
-    "wiki/concepts/comportamento.md",
-    "wiki/concepts/psicologia.md",
-    "wiki/concepts/ltv.md",
-    "wiki/concepts/cac.md",
-    "wiki/concepts/roi.md",
-    "wiki/concepts/kpis.md",
-    "wiki/concepts/metricas.md",
     "wiki/sources/blackbook/L3 Ação 16 a 24 do BlackBook.pdf",
     "wiki/sources/blackbook/L4 Ação 25 a 34 do BlackBook.pdf",
     "wiki/sources/blackbook/pdfcoffee.com_oferta-de-100m-3-pdf-free.pdf",

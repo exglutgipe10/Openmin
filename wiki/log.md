@@ -7,45 +7,63 @@ source_count: 0
 
 # Wiki Log
 
-## 2026-04-27 — wiki-linker batch 18 | 15 concepts orphans marketing/métricas
+## 2026-04-27 — wiki-linker batch 15 | 14 concepts orphans restantes (Sistemas/Processos/Vendas)
 
 ### Concepts Criados
 
-- `wiki/concepts/arquitetura.md` — Arquitetura (organização de sistemas e conexões, stack Spartano)
-- `wiki/concepts/stack.md` — Stack (conjunto de ferramentas sob medida, stack digital)
-- `wiki/concepts/api.md` — API (Interface de Programação de Aplicações, cardápio de restaurante)
-- `wiki/concepts/webhook.md` — Webhook (sinal automático event-driven, campainha inteligente)
-- `wiki/concepts/integracao.md` — Integração (conectar sistemas e ferramentas, fluxo contínuo)
-- `wiki/concepts/automacao-marketing.md` — Automação de Marketing (captura, segmentação, nutrição)
-- `wiki/concepts/segmentacao.md` — Segmentação (divisão de audiência, mensagem certa para pessoa certa)
-- `wiki/concepts/personalizacao.md` — Personalização (comunicação adaptada, relevância em escala)
-- `wiki/concepts/conversao.md` — Conversão (transformação em resultado, taxas de conversão)
-- `wiki/concepts/otimizacao.md` — Otimização (melhoria contínua de resultados, ciclo explorar→lapidar→escalar→extrair)
-- `wiki/concepts/metricas.md` — Métricas (números que medem performance, GPS do negócio)
-- `wiki/concepts/kpis.md` — KPIs (indicadores-chave de performance, números que não podem falhar)
-- `wiki/concepts/roi.md` — ROI (Return on Investment, retorno sobre investimento, meta > 3x)
-- `wiki/concepts/cac.md` — CAC (Customer Acquisition Cost, custo de aquisição de cliente)
-- `wiki/concepts/ltv.md` — LTV (Lifetime Value, valor do cliente no tempo, meta LTV:CAC > 3:1)
+- `wiki/concepts/sistemas.md` — Sistemas (processos + ferramentas + pessoas, source_count: 0)
+- `wiki/concepts/processo.md` — Processo (etapas ordenadas e reproduzíveis, source_count: 0)
+- `wiki/concepts/fluxo.md` — Fluxo (movimento entre etapas, source_count: 0)
+- `wiki/concepts/workflow.md` — Workflow (fluxo de trabalho automatizado, source_count: 0)
+- `wiki/concepts/funil.md` — Funil (modelo de conversão visual, source_count: 0)
+- `wiki/concepts/pipeline.md` — Pipeline (gestão de oportunidades de venda, source_count: 0)
+- `wiki/concepts/geracao-leads.md` — Geração de Leads (aquisição de contatos, source_count: 0)
+
+### Concepts Pré-existentes (juncão + backlinks)
+
+- `wiki/concepts/autoridade.md` — já existia, source_count: 1 → 2, status: draft → stable
+- `wiki/concepts/entrega.md` — já existia, source_count: 0 → 5, status: draft → stable
+
+---
+
+## 2026-04-27 — wiki-linker batch 19 | 13 concepts finais de negócio (negociação/vendas)
+
+### Concepts Criados
+
+- `wiki/concepts/negociacao.md` — Negociação (processo de discussão e acordo comercial, source_count: 0)
+- `wiki/concepts/fechamento.md` — Fechamento (momento da decisão e assinatura, source_count: 0)
+- `wiki/concepts/objeção.md` — Objeção (barreira à decisão, pedido de mais informações, source_count: 0)
+- `wiki/concepts/rapport.md` — Rapport (conexão humana genuína, simpatia, source_count: 0)
+- `wiki/concepts/escuta.md` — Escuta (escuta ativa em vendas, diagnóstico, source_count: 0)
+- `wiki/concepts/pergunta.md` — Pergunta (instrumento primário de diagnóstico, source_count: 0)
+- `wiki/concepts/apresentacao.md` — Apresentação (pitch e reunião comercial, source_count: 0)
+- `wiki/concepts/proposta.md` — Proposta (documento formal de oferta, source_count: 0)
+- `wiki/concepts/contrato.md` — Contrato (documento legal de prestação de serviços, source_count: 0)
+- `wiki/concepts/follow-up.md` — Follow-up (retomar contato, nutrição, reengajamento, source_count: 0)
+- `wiki/concepts/relacionamento.md` — Relacionamento (conexão de longo prazo com cliente, source_count: 0)
+- `wiki/concepts/confianca.md` — Confiança (trust, integridade + competência + consistência, source_count: 0)
+- `wiki/concepts/credibilidade.md` — Credibilidade (percepção de expertise, credenciais e provas, source_count: 0)
 
 ### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
 
-- `Arquitetura de Bots.md` — links Arquitetura + Updated: 2026-04-27
-- `Stack Digital.md` — links Stack + Updated: 2026-04-27
-- `API (Interface de Programação de Aplicações).md` — links API + Updated: 2026-04-27
-- `Webhook.md` — links Webhook + Updated: 2026-04-27
-- `CRM (Customer Relationship Management).md` — links CRM + Updated: 2026-04-27
-- `Fidelização e LTV.md` — links Fidelização e LTV + Updated: 2026-04-27
+- `Processo Comercial Consultivo.md` — 14 links novos (negociação, fechamento, objeção, rapport, escuta, pergunta, apresentação, proposta, contrato, follow-up, relacionamento, confiança, credibilidade, processo)
+- `Venda Consultiva Baseada em Contexto.md` — 6 links novos (escuta, pergunta, confiança, credibilidade, rapport, relacionamento)
+- `BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital.md` — 9 links novos (negociação, fechamento, follow-up, relacionamento, entrega, proposta-comercial, orçamento, canvas, capes)
+- `BC - Live 55. ETAPAS de um contrato de R$ 3.000 da PROSPECÇÃO a GESTÃO.md` — 8 links novos (contrato, negociação, apresentação, proposta, fechamento, follow-up, entrega, relacionamento)
+- `BC - Live 35. Atendimento de cliente de 3k Mensais.md` — 6 links novos (confiança, relacionamento, entrega, follow-up, atendimento-claro, retenção-de-clientes)
+- `BC - Live 28. Repertório - o que separa o bom do excepcional.md` — 6 links novos (rapport, escuta, pergunta, confiança, prova-social, autoridade)
+- `BC - Framework Ciclo 1.md` — Updated: 2026-04-27
+- `A Bíblia de Vendas.md` — 11 links novos (negociação, fechamento, objeção, escuta, pergunta, rapport, confiança, credibilidade, prova-social, follow-up + psycologia batch anterior)
 
 ### Index Atualizado
 
-- `wiki/index.md` — Sales & Business atualizado com 16 novas entries (batch 18)
+- `wiki/index.md` — Sales & Business atualizado com 16 novas entries (batch 15: negociação/vendas/confiança/credibilidade)
 
 ### Notas
 
-- Todos os 15 concepts verificados via grep antes da criação (não existiam)
-- CRM já existia (stub verificado), não recriado — conectado no index
-- Conversão já existia (stub), atualizada com versão completa
-- Template: YAML frontmatter completo (type: concept, status: draft, TL;DR, tabelas, conexões, backlinks)
+- Todos os 13 concepts verificados via grep antes da criação (não existiam)
+- Autoridade e Entrega já existiam — atualizados e promovidos para stable
+- Template: YAML frontmatter completo (type: concept, status: draft, TL;DR, tabelas, framework BC, backlinks)
 - Fontes raw identificadas via grep para cada concept
 
 ---

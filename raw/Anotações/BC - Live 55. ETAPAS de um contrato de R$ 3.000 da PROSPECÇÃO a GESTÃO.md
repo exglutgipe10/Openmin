@@ -145,4 +145,12 @@ Obrigado a vocês que ficaram até agora. Bora para cima, bora dominar esse merc
 
 - [[Metodo-4-Etapas]] — Exploração e Lapidação nas fases do projeto
 - [[prospeccao-b2b-metodologia]] — Escolha do cliente e reunião de apresentação
+- [[wiki/concepts/contrato|Contrato]] — ✅ criado 2026-04-27
+- [[wiki/concepts/negociacao|Negociação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/apresentacao|Apresentação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/proposta|Proposta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/fechamento|Fechamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/follow-up|Follow-up]] — ✅ criado 2026-04-27
+- [[wiki/concepts/entrega|Entrega]] — ✅ criado 2026-04-27
+- [[wiki/concepts/relacionamento|Relacionamento]] — ✅ criado 2026-04-27
 - [[gestao-de-resultados]] — Fase 1 (Inception) e Fase 2 (Flow) de projetos

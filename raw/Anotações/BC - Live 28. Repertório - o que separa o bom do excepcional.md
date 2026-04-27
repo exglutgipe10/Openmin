@@ -9,7 +9,18 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Lives Semanais
 Categoria: Live
 Criado: 2025-05-27
-Atualizado: 2025-06-16T13:17
+Atualizado: 2026-04-27
+
+---
+
+## Conexões
+
+- [[wiki/concepts/rapport|Rapport]] — ✅ criado 2026-04-27
+- [[wiki/concepts/escuta|Escuta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/pergunta|Pergunta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/confianca|Confiança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/autoridade|Autoridade]] — ✅ criado 2026-04-27
 ---
 
 ---

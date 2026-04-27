@@ -227,6 +227,12 @@ Comece otimizando o momento de proposta. Transforme de “oferta” para “conv
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
 - [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
 - [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
+- [[wiki/concepts/escuta|Escuta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/pergunta|Pergunta]] — ✅ criado 2026-04-27
+- [[wiki/concepts/confianca|Confiança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/credibilidade|Credibilidade]] — ✅ criado 2026-04-27
+- [[wiki/concepts/rapport|Rapport]] — ✅ criado 2026-04-27
+- [[wiki/concepts/relacionamento|Relacionamento]] — ✅ criado 2026-04-27
 
 ---
 

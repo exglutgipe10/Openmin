@@ -3,9 +3,9 @@ type: concept
 title: "Entrega"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags: [entrega, handoff, cliente, satisfacao, wrapper, suporte]
-status: draft
+status: stable
 ---
 
 # Entrega
@@ -47,6 +47,9 @@ A **Extração** (última etapa) é onde happens the entrega e coleta de resulta
 
 - [[wiki/concepts/producao]] — Produção (antes da entrega)
 - [[wiki/concepts/retencao-de-clientes]] — Retenção de Clientes (depois da entrega)
+- [[wiki/concepts/relacionamento]] — Relacionamento (entrega é momento-chave do relacionamento)
+- [[wiki/concepts/prova-social]] — Prova Social (resultados da entrega geram provas sociais)
+- [[wiki/concepts/follow-up]] — Follow-up (pós-entrega é momento de follow-up)
 - [[wiki/concepts/funil-estrategico]] — Funil Estratégico
 - [[wiki/concepts/experiencia-do-cliente]] — Experiência do Cliente
 

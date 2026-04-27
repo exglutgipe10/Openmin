@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Categoria: Framework
 Criado: 2025-08-30
-Atualizado: 2026-04-27T13:53
+Atualizado: 2026-04-27
 ---
 
 ---
