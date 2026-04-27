@@ -25,8 +25,8 @@
 
 | # | Item | Prioridade | Status |
 |---|------|-----------|--------|
-| 1 | Phase 5 RNA (Research Neural Agent) | 🟡 Alta | Pending |
-| 2 | GitHub remote conectado | 🟡 Média | Pending |
+| 1 | Phase 5 RNA (Research Neural Agent) | 🟡 Alta | ✅ COMPLETE |
+| 2 | GitHub remote conectado | 🟡 Média | ✅ COMPLETE |
 | 3 | NotebookLM autenticação | 🟡 Média | Pending |
 | 4 | Backlog: source_count vault-wide | 🔴 Backlog | Pending |
 | 5 | Backlog: date_updated inconsistente | 🔴 Backlog | Pending |

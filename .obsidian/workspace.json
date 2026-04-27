@@ -236,6 +236,7 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/1. Projetos/backend/rna/output/mensagens_personalizadas.csv",
     "raw/1. Projetos/backend/rna/__pycache__/message_gen.cpython-313.pyc",
     "raw/1. Projetos/backend/rna/__pycache__/analyzer.cpython-313.pyc",
     "raw/1. Projetos/backend/rna/__pycache__/scraper.cpython-313.pyc",
@@ -246,7 +247,6 @@
     "raw/1. Projetos/backend/rna/scraper.py",
     "raw/1. Projetos/backend/rna/requirements.txt",
     "raw/1. Projetos/backend/rna/__init__.py",
-    "raw/1. Projetos/backend/rna/output",
     "raw/Aprendizados/Session-2026-04-27-1700.md",
     "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
     "raw/Recursos/Modelos/📋 Planner Semanal.md",

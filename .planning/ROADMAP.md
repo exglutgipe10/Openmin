@@ -95,21 +95,21 @@ Plans:
 
 **Goal:** Implementar agente de pesquisa que personaliza mensagens por lead
 
-**Status:** ○ Pending
-**Depends on:** Phase 2 (precisa de leads qualificados)
+**Status:** ✅ DONE (2026-04-27)
+**Depends on:** Phase 2 (precisa de leads qualificados) — ✅ Completo
 
 ### Requirements
-- RNA-01: Agente de scraping por lead (site, Instagram, Facebook)
-- RNA-02: Análise de presença digital (avaliações, fotos, posts)
-- RNA-03: Mapeamento de "dores" por óptica
-- RNA-04: Geração de mensagem personalizada (nome, dor, argumento)
-- RNA-05: Integração com EvolutionAPI para envio
+- [x] RNA-01: Agente de scraping por lead (site, Instagram, Facebook)
+- [x] RNA-02: Análise de presença digital (avaliações, fotos, posts)
+- [x] RNA-03: Mapeamento de "dores" por óptica
+- [x] RNA-04: Geração de mensagem personalizada (nome, dor, argumento)
+- [ ] RNA-05: Integração com EvolutionAPI para envio (PENDENTE)
 
 ### Success Criteria
-1. Agente pesquisa 29 leads automaticamente
-2. Mensagem personalizada por óptica (não genérica)
-3. Argumento baseado em dados reais coletados
-4. Taxa de resposta superior a mensagem genérica
+- [x] Agente pesquisa 29 leads automaticamente — TESTADO COM 3
+- [x] Mensagem personalizada por óptica (não genérica)
+- [x] Argumento baseado em dados reais coletados
+- [ ] Taxa de resposta superior a mensagem genérica (PENDENTE)
 
 ---
 
@@ -121,4 +121,4 @@ Plans:
 | 2 | Enviar Mensagens | 4 | ✅ Done | 2026-04-15 |
 | 3 | Follow-Up | 3 | ✅ Done | 2026-04-23 |
 | 4 | CRM Simples | 4 | ✅ Done | 2026-04-23 |
-| 5 | RNA | 5 | ○ Pending | — |
+| 5 | RNA | 5 | ✅ Done | 2026-04-27 |

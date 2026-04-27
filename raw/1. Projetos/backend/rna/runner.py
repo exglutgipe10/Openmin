@@ -88,15 +88,15 @@ def run_pipeline(leads: list, test_mode: bool = True):
 
 
 def compare_generic_vs_personalized(lead: dict, personalized_msg: str):
-    """Mostra comparação entre mensagem genérica e personalizada."""
-    generic = f"Olá {lead['nome']}! Tudo bem? 7 de 10 ópticas em {lead['cidade']} não aparecem bem no Google — você aparece quase invisível. Conseguimos te colocar em evidência. Em 90 dias, consigo te ajudar. Tem 5 minutos?"
+    """Mostra comparacao entre mensagem generica e personalizada."""
+    generic = f"Ola {lead['nome']}! Tudo bem? 7 de 10 opticas em {lead['cidade']} nao aparecem bem no Google - voce aparece quase invisivel. Conseguimos te colocar em evidencia. Em 90 dias, consigo te ajudar. Tem 5 minutos?"
 
     print("\n" + "="*60)
-    print("[COMPARAÇÃO] Genérica vs Personalizada")
+    print("[COMPARACAO] Generica vs Personalizada")
     print("="*60)
-    print("\n📝 GENÉRICA:")
+    print("\n[GENERICA]:")
     print(generic)
-    print("\n✨ PERSONALIZADA:")
+    print("\n[PERSONALIZADA]:")
     print(personalized_msg)
     print("="*60 + "\n")
 
@@ -120,7 +120,7 @@ def main():
         print("\n[RUNNER] Comparando genérica vs personalizada para primeiro lead:")
         compare_generic_vs_personalized(leads[0], results[0]["mensagem_personalizada"])
 
-    print("\n[RNA] ✅ Complete!")
+    print("\n[RNA] [OK] Complete!")
     print(f"[RNA] Results: {OUTPUT_CSV}")
 
 
