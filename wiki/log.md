@@ -7,7 +7,97 @@ source_count: 0
 
 # Wiki Log
 
-## 2026-04-27 — wiki-linker batch 2 | 10 notas criadas | links atualizados
+## 2026-04-27 — wiki-linker batch 4 | 10 notas BC-Live 5/28/35/36/55/56/79/98 + BC-Ação 01/02
+
+### Sources Criados
+
+- `wiki/sources/bootcamp/BC-Live-5.md` — Live 5: 5 As do marketing, profissional T-shape, complexidade do funil
+- `wiki/sources/bootcamp/BC-Live-28.md` — Live 28: Repertório (bom vs. excepcional), equação do projeto
+- `wiki/sources/bootcamp/BC-Live-35.md` — Live 35: Atendimento, ansiedade do cliente, evidências de progresso, 3 perguntas
+- `wiki/sources/bootcamp/BC-Live-36.md` — Live 36: Treinar time comercial, SLAs, escopo flexível
+- `wiki/sources/bootcamp/BC-Live-55.md` — Live 55: 11 etapas contrato R$ 3k, escolha do cliente, Fase Inception/Flow
+- `wiki/sources/bootcamp/BC-Live-56.md` — Live 56: Reuniões semanais (4 perguntas), North Star Metric
+- `wiki/sources/bootcamp/BC-Live-79.md` — Live 79: 2 serviços para R$ 1.000 em 15 dias (stub — raw incompleto)
+- `wiki/sources/bootcamp/BC-Live-98.md` — Live 98: Gestão do tempo via Google Agenda, Disciplina = Liberdade
+- `wiki/sources/bootcamp/BC-Acao-01.md` — Ação 01: Comece por aqui (onboarding, Discord, WhatsApp, livros Ciclo 1)
+- `wiki/sources/bootcamp/BC-Acao-02.md` — Ação 02: Construindo o Alicerce (4 aulas + Lives 4/5)
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp atualizado com 10 novas entradas (BC-Live 5/28/35/36/55/56/79/98 + BC-Ação 01/02)
+
+---
+
+## 2026-04-27 — wiki-linker batch 5 | 10 notas BC-Ação 03-12 | links raw atualizados
+
+### Sources Criados (BC - Ações Ciclo 1 e 2)
+
+- `wiki/sources/bootcamp/BC-Acao-03.md` — Ação 03: Construindo o Alicerce (parte 2) + BANT + Princípios
+- `wiki/sources/bootcamp/BC-Acao-04.md` — Ação 04: Fluxo de 5 etapas — Academia de Boxe
+- `wiki/sources/bootcamp/BC-Acao-05.md` — Ação 05: Apresentação da Missão 1 + Encontros Semanais
+- `wiki/sources/bootcamp/BC-Acao-06.md` — Ação 06: Fluxo de 5 etapas — Restaurante (versão aprofundada)
+- `wiki/sources/bootcamp/BC-Acao-07.md` — Ação 07: Apresentação 1a missão + livros Ciclo 1
+- `wiki/sources/bootcamp/BC-Acao-08.md` — Ação 08: Copywriting, Oferta e Produtos + TAM + 8 critérios
+- `wiki/sources/bootcamp/BC-Acao-09.md` — Ação 09: Método de Quatro Etapas + Análise Combinatória (48 combos)
+- `wiki/sources/bootcamp/BC-Acao-10.md` — Ação 10: Fluxo de Atendimento + Retenção + Reuniões Semanais
+- `wiki/sources/bootcamp/BC-Acao-11.md` — Ação 11: Caixa Preta em Gestão de Projetos + Scrum
+- `wiki/sources/bootcamp/BC-Acao-12.md` — Ação 12: Integração do Cliente — Reunião Mais Importante
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `BC - Ação 03.md`
+- `BC - Ação 04.md`
+- `BC - Ação 05.md`
+- `BC - Ação 06.md`
+- `BC - Ação 07.md`
+- `BC - Ação 08.md`
+- `BC - Ação 09.md`
+- `BC - Ação 10.md`
+- `BC - Ação 11.md`
+- `BC - Ação 12.md`
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp atualizado com 10 novas BC-Ação (03-12)
+
+---
+
+## 2026-04-27 — wiki-linker batch 3 | 10 notas BC-Checkpoint 002-009 + Módulos | links raw atualizados
+
+### Sources Criados
+
+- `wiki/sources/bootcamp/BC-Checkpoint-002` — Checkpoint 002: Os 5 A's do Marketing
+- `wiki/sources/bootcamp/BC-Checkpoint-003` — Checkpoint 003: O Funil de Vendas como Guia de Trabalho
+- `wiki/sources/bootcamp/BC-Checkpoint-004` — Checkpoint 004: Classificação dos Negócios pela Complexidade do Funil
+- `wiki/sources/bootcamp/BC-Checkpoint-005` — Checkpoint 005: Jornada do Consumidor - Estrutura
+- `wiki/sources/bootcamp/BC-Checkpoint-006` — Checkpoint 006: Fluxo de Vendas Estratégico
+- `wiki/sources/bootcamp/BC-Checkpoint-007` — Checkpoint 007: Mentalidade Financeira do Cliente
+- `wiki/sources/bootcamp/BC-Checkpoint-008` — Checkpoint 008: Método das 4 Etapas
+- `wiki/sources/bootcamp/BC-Checkpoint-009` — Checkpoint 009: Linha do Tempo do Projeto
+- `wiki/sources/bootcamp/modulo-lives-semanais` — Módulo: Lives Semanais
+- `wiki/sources/bootcamp/modulo-audios-aprofundamento` — Módulo: Áudios de Aprofundamento
+
+### Arquivos raw Atualizados
+
+- 8x `BC - Checkpoint do Conhecimento 002-009.md` — frontmatter `Atualizado: 2026-04-27`
+- `BC - Checkpoint do Conhecimento 009.md` — seção Conexões com link wiki
+- `BC - Checkpoint do Conhecimento 005.md` — link [[Módulo - Lives Semanais]]
+- `BC - Checkpoint do Conhecimento 006.md` — link [[Módulo - Lives Semanais]]
+- `BC - Checkpoint do Conhecimento 022/027/033/034.md` — link [[Módulo - Lives Semanais]]
+- `BC - Aula 02-07.md` — links Checkpoint nas seções Conceito Original (4 arquivos x2 refs)
+- `BC - Live 4/5.md` — links Checkpoint
+- `Transcrição - BC - Aula 02-07.md` — links Checkpoint
+- `Resumo BC - Live 4/5.md` — links Checkpoint
+- `BC - Áudio 1/2.md` — link Módulo + frontmatter
+- `Módulo - Fluxo de Atendimento.md` — link Módulo Lives
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp atualizado com 10 novas notas (batch 3)
+
+---
+
+## 2026-04-27 — wiki-linker batch 2
 
 ### Sources Criados
 

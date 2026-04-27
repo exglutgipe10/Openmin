@@ -20,7 +20,7 @@ Atualizado: 2025-06-23T13:33
 3. Um cliente diz: "Não precisa de reunião semanal, confio no seu trabalho. Apenas me envie os resultados no final do mês". Qual é o principal risco dessa abordagem para _você_ e para o projeto, mesmo que os resultados estejam bons?
 4. Explique com suas palavras a diferença entre a pergunta 2 ("Quanto avançamos?") e a pergunta 3 ("Como poderíamos ter avançado mais?") e por que ambas são essenciais na reunião.
 
-## �� Suas Respostas
+## �� Suas Respostas
 
 - **Resposta 1:**
   - As métricas devem ser pautadas de acordo com o que a gente consegue trazer de resultado para o cliente. Não sobre as métricas dele, mas de acordo com o número de clientes, com o número de coisas que a gente consegue fazer de retorno para ele. Tanto de leads que a gente consegue gerar, quanto de impacto a gente consegue analisar para poder trazer esse retorno para ele, para a gente conseguir melhorar. Tudo o que a gente consegue medir é o que a gente consegue melhorar. Caso seriam leads interessados na empresa para ver os carros, seria ver a taxa de atendimento, quando as pessoas estão avançando no funil, e encontrar o gargalo para poder melhorar. Isso seriam as nossas métricas realistas.
@@ -70,4 +70,4 @@ Você demonstrou uma compreensão sólida. O próximo nível é usar os framewor
 Conceito Original: 
 - [[Resumo BC - Live 56]]
 - [[BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes]]
-- [[Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado

@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: 
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2025-06-16T13:17
+Atualizado: 2026-04-27
 ---
 
 **Dia 12: Módulo Integração do Cliente - A Reunião Mais Importante do Projeto.**  

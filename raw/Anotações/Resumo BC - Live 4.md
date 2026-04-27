@@ -72,7 +72,7 @@ Impressão do Consumidor: **Vou Recomendar**
 - [[Fluxo Multifatorial]]
 - [[Os 5 A’s do Marketing]]
 - [[BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital]]
-- [[BC - Checkpoint do Conhecimento 005]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]] — ✅ criado
 
 ---
 ## Pontos chave

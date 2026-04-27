@@ -14,7 +14,7 @@ Atualizado: 2025-06-16T13:21
 ---
 
 >[[Resumo BC - Live 5]]
->[[BC - Checkpoint do Conhecimento 006]]
+>[[wiki/sources/bootcamp/BC-Checkpoint-006|Checkpoint do Conhecimento 006]] — ✅ criado
 ## Transcrição refinada do texto fornecido, Live #05: Como Entregar Resultados para Qualquer Cliente com Marketing Digital
 
 Pessoal, é o seguinte, vamos falar sobre basicamente estes tópicos na nossa conversa de hoje.

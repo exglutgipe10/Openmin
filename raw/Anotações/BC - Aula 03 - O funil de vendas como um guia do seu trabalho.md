@@ -57,7 +57,7 @@ O Growth Advisor **atua em todas as fases**: anúncio, página, formulário e ve
 - [[Funil de Vendas Inbound vs Tradicional]]
 - [[Treinamento de Vendas]]
 - [[Transcrição - BC - Aula 03 - Funil de vendas como um guia do seu Trabalho]]
-- [[BC - Checkpoint do Conhecimento 003]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-003|Checkpoint do Conhecimento 003]] — ✅ criado
 - [[Módulo - Construindo o Alicerce]]
 
 ---
@@ -71,7 +71,7 @@ O Growth Advisor **atua em todas as fases**: anúncio, página, formulário e ve
 - **Caixa registradora** — Fechamento da venda pelo time comercial
 
 ---
-[[BC - Checkpoint do Conhecimento 003]]
+[[wiki/sources/bootcamp/BC-Checkpoint-003|Checkpoint do Conhecimento 003]] — ✅ criado
 
 ---
 **🌟 Recap Geral:**

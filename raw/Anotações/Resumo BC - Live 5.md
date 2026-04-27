@@ -76,7 +76,7 @@ Aqui estão os pontos-chave da Live #05, ideais para um resumo:
 - [[Influência e Prova Social]]
 - [[Funil de Vendas]]
 - [[Diagnóstico de Gargalos]]
-- [[BC - Checkpoint do Conhecimento 006]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-006|Checkpoint do Conhecimento 006]] — ✅ criado
 
 ---
 ## 🌟 Resumo

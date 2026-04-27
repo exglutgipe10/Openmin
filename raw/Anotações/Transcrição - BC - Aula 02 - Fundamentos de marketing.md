@@ -13,7 +13,7 @@ Atualizado: 2025-06-16T13:33
 
 ## Notas Relacionadas 
 [[BC - Aula 02 - Fundamentos de marketing]]
-[[BC - Checkpoint do Conhecimento 002]]
+[[wiki/sources/bootcamp/BC-Checkpoint-002|Checkpoint do Conhecimento 002]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

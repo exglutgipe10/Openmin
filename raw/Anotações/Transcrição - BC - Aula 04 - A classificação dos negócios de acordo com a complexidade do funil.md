@@ -12,7 +12,7 @@ Atualizado: 2025-09-02T23:15
 ---
 ## Notas Relacionadas 
 [[BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
-[[BC - Checkpoint do Conhecimento 004]]
+[[wiki/sources/bootcamp/BC-Checkpoint-004|Checkpoint do Conhecimento 004]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

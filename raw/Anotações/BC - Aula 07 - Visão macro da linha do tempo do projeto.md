@@ -83,7 +83,7 @@ Pense numa fábrica:
 - [[wiki/concepts/funil-estrategico|Funil Estratégico]] — ✅ criado
 - [[wiki/concepts/jornada-do-consumidor|BC - Live 4. Jornada do Consumidor]] — ✅ criado
 - [[wiki/concepts/Gestao-de-Resultados|Gestão de Resultados]] — organização e previsibilidade
-- [[BC - Checkpoint do Conhecimento 009]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-009|Checkpoint do Conhecimento 009]] — ✅ criado
 - [[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Módulo - Construindo o Alicerce]]
 
@@ -97,4 +97,4 @@ Pense numa fábrica:
 
 ---
 
-> [[BC - Checkpoint do Conhecimento 009]]
+> [[wiki/sources/bootcamp/BC-Checkpoint-009|Checkpoint do Conhecimento 009]] — ✅ criado

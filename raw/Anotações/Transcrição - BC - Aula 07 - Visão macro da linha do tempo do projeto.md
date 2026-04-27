@@ -16,7 +16,7 @@ Atualizado: 2025-06-16T13:29
 ---
 ## Notas Relacionadas 
 [[BC - Aula 07 - Visão macro da linha do tempo do projeto]]
-[[BC - Checkpoint do Conhecimento 009]]
+[[wiki/sources/bootcamp/BC-Checkpoint-009|Checkpoint do Conhecimento 009]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

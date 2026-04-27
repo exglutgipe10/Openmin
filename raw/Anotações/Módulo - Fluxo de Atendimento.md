@@ -31,4 +31,4 @@ Estruturação de fluxos de atendimento que convertem e retêm clientes.
 ## Relacionado
 
 - [[wiki/sources/bootcamp/modulo-geracao-de-resultados|Módulo - Geração de Resultados]] — criado
-- [[Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado

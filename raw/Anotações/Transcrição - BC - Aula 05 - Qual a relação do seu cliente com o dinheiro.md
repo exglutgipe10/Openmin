@@ -13,7 +13,7 @@ Atualizado: 2025-06-16T13:33
 ---
 ## Notas Relacionadas 
 [[BC - Aula 05 - Qual a relação do seu cliente com o dinheiro]]
-[[BC - Checkpoint do Conhecimento 007]]
+[[wiki/sources/bootcamp/BC-Checkpoint-007|Checkpoint do Conhecimento 007]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

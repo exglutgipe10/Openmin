@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Áudios
 Criado: 2024-10-15T17:22:16-03:00
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 ---
 
 ![[Pasted image 20250410100914.png]]
@@ -44,4 +44,4 @@ Eu digo que, na verdade, ele vai continuar aprendendo sobre vendas ali, porque e
 Eu falo tudo isso nesse conteúdo que eu comentei, que eu vou deixar para vocês aqui como um conteúdo extra, recomendo muito que vocês assistam esse conteúdo também. Mas é isso, eu queria te dar essa visão, eu vou continuar, vou falar sobre esse diagrama mais algumas vezes aqui, eu só falei de um pedacinho dele, utilizei ele mais como algo para ilustrar o tema que eu queria trazer para vocês hoje, que era, tu não consegue dissociar um vendedor de alto nível de uma compreensão profunda do processo de geração de resultados, do processo de gestão do projeto, esse vendedor não precisa obrigatoriamente saber apertar os botões das ferramentas, mas ele precisa obrigatoriamente entender para que esses botões servem, ele precisa entender como que funciona toda essa questão da jornada do consumidor, porque o nosso trabalho durante uma negociação, ele é um trabalho muito mais pedagógico do que persuasivo.
 
 ---
-[[Módulo - Áudios de Aprofundamento]]
+[[wiki/sources/bootcamp/modulo-audios-aprofundamento|Módulo - Áudios de Aprofundamento]] — ✅ criado

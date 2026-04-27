@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2025-06-23T13:50
+Atualizado: 2026-04-27
 ---
 **Dia 11 (ou final do Dia 10 + Dia 11): Caixa Preta em Gestão de Projetos.**  
 Método de quatro etapas, fluxo de atendimento, integração, concepção de oferta e produto... Como unir tudo isso em um processo claro de atividades a serem realizadas em cada etapa do projeto? O que fazer na primeira semana? E se eu não alcançar os resultados que o cliente quer no primeiro mês? Como resolvo o problema da ansiedade do cliente no primeiro mês? Como entregar o first value o mais rápido possível? O que fazer se não conseguir gerar resultados? (Pode acontecer, mesmo com a Exploração para minimizar o fracasso). A resposta está aqui, no módulo em que nossa Caixa Preta em Gestão de Projetos é aberta. O nome não é clickbait; nosso documento mais importante da operação está aqui.

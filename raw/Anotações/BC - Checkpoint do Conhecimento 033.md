@@ -70,4 +70,4 @@ Seu nível de compreensão é altíssimo. O próximo passo não é aprender mais
 Conceito Original: 
 - [[Resumo BC - Live 36]]
 - [[BC - Live 36. Como treinar um time comercial]]
-- [[Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado

@@ -12,7 +12,7 @@ Atualizado: 2025-09-02T23:15
 
 ## Notas Relacionadas 
 [[BC - Aula 03 - O funil de vendas como um guia do seu trabalho]]
-[[BC - Checkpoint do Conhecimento 003]]
+[[wiki/sources/bootcamp/BC-Checkpoint-003|Checkpoint do Conhecimento 003]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

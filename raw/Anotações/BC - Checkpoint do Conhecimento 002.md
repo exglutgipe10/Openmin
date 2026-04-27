@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
-Atualizado: 2025-06-16T13:31
+Atualizado: 2026-04-27
 Criado: 2025-04-25T21:10:32-03:00
 ---
 ## ✅Checkpoint de Conhecimento 002: Os 5 A’s do Marketing

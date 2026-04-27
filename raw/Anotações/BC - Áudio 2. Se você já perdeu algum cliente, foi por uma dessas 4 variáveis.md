@@ -7,7 +7,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Áudios
 Criado: 2025-05-15T11:52:33-03:00
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 ---
 
 ![[Equação de alto valor.jpeg]]
@@ -66,4 +66,4 @@ Vai dar 10 minutos aqui já. E aí eu vou lapidando isso daqui. Quem está dentr
 Eu vou lapidando isso daqui para garantir que a gente consiga chegar num modelo que fique realmente funcional e que fique bom para todo mundo que está envolvido. Até o nosso próximo áudio.
 
 ---
-[[Módulo - Áudios de Aprofundamento]]
+[[wiki/sources/bootcamp/modulo-audios-aprofundamento|Módulo - Áudios de Aprofundamento]] — ✅ criado

@@ -8,7 +8,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 Criado: 2025-05-15T10:09:58-03:00
 ---
 # ✅Checkpoint de Conhecimento 009: Linha do Tempo do Projeto
@@ -53,7 +53,7 @@ Criado: 2025-05-15T10:09:58-03:00
 
 ---
 
-Conceito Original: 
+Conceito Original:
 - [[BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Módulo - Construindo o Alicerce]]
@@ -63,3 +63,8 @@ Conceito Original:
 - [[gestao-de-resultados]] — Reunião de apresentação e alinhamento semanal
 - [[atendimento-claro]] — Clareza e direção para o cliente em cada etapa
 - [[retencao-de-clientes]] — Integração e alinhamento reduzem churn
+- [[wiki/sources/bootcamp/BC-Checkpoint-009|Checkpoint do Conhecimento 009]] — ✅ criado (2026-04-27)
+
+---
+
+Updated: 2026-04-27

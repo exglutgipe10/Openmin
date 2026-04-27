@@ -6,7 +6,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 Criado: 2025-04-26T11:59:49-03:00
 ---
 ## ✅Checkpoint de Conhecimento 005: Jornada do Consumidor - Estrutura
@@ -51,4 +51,4 @@ Só falta refinar ainda mais a visão de que "atração" pode ser **só uma fagu
 
 >[[Resumo BC - Live 4]]
 >[[BC - Live 4. Jornada do Consumidor]]
->[[Módulo - Lives Semanais]]
+>[[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado

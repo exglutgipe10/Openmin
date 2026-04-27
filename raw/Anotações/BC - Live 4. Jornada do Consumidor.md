@@ -13,7 +13,7 @@ Atualizado: 2025-06-16T13:21
 ---
 
 >[[Resumo BC - Live 4]]
->[[BC - Checkpoint do Conhecimento 005]]
+>[[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]] — ✅ criado
 ## Transcrição refinada do texto fornecido, Live #04 Jornada do Consumidor - O Fluxo que Você Precisa Dominar para Entregar Resultados
 
 

@@ -50,7 +50,7 @@ A complexidade do **funil de vendas** de uma empresa influencia diretamente o **
 - [[Processo Comercial Consultivo]]
 - [[Precificação Estratégica de Serviços]]
 - [[Qualificação de Leads]]
-- [[BC - Checkpoint do Conhecimento 004]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-004|Checkpoint do Conhecimento 004]] — ✅ criado
 - [[Transcrição - BC - Aula 04 - A classificação dos negócios de acordo com a complexidade do funil]]
 - [[Módulo - Construindo o Alicerce]]
 
@@ -79,4 +79,4 @@ A complexidade do **funil de vendas** de uma empresa influencia diretamente o **
 
 
 ---
-[[BC - Checkpoint do Conhecimento 004]]
+[[wiki/sources/bootcamp/BC-Checkpoint-004|Checkpoint do Conhecimento 004]] — ✅ criado

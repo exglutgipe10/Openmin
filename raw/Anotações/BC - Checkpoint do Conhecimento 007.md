@@ -3,7 +3,7 @@ tags:
   - Ciclo1
   - Agência
 Criado: 2025-05-14T17:37:20-03:00
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 ---
 # ✅Checkpoint de Conhecimento 007: Mentalidade Financeira do Cliente
 

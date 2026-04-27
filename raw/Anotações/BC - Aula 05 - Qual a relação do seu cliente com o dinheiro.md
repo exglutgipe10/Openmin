@@ -54,7 +54,7 @@ Imagine uma balança com dois pratos:
 - [[Valor Percebido]]
 - [[Roteiro - Como Argumentar Preço com Base em Valor Percebido]]
 - [[Transcrição - BC - Aula 05 - Qual a relação do seu cliente com o dinheiro]]
-- [[BC - Checkpoint do Conhecimento 007 ]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-007|Checkpoint do Conhecimento 007]] — ✅ criado
 - [[Módulo - Construindo o Alicerce]]
 
 ---
@@ -67,4 +67,4 @@ Imagine uma balança com dois pratos:
 
 ---
 
-> [[BC - Checkpoint do Conhecimento 007 ]]
+> [[wiki/sources/bootcamp/BC-Checkpoint-007|Checkpoint do Conhecimento 007]] — ✅ criado

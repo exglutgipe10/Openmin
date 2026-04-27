@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Checkpoint
-Atualizado: 2025-06-16T13:27
+Atualizado: 2026-04-27
 Criado: 2025-04-25T22:53:16-03:00
 ---
 ## ✅ Checkpoint de Conhecimento 003: O Funil de Vendas como Guia de Trabalho

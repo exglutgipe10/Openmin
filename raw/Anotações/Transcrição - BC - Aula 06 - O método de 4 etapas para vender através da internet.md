@@ -13,7 +13,7 @@ Atualizado: 2025-06-16T13:29
 ---
 ## Notas Relacionadas 
 [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
-[[BC - Checkpoint do Conhecimento 008 ]]
+[[wiki/sources/bootcamp/BC-Checkpoint-008|Checkpoint do Conhecimento 008]] — ✅ criado
 [[BC - Ciclo 1]]
 
 ---

@@ -66,7 +66,7 @@ Atualizado: 2025-06-16T13:21
 
 - [[BC - Live 55. ETAPAS de um contrato de R$ 3.000 da PROSPECÇÃO a GESTÃO]]
 - [[Resumo BC - Live 55]]
-- [[Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado
 
 ## 🌉 Conexões
 

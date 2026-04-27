@@ -6,7 +6,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Ação
 Criado: 2024-10-14T18:22:13-03:00
-Atualizado: 2025-06-16T13:17
+Atualizado: 2026-04-27
 ---
 **Dia 8 (dos 45 dias da formação): Módulo de Copyright e Produto.**
 Existe uma razão para estudar este módulo antes dos outros. Ele vai te entregar uma base sobre compreensão de negócios. Embora falemos muito sobre produto e copyright, ele é um módulo meio que de negócios mesmo. Vais entender os oito critérios de um bom produto (seja ele um copo, um serviço, um software, um infoproduto – qualquer tipo de oferta). Vais identificar como construir uma boa oferta, entender se teu cliente já tem uma, como melhorá-la. É neste módulo que tu vais construir uma boa base para identificar o que é uma boa oportunidade, o que é um potencial bom cliente (alguém que terá resultados com teu trabalho, te indicará e permanecerá contigo por muito tempo).

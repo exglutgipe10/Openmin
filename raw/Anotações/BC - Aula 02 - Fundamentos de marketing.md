@@ -56,7 +56,7 @@ Esse fluxo mostra como _o marketing eficaz não termina na venda_, mas continua 
 - [[Prova Social]]
 - [[Transcrição - BC - Aula 02 - Fundamentos de marketing]]
 - [[BC - Live 4. Jornada do Consumidor]]
-- [[BC - Checkpoint do Conhecimento 002]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-002|Checkpoint do Conhecimento 002]] — ✅ criado
 - [[Módulo - Construindo o Alicerce]]
 
 ---
@@ -77,5 +77,5 @@ Esse fluxo mostra como _o marketing eficaz não termina na venda_, mas continua 
 - **Quadro na parede com sua foto e do produto** – Apologia: virou fã
 
 ---
-[[BC - Checkpoint do Conhecimento 002]]
+[[wiki/sources/bootcamp/BC-Checkpoint-002|Checkpoint do Conhecimento 002]] — ✅ criado
 

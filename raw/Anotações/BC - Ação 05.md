@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
-Atualizado: 2025-06-16T13:32
+Atualizado: 2026-04-27
 Criado: 2024-03-24T10:07:09-03:00
 ---
 - ✏️**[exercício prático]** Pesquise na Comunidade do Discord pelos Bancos de Ações e pelo Fórum de Projetos para se inspirar em fluxos de vendas feitos por outros alunos e, com base na atividade entregue na ação 3 e nos feedbacks recebidos na Comunidade, escolha um novo setor/nicho e crie um novo fluxo de 5 etapas, agora pensando em um projeto ainda mais aprofundado e com mais ações em cada etapa.

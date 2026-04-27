@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Módulo: Ciclo 1
 Categoria: Ação
-Atualizado: 2025-06-16T13:32
+Atualizado: 2026-04-27
 Criado: 2024-09-26T22:37:23
 ---
 - **[exercício prático]** Se você participou do Encontro Inaugural do Bootcamp, recebeu a 1ª missão e deve prepará-la para apresentar no segundo encontro fechado. Com base no aprendizado que você colecionou nas ações anteriores, crie uma apresentação para a entrega da sua missão. **Trate este material como você fosse apresentar para um cliente, porque, em breve, você realmente vai.**

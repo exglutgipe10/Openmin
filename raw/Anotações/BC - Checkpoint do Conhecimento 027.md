@@ -54,7 +54,7 @@ Atualizado: 2025-06-16T13:18
 Conceito Original: 
 - [[Resumo BC - Live 28]]
 - [[BC - Live 28. Repertório - o que separa o bom do excepcional]]
-- [[Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]] — ✅ criado
 
 ## 🌉 Conexões
 

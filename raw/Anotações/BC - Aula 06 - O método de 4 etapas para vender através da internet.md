@@ -16,7 +16,7 @@ Atualizado: 2025-06-16T13:19
 Este método organiza o trabalho em quatro fases cíclicas: **Exploração → Lapidação → Escala → Extração**. Ele parte do princípio de que não existe fórmula mágica — o que dá resultado é testar, medir e refinar continuamente até encontrar e repetir aquilo que funciona. O foco é maximizar retorno com o mínimo de desperdício, protegendo a verba do cliente e garantindo previsibilidade.
 
 ---
-## 🔄 Metáfora: “Garimpo de Ouro�
+## 🔄 Metáfora: “Garimpo de Ouro�
 
 Pense como um garimpeiro:
 
@@ -26,7 +26,7 @@ Pense como um garimpeiro:
 - **Extração**: Aproveitar ao máximo o que já foi garimpado, vendendo mais para quem já comprou.
 
 ---
-## � Aplicações Práticas
+## � Aplicações Práticas
 
 - Criar campanhas com **verba de teste inicial mínima**, evitando desperdício.
 - Tomar decisões baseadas em **dados reais de performance**, não achismos.
@@ -35,7 +35,7 @@ Pense como um garimpeiro:
 - Manter a **exploração contínua** mesmo durante a escala, renovando criativos e ofertas.
 
 ---
-## �� Palácio da Memória
+## �� Palácio da Memória
 
 - **Local sugerido**: Garimpo no meio da selva
 - **Objeto representativo**: Pepita de ouro → Polida → Estocada → Vendida várias vezes
@@ -58,7 +58,7 @@ Pense como um garimpeiro:
 
 - [[BC - Aula 03 - O funil de vendas como um guia do seu trabalho]]
 - [[Fidelização e LTV]]
-- [[BC - Checkpoint do Conhecimento 008 ]]
+- [[wiki/sources/bootcamp/BC-Checkpoint-008|Checkpoint do Conhecimento 008]] — ✅ criado
 - [[Transcrição - BC - Aula 06 - O método de 4 etapas para vender através da internet]]
 - [[BC - Aula 21 - Introdução ao Método das 4 Etapas]]
 - [[Módulo - Construindo o Alicerce]]
@@ -73,4 +73,4 @@ Pense como um garimpeiro:
 
 ---
 
-> [[BC - Checkpoint do Conhecimento 008 ]]
+> [[wiki/sources/bootcamp/BC-Checkpoint-008|Checkpoint do Conhecimento 008]] — ✅ criado

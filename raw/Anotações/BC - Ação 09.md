@@ -5,7 +5,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Ação
 Criado: 2024-03-24T11:42:59-03:00
-Atualizado: 2025-06-16T13:15
+Atualizado: 2026-04-27
 ---
 
 **Dia 9: Método de Quatro Etapas.**

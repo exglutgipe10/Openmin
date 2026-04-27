@@ -5,7 +5,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Ação
 Criado: 2025-05-29
-Atualizado: 2025-06-23T13:48
+Atualizado: 2026-04-27
 ---
 
 **Dia 10: Fluxo de Atendimento.**  
