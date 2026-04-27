@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/concepts/landing-page.md",
+                "file": "raw/Recursos/Modelos/Livro.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "landing-page"
+              "title": "Livro"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/concepts/landing-page.md",
+                "file": "raw/Recursos/Modelos/Livro.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de landing-page"
+              "title": "Gráfico de Livro"
             }
           },
           {
@@ -236,6 +236,10 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Recursos/Links-Referencia.md",
+    "wiki/sources/bootcamp/BC-Aula-29.md",
+    "raw/Recursos/Modelos/BlackCamp - Dia.md",
+    "wiki/concepts/landing-page.md",
     "wiki/concepts/contrato.md",
     "wiki/concepts/valor-percebido-vs-entregue.md",
     "wiki/concepts/relevancia-estatistica.md",
@@ -258,10 +262,6 @@
     "wiki/concepts/follow-up.md",
     "wiki/concepts/proposta.md",
     "wiki/concepts/apresentacao.md",
-    "wiki/concepts/pergunta.md",
-    "wiki/concepts/escuta.md",
-    "wiki/concepts/rapport.md",
-    "wiki/concepts/objeção.md",
     "raw/_debug_snippet.txt",
     "raw/Anotações/sedgIrsAs",
     "raw/Anotações/sedSN9VSL",

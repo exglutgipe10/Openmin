@@ -4,8 +4,8 @@ criado: 2025-05-15
 tags:
   - copywriting
   - persuasao
-  - produto---
-
+  - produto
+---
 
 # Equação de Persuasão PIRE (Bencivenga)
 
@@ -31,28 +31,25 @@ A oferta do cliente precisa ter uma **proposta de valor diferente da concorrênc
 ### 3. Prova Inquestionável
 Toda promessa agressiva **obrigatoriamente** precisa ser acompanhada de uma prova. O primeiro instinto do cliente é duvidar.
 
-- **Tipo de prova varia por nicho:**
-  - Saúde/emagrecimento: artigos científicos, endossos de especialistas, estudos publicados
-  - Prestação de serviços: estudos de caso de clientes reais, resultados financeiros demonstrados, própria empresa usando a metodologia
-- **Regra:** "Fez uma promessa forte, ela precisa ser acompanhada de uma prova"
-- Exemplo de prova pessoal: "Eu criei um negócio baseado nisso, que chegou a seis dígitos/mês fazendo isto"
+- Depoimentos, cases de sucesso, números, certificações, badges, resultados anteriores
+- "Ninguém acredita em vendedor. Todo mundo acredita em cliente." (Alex Hormozi)
+- Prova = evidência de que a promessa pode ser cumprida
 
-### 4. Proposta Irresistível
-Tornar a oferta tão boa e lógica que **recusá-la pareça um erro** para o consumidor.
+### 4. Escassez Real
+A oferta precisa ter um fator de urgência que faça o cliente parar de adiar.
 
-- **Raciocínio matemático:** mostrar que o serviço se paga facilmente com pouquíssimas conversões
-- **Garantias:** garantia incondicional atrelada ao sucesso = empresa assume todo o risco, cliente não tem o que perder
-- A garantia remove o bloqueio do cliente indeciso e faz ele "pular do muro"
+- Escassez fake (desconto de "3 dias" eterno) perdeu credibilidade
+- Escassez real = quantidade limitada, prazo real, bônus exclusivos por tempo determinado
+- Urgência + baixa friction = conversão
 
-## Checklist Prático
+## Tags Relacionadas
 
-Para cada cliente, avaliar:
-1. O produto resolve um problema urgente ou sacia um desejo urgente?
-2. A promessa é única ou igual à concorrência?
-3. A promessa forte tem uma prova inquestionável?
-4. A proposta é irresistível (matemática ou garantia)?
+- [[wiki/concepts/proposta-unica-de-valor]]
+- [[wiki/concepts/gatilhos-mentais]]
+- [[wiki/concepts/copywriting]]
 
-> Se algum elemento não puder ser atendido, ajustar a oferta — promessas sem prova prejudicam credibilidade e derrubam vendas.
+## Notas
 
-## Fonte
-NotebookLM "Agência Spartana" > fonte "2 - Copywriting, Oferta e Produto.txt" (text)
+- PIRE funciona em qualquer tipo de oferta: produto, serviço, assinatura, consultoria
+- A ordem importa: Urgência queima, depois promessa, prova, escassez
+- Se a oferta não tem urgência natural, o papel do Growth Advisor é criar uma
