@@ -1,6 +1,8 @@
 ---
+
 tipo: map
 criado: 2026-04-17
+source_count: 2
 tags: [paperclip, org-chart, squad-spartana, evy, cto, cmo, coo]
 aliases: [org-chart-spartana, paperclip-org]
 ---

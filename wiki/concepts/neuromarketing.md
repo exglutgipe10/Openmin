@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Neuromarketing"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 14
 tags: [neuromarketing, neurociencia, psicologia, consumidor, marketing, gatilhos]
 status: draft
+
 ---
 
 # Neuromarketing

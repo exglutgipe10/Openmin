@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 26 — Introdução Fluxo de Atendimento"
 date_created: 2025-05-29
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo2, atendimento, fluxo, ansiedade-cliente]
 status: draft
+
 ---
 
 # BC - Aula 26 — Introdução Fluxo de Atendimento

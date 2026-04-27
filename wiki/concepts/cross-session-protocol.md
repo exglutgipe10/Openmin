@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Cross-Session Protocol (CSP)"
 date_created: 2026-04-20
 date_updated: 2026-04-22
-source_count: 0
+source_count: 4
 tags: [protocol, memory, cross-session, vault, process]
 status: stable
+
 ---
 
 # Cross-Session Protocol (CSP)

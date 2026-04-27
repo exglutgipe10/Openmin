@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Checkpoint do Conhecimento 002: Os 5 A's do Marketing"
 date_created: 2025-04-25
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 1
 tags: [bootcamp, checkpoint]
 status: stable
+
 ---
 
 # Checkpoint do Conhecimento 002: Os 5 A's do Marketing

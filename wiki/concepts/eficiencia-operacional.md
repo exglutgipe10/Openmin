@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Eficiência Operacional"
 aliases: [eficiencia-operacional, otimizacao-de-processos, lean, eficiencia]
@@ -7,6 +8,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [eficiencia, operacao, processos, otimizacao, lean]
 status: draft
+
 ---
 
 ## Resumo

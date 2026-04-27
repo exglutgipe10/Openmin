@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 29 — As 3 Perguntas"
 date_created: 2025-05-30
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo2, atendimento, daily-standup, scrum, clareza]
 status: draft
+
 ---
 
 # BC - Aula 29 — As 3 Perguntas

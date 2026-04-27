@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Prova Social"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 11
 tags:
   - confianca
   - gatilho
@@ -11,7 +12,8 @@ tags:
   - prova-social
   - psicologia
   - venda
-status: draft---
+status: draft
+---
 
 
 # Prova Social

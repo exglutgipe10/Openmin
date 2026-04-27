@@ -1,10 +1,12 @@
 ---
+
 id: "moc-tecnologia-ia-uuid"
 tipo: map-of-content
 titulo: "MOC - Tecnologia / IA"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 10
 tags: [moc, tecnologia, ia]
 fonte: manual
 agente_criador: manual

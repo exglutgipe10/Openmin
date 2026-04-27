@@ -1,17 +1,19 @@
 ---
+
 type: concept
 title: "Abordagem Consultiva em Vendas"
 aliases: [venda-consultiva, abordagen-consultiva, consultive-selling, sales-consultation]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 3
 tags:
   - abordagem
   - consultivo
   - diagnostico
   - metodologia
   - venda
-status: draft---
+status: draft
+---
 
 
 ## Resumo

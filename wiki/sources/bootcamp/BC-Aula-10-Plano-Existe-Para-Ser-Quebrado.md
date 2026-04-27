@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 10 - Princípio Nº2 - O Plano Existe para ser Quebrado"
 date_created: 2025-05-17
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 2
 tags: [bootcamp, ciclo1, principio, planejamento, flexibilidade, dados]
 status: draft
+
 ---
 
 # BC - Aula 10 — Princípio Nº2: O Plano Existe para Ser Quebrado

@@ -1,10 +1,12 @@
 ---
+
 id: "moc-projetos-ativos-uuid"
 tipo: map-of-content
 titulo: "MOC - Projetos Ativos"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 2
 tags: [moc, projetos]
 fonte: manual
 agente_criador: manual

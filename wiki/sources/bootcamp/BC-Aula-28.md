@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 28 — Processo de Iteração"
 date_created: 2025-05-30
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo2, atendimento, iteracao, metodos-ageis]
 status: draft
+
 ---
 
 # BC - Aula 28 — Processo de Iteração

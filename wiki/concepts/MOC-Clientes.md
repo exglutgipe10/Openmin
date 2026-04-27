@@ -1,10 +1,12 @@
 ---
+
 id: "moc-clientes-uuid"
 tipo: map-of-content
 titulo: "MOC - Clientes"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 1
 tags: [moc, clientes]
 fonte: manual
 agente_criador: manual

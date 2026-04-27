@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 06 — O Método de 4 Etapas para Vender Através da Internet"
 date_created: 2025-05-18
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo1, metodo-4-etapas, exploracao, lapidacao, escala, extracao]
 status: draft
+
 ---
 
 # Transcrição - BC - Aula 06 — O Método de 4 Etapas para Vender Através da Internet

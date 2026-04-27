@@ -1,15 +1,17 @@
 ---
+
 type: source
 title: "Superação Pessoal — Steve Allen & Janeh Ribeiro"
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 3
 tags: [livro, superacao, procrastinacao]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/Superação Pessoal Como vencer o medo, deixar de procrastinar e se tornar uma pessoa de ação-Allen-Ribeiro.md
 source_url: "https://www.amazon.com/dp/B01M3NXWYT"
 author: "Steve Allen & Janeh Ribeiro"
 date_published: 2021-02-06
+
 ---
 
 # Superação Pessoal — Steve Allen & Janeh Ribeiro

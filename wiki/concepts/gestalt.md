@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Gestalt"
 aliases: [gestalt, psicologia da forma, princípios gestalt, gestalt theory]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 1
 tags:
   - design
   - gestalt
@@ -12,7 +13,8 @@ tags:
   - percepcao
   - principios-visuais
   - psicologia
-status: stub---
+status: stub
+---
 
 
 # Gestalt

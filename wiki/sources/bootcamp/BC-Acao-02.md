@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Ação 02. Construindo o Alicerce"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags:
   - acao
   - bootcamp
@@ -15,7 +16,8 @@ source_file: "raw/Anotações/BC - Ação 02.md"
 source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2024-10-14
-date_ingested: 2026-04-27---
+date_ingested: 2026-04-27
+---
 
 
 ## TL;DR

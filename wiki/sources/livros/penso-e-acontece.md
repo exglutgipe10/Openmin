@@ -1,15 +1,17 @@
 ---
+
 type: source
 title: "Penso e Acontece — Bob Proctor & Greg S. Reid"
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 2
 tags: [livro, mindset, sucesso]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/Penso e acontece-Proctor-Reid.md
 source_url: "https://www.amazon.com/dp/B07MFR5KW1"
 author: "Bob Proctor & Greg S. Reid"
 date_published: 2021-03-12
+
 ---
 
 # Penso e Acontece — Bob Proctor & Greg S. Reid

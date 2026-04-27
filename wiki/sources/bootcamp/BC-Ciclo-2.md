@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "BC - Ciclo 2"
 date_created: 2024-10-14
 date_updated: 2026-04-27
-source_count: 3
+source_count: 16
 tags: [bootcamp, ciclo, gestao, resultados, copywriting, atendimento]
 status: draft
 source_file: raw/Anotações/BC - Ciclo 2.md
+
 ---
 
 # BC - Ciclo 2

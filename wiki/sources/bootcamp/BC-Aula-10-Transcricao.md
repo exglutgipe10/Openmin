@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 10 — Princípio Nº2 — O Plano Existe para Ser Quebrado"
 date_created: 2025-05-18
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo1, principio, flexibilidade, feedback-mercado, planejamento]
 status: draft
+
 ---
 
 # Transcrição - BC - Aula 10 — Princípio Nº2 — O Plano Existe para Ser Quebrado

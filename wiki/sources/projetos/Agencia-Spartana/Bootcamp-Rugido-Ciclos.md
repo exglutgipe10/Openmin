@@ -1,6 +1,8 @@
 ---
+
 tipo: resumen
 criado: 2026-04-15
+source_count: 0
 tags:
   - bootcamp
   - formacao

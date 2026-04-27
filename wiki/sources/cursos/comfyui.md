@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "ComfyUI — Curso e Anotações"
 date_created: 2025-04-13
 date_updated: 2026-04-22
-source_count: 3
+source_count: 1
 tags: [curso, ia]
 status: draft
 source_file: raw/1. Projetos/IA/ComfyUI/ComfyUI.md
+
 ---
 
 # ComfyUI — Interface Gráfica de Fluxo para IA Generativa

@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Checkpoint do Conhecimento 005: Jornada do Consumidor - Estrutura"
 date_created: 2025-04-26
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-04-26
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 4
 tags: [bootcamp, checkpoint]
 status: stable
+
 ---
 
 # Checkpoint do Conhecimento 005: Jornada do Consumidor - Estrutura

@@ -1,6 +1,8 @@
 ---
+
 tipo: transcricao
 criado: 2026-04-14
+source_count: 0
 tags:
   - bootcamp
   - growth
@@ -8,7 +10,8 @@ tags:
   - workshop
   - wve
 source: "D:\Lives e Videos\001 -Bootcamp\WVE\WVE 1.mp4"
-nota: 12/19 chunks transcritos (formato antigo)---
+nota: 12/19 chunks transcritos (formato antigo)
+---
 
 
 # WVE 1 — Workshop de Vendas (Transcricao Completa)

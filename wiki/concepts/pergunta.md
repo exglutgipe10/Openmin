@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Pergunta"
 aliases: [pergunta, perguntas, questioning, sales question, discovery]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags:
   - descoberta
   - diagnostico
@@ -12,7 +13,8 @@ tags:
   - pergunta
   - questioning
   - venda
-status: draft---
+status: draft
+---
 
 
 # Pergunta

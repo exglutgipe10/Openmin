@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "Posicionamento"
 aliases: [positioning, diferenciação, USP]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 94
+source_count: 6
 tags:
   - diferenciacao
   - marca
   - posicionamento
   - usp
-status: stub---
+status: stub
+---
 
 
 ## Resumo

@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Venda Consultiva"
 aliases: [venda baseada em contexto, consultive selling]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 10
+source_count: 5
 tags:
   - atendimento
   - consultivo
   - venda
-status: stub---
+status: stub
+---
 
 
 ## Resumo

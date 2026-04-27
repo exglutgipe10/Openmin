@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Proposta Única de Valor (PUV)"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 28
 tags: [proposta-unica-de-valor, diferenciacao, posicionamento, marca, valor]
 status: draft
+
 ---
 
 # Proposta Única de Valor (PUV)

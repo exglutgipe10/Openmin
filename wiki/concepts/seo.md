@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "SEO"
 aliases: [search engine optimization, otimização de busca]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 125
+source_count: 4
 tags: [seo, google, organik, buscap]
 status: stub
+
 ---
 
 ## Resumo

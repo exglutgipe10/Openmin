@@ -1,17 +1,19 @@
 ---
+
 type: concept
 title: "Qualificação de Leads"
 aliases: [lead qualification, BANT, ICP scoring]
 date_created: 2026-04-27
 date_updated: 2026-04-27
 Atualizado: 2026-04-27
-source_count: 37
+source_count: 5
 tags:
   - funil
   - lead
   - qualificacao
   - venda
-status: stub---
+status: stub
+---
 
 
 ## Resumo

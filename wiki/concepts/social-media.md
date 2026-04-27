@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Social Media"
 aliases: [redes sociais, mídias sociais, smm]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 95
+source_count: 1
 tags: [social-media, instagram, linkedin, facebook, redes-sociais]
 status: stub
+
 ---
 
 ## Resumo

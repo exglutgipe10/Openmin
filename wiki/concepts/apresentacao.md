@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Apresentação"
 aliases: [apresentacao, presentation, pitch, apresentar proposta, meeting presentation]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 3
 tags:
   - apresentacao
   - pitch
@@ -13,7 +14,8 @@ tags:
   - reuniao
   - venda
   - vendas
-status: draft---
+status: draft
+---
 
 
 # Apresentação

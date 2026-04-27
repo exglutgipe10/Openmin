@@ -1,12 +1,15 @@
 ---
+
 tipo: conceito
 criado: 2026-04-15
+source_count: 1
 tags:
   - growth-advisor
   - modular
   - sistema
   - venda
-links: [[Metodo-4-Etapas], [Bootcamp-Rugido-Ciclos], [Equacao-PIRE]]---
+links: [[Metodo-4-Etapas], [Bootcamp-Rugido-Ciclos], [Equacao-PIRE]]
+---
 
 
 # Sistema de Vendas Modular - Método ACE

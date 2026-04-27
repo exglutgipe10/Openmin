@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 28 — Processo de Iteração"
 date_created: 2025-05-30
@@ -8,9 +9,10 @@ source_url: ""
 author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-30
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo2, fluxo-atendimento, iteracao, metodologias-ageis, otimizacao]
 status: draft
+
 ---
 
 # Transcrição - BC - Aula 28 — Processo de Iteração

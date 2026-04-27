@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 20 — Criando um Muro para os Concorrentes"
 date_created: 2025-05-19
@@ -8,7 +9,7 @@ source_url: ""
 author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags:
   - bootcamp
   - ciclo2
@@ -17,7 +18,8 @@ tags:
   - incopiavel
   - muro-concorrentes
   - oferta-produtos
-status: draft---
+status: draft
+---
 
 
 # Transcrição - BC - Aula 20 — Criando um Muro para os Concorrentes

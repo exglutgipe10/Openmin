@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Autoridade"
 aliases: [autoridade, authority, autoridade digital, credibilidade, expert, posicionamento de autoridade]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 4
 tags:
   - autoridade
   - autoridade-digital
@@ -14,7 +15,8 @@ tags:
   - marketing
   - posicionamento
   - venda
-status: stable---
+status: stable
+---
 
 
 # Autoridade

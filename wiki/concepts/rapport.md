@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Rapport"
 aliases: [rapport, conexao, relacionamento inicial, trust-building, rapport-building]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 6
 tags:
   - comunicacao
   - conexao
@@ -13,7 +14,8 @@ tags:
   - relacionamento
   - trust
   - venda
-status: draft---
+status: draft
+---
 
 
 # Rapport

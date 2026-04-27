@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Gatilhos Mentais"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 9
 tags: [gatilhos, persuasao, neuromarketing, copywriting, conversao]
 status: stable
+
 ---
 
 # Gatilhos Mentais

@@ -1,7 +1,9 @@
 ---
+
 tipo: project
 criado: 2026-04-14
 atualizado: 2026-04-14
+source_count: 4
 tags: [aiox, documentation, stack, n8n, evolutionapi, notebooklm]
 origem: aiox
 ---

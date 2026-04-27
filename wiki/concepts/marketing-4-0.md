@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Marketing 4.0 — Kotler"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 2
+source_count: 20
 tags:
   - branding
   - digital
@@ -11,7 +12,8 @@ tags:
   - kotler
   - marketing
   - transformacao-digital
-status: draft---
+status: draft
+---
 
 
 # Marketing 4.0 — Kotler, Kartajaya & Setiawan

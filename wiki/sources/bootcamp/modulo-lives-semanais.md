@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Módulo: Lives Semanais"
 date_created: 2026-04-27
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2026-04-27
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 3
 tags: [bootcamp, modulo]
 status: draft
+
 ---
 
 # Módulo: Lives Semanais

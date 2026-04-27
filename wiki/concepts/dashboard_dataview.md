@@ -1,10 +1,12 @@
 ---
+
 id: dashboard_dataview
 tipo: dashboard
 titulo: Dashboard Operacional — Spartana
 criado: 2026-04-20
 atualizado: 2026-04-20
 status: active
+source_count: 1
 tags: [dashboard, dataview, operational, paperclip, agents, budget]
 fonte: Spartana Backend
 agente_criador: heartbeat_writer + intelligence_service

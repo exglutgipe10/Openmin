@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Funil Estratégico"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 9
 tags:
   - acquisicao
   - bofu
@@ -14,7 +15,8 @@ tags:
   - strategico
   - tofu
   - venda
-status: draft---
+status: draft
+---
 
 
 # Funil Estratégico

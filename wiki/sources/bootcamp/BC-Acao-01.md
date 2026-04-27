@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Ação 01. Comece por aqui"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, acao, ciclo1, onboarding, inicio]
 status: draft
 source_file: "raw/Anotações/BC - Ação 01.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2024-03-15
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

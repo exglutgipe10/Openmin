@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Inércia"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags: [inercia]
 status: stub
+
 ---
 
 ## Definição

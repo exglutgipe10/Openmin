@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ação 11"
 date_created: 2025-05-29
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-29
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo2, acao, gestao-de-projetos, scrum]
 status: draft
+
 ---
 
 # BC - Ação 11

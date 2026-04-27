@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Swipe File"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags:
   - copywriting
   - creatividad
@@ -12,7 +13,8 @@ tags:
   - swipe
   - swipe-file
   - titulos
-status: draft---
+status: draft
+---
 
 
 # Swipe File

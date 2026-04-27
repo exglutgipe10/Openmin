@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Módulo: Áudios de Aprofundamento"
 date_created: 2026-04-27
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 1
 tags: [bootcamp, modulo]
 status: draft
+
 ---
 
 # Módulo: Áudios de Aprofundamento

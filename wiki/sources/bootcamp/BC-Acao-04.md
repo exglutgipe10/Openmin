@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ação 04"
 date_created: 2024-03-19
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 1
 tags: [bootcamp, ciclo1, acao, exercicio, fluxo-de-vendas]
 status: draft
+
 ---
 
 # BC - Ação 04

@@ -1,6 +1,8 @@
 ---
+
 tipo: conceito
 criado: 2025-05-15
+source_count: 27
 tags:
   - copywriting
   - persuasao

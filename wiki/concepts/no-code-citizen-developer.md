@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "No-Code e Citizen Developer"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 4
 tags: [no-code, citizen-developer, automacao, ferramentas, n8n, wzier, bubble]
 status: draft
+
 ---
 
 # No-Code e Citizen Developer

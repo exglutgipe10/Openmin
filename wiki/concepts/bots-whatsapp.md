@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Bots de WhatsApp"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 9
 tags: [bots, whatsapp, automacao, atendimento, ia, evolutionapi, n8n]
 status: draft
+
 ---
 
 # Bots de WhatsApp

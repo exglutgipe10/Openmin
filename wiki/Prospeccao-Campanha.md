@@ -1,6 +1,8 @@
 ---
+
 tipo: project
 criado: 2026-04-14
+source_count: 4
 tags: [prospeccao, b2b]
 ---
 

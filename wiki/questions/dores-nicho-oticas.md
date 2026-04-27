@@ -1,11 +1,13 @@
 ---
+
 type: question
 title: "Dores Nicho Oticas"
 date_created: 2026-04-20
 date_updated: 2026-04-20
-source_count: 0
+source_count: 5
 tags: [dores, nicho, pesquisa]
 status: stub
+
 ---
 
 # Dores Nicho Oticas

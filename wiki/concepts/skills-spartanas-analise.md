@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Análise — Skills Spartanas"
 date_created: 2026-04-13
 date_updated: 2026-04-22
-source_count: 0
+source_count: 7
 tags: [skills, aiox, instagram-nirvana, skill-creator, analise]
 status: draft
+
 ---
 
 # Análise — Skills Spartanas

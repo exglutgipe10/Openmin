@@ -1,7 +1,9 @@
 ---
+
 tipo: learning
 criado: 2026-04-14
 atualizado: 2026-04-14
+source_count: 5
 tags: [aiox, prospeccao, jeb-blount, sales, metodologia]
 origem: aiox
 links: [[BlackBook-Vendas-e-Prospeccao]], [[DORES-Nicho-Oticas]]

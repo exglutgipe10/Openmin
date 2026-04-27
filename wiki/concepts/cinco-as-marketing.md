@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "5 A's do Marketing — Kotler"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 2
+source_count: 15
 tags:
   - funil
   - jornada
   - kotler
   - marketing
   - venda
-status: draft---
+status: draft
+---
 
 
 # 5 A's do Marketing — Kotler

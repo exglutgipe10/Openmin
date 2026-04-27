@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Automação de Marketing"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags: [automacao, marketing, lead, nutricao, funnel]
 status: draft
+
 ---
 
 # Automação de Marketing

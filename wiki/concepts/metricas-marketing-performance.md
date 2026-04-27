@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Métricas de Marketing de Performance"
 aliases: [metricas-marketing, KPIs-marketing, marketing-performance-metrics, metrics]
@@ -10,7 +11,8 @@ tags:
   - marketing
   - metricas
   - performance
-status: stub---
+status: stub
+---
 
 
 ## Resumo

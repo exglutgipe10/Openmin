@@ -1,15 +1,17 @@
 ---
+
 type: source
 title: "Como Viver com 24 Horas por Dia — Arnold Bennett"
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 2
 tags: [livro, produtividade, gestao-do-tempo, arnold-bennett]
 status: stable
 source_file: raw/Recursos/Highlights Kindle/Como Viver com 24 Horas por Dia-Bennett.md
 source_url: "https://www.amazon.com/dp/B0849WYTZ1"
 author: "Arnold Bennett"
 date_published: 2024-08-30
+
 ---
 
 # Como Viver com 24 Horas por Dia — Arnold Bennett

@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Copy"
 aliases: [copywriting, texto persuasivo]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 88
+source_count: 5
 tags:
   - copywriting
   - persuasao
   - texto
-status: stub---
+status: stub
+---
 
 
 ## Resumo

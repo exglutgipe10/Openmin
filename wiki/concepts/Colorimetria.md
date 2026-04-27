@@ -1,7 +1,9 @@
 ---
+
 tipo: conceito
 criado: 2026-04-23
 atualizado: 2026-04-23
+source_count: 0
 tags: [colorimetria, design, cores, rgb, cmyk, hsl, lab, teoria-das-cores]
 stack: [design-system, frontend]
 fonte: research

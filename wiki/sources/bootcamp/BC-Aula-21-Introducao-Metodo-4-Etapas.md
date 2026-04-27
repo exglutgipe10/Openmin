@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 21 - Introdução ao Método das 4 Etapas"
 date_created: 2025-05-20
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-20
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 5
 tags: [bootcamp, ciclo2, metodo, exploracao, lapidacao, escala, extracao]
 status: draft
+
 ---
 
 # BC - Aula 21 — Introdução ao Método das 4 Etapas

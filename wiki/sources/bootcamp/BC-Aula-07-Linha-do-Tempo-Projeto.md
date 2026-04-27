@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 07 - Visão macro da linha do tempo do projeto"
 date_created: 2025-05-17
@@ -8,7 +9,7 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 6
 tags:
   - bootcamp
   - contrato
@@ -21,7 +22,8 @@ tags:
   - projeto
   - timeline
   - venda
-status: stable---
+status: stable
+---
 
 
 # BC - Aula 07 - Visão macro da linha do tempo do projeto

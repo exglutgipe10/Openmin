@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Landing Page"
 aliases: [página de captura, página de venda, página de conversão, landing]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 4
 tags:
   - conversao
   - copywriting
@@ -13,7 +14,8 @@ tags:
   - landing-page
   - pagina-de-venda
   - trafego
-status: draft---
+status: draft
+---
 
 
 # Landing Page

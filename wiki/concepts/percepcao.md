@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Percepção"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 6
 tags: [percepcao]
 status: stub
+
 ---
 
 ## Definição

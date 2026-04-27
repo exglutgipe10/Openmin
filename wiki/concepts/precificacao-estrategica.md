@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Precificação Estratégica de Serviços"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 15
 tags: [precificacao, preco, servicos, valor, strategia, ticket-medio]
 status: draft
+
 ---
 
 # Precificação Estratégica de Serviços

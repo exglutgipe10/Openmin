@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 35. Atendimento de cliente de 3k mensais"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, ciclo2, atendimento, retencao, gestao, ansiedade-cliente]
 status: draft
 source_file: "raw/Anotações/BC - Live 35. Atendimento de cliente de 3k mensais.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2025-06-14
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

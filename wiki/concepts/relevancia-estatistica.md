@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Relevância Estatística"
 aliases: [relevancia-estatistica, statistical-significance, significancia-estatistica, teste-confiavel]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 3
 tags:
   - dados
   - estatistica
@@ -12,7 +13,8 @@ tags:
   - metricas
   - rigor
   - teste
-status: draft---
+status: draft
+---
 
 
 ## Resumo

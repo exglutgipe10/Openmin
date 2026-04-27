@@ -1,17 +1,19 @@
 ---
+
 type: concept
 title: "Treinamento Comercial de Alta Performance"
 aliases: [treinamento-comercial, treinamento-vendas-high-performance, high-performance-sales-training]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags:
   - alta-performance
   - desenvolvimento
   - treinamento
   - venda
   - vendas
-status: stub---
+status: stub
+---
 
 
 ## Resumo

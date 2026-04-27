@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "Conteúdo"
 aliases: [content marketing, marketing de conteúdo]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 156
+source_count: 2
 tags:
   - blog
   - conteudo
   - educacao
   - marketing
-status: stub---
+status: stub
+---
 
 
 ## Resumo

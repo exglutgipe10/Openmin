@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "Treinamento de Vendas"
 aliases: [treinamento-vendas, training-vendas, treinamneto-comercial]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags:
   - desenvolvimento
   - treinamento
   - venda
   - vendas
-status: stub---
+status: stub
+---
 
 
 ## Resumo

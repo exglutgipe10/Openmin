@@ -1,13 +1,16 @@
 ---
+
 tipo: nota
 criado: 2026-04-16
 atualizado: 2026-04-16
+source_count: 5
 tags:
   - copywriting
   - framework
   - livro
   - persuasao
-  - venda---
+  - venda
+---
 
 
 # Influence — Robert Cialdini

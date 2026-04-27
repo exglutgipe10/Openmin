@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 03 — Funil de Vendas Como Guia do Trabalho"
 date_created: 2025-05-18
@@ -15,7 +16,8 @@ tags:
   - funil
   - otimizacao
   - ponta-a-ponta
-status: draft---
+status: draft
+---
 
 
 # Transcrição - BC - Aula 03 — Funil de Vendas Como Guia do Trabalho

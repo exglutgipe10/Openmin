@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Jornada do Consumidor"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 10
 tags: [jornada, consumidor, cliente, touchpoints, experiencia, persona, mapa]
 status: draft
+
 ---
 
 # Jornada do Consumidor

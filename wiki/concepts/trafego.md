@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Tráfego"
 aliases: [traffic, visitantes, volume]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 102
+source_count: 2
 tags:
   - canais
   - marketing
   - trafego
-status: stub---
+status: stub
+---
 
 
 ## Resumo

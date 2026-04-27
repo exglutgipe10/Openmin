@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "KPIs"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 6
 tags:
   - indicadores
   - metricas
   - negocio
   - performance
-status: draft---
+status: draft
+---
 
 
 # KPIs

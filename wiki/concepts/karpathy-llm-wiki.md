@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "LLM Wiki Pattern — Karpathy"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 2
+source_count: 1
 tags: [llm, wiki, rag, knowledge-base, compiled-knowledge, ai]
 status: stable
+
 ---
 
 # LLM Wiki Pattern — Karpathy

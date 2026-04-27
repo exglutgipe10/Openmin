@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Growth Advisor — Framework Completo"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 3
+source_count: 18
 tags:
   - cliente
   - consultoria
@@ -11,7 +12,8 @@ tags:
   - growth-advisor
   - marketing
   - venda
-status: draft---
+status: draft
+---
 
 
 # Growth Advisor — Framework Completo

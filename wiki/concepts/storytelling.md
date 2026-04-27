@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Storytelling"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags:
   - copywriting
   - marketing
@@ -13,7 +14,8 @@ tags:
   - sistema-limbico
   - storytelling
   - 讲故事
-status: draft---
+status: draft
+---
 
 
 # Storytelling

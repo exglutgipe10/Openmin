@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Emoção"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 6
 tags: [emocao]
 status: stub
+
 ---
 
 ## Definição

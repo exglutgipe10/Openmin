@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Automações"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 18
 tags: [automacao, workflow, eficiencia, n8n, processos, escala]
 status: draft
+
 ---
 
 # Automações

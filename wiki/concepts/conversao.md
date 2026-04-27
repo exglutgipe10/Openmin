@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "Conversão"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 7
 tags:
   - conversao
   - funil
   - lead
   - otimizacao
   - venda
-status: draft---
+status: draft
+---
 
 
 # Conversão

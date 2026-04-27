@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Proposta"
 aliases: [proposta, proposta commercial, commercial proposal, proposta de servico]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags:
   - documentacao
   - proposta
@@ -12,7 +13,8 @@ tags:
   - servico
   - venda
   - vendas
-status: draft---
+status: draft
+---
 
 
 # Proposta

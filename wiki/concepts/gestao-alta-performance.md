@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Gestão de Alta Performance — Andrew S. Grove"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 10
 tags:
   - andrew-grove
   - equipe
@@ -12,7 +13,8 @@ tags:
   - lideranca
   - motivacao
   - performance
-status: draft---
+status: draft
+---
 
 
 # Gestão de Alta Performance — Andrew S. Grove

@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "N8N — Automação Visual de Processos"
 date_created: 2025-04-29
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-04-29
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 8
 tags: [automacao, n8n, workflow, node, api, integracao, no-code]
 status: stable
+
 ---
 
 # N8N — Automação Visual de Processos

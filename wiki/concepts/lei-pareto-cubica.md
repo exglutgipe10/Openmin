@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Lei de Pareto ao Cubo"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 3
 tags: [pareto, produtividade, foco, zones, genialidade, 80-20, performance]
 status: draft
+
 ---
 
 # Lei de Pareto ao Cubo

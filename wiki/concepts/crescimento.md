@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Crescimento"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 2
 tags:
   - crescimento
   - escala
@@ -11,7 +12,8 @@ tags:
   - growth
   - metricas
   - receita
-status: draft---
+status: draft
+---
 
 
 # Crescimento

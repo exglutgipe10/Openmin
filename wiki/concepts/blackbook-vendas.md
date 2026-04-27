@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "BlackBook — Vendas e Prospecção"
 date_created: 2026-04-14
 date_updated: 2026-04-22
-source_count: 0
+source_count: 11
 tags:
   - alex-hormozi
   - blackbook
@@ -12,7 +13,8 @@ tags:
   - prospeccao
   - scripts
   - venda
-status: stable---
+status: stable
+---
 
 
 # BlackBook — Vendas e Prospecção

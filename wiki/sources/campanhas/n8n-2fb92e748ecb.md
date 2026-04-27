@@ -1,9 +1,11 @@
 ---
+
 id: 
 tipo: campanha
 titulo: 
 criado: 
 status: draft
+source_count: 0
 tags: []
 fonte: 
 agente_criador: 

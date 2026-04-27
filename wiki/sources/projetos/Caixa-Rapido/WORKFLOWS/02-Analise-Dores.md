@@ -1,7 +1,9 @@
 ---
+
 tipo: project
 criado: 2026-04-14
 atualizado: 2026-04-14
+source_count: 1
 tags: [aiox, workflow, dores, n8n, sales]
 origem: aiox
 ---

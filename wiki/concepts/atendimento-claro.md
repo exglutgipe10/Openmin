@@ -1,9 +1,11 @@
 ---
+
 title: Atendimento Claro
 date_created: 2026-04-23
 date_updated: 2026-04-23
 type: concept
 status: stub
+source_count: 19
 tags: [atendimento, comunicacao, clientes, claridad]
 ---
 

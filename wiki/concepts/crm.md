@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "CRM — Customer Relationship Management"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 13
 tags:
   - automacao
   - cliente
@@ -13,7 +14,8 @@ tags:
   - pipeline
   - relacionamento
   - venda
-status: draft---
+status: draft
+---
 
 
 # CRM — Customer Relationship Management

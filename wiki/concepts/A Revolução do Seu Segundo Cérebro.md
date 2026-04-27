@@ -1,10 +1,13 @@
 ---
+
+source_count: 0
 tags:
   - obsidian
 criado: 2024-10-03T12:01:58-03:00
 atualizado: 2024-10-03T12:42:37-03:00
 Atualizado: 2024-10-03T12:42
-Criado: 2024-10-03T12:01:58-03:00---
+Criado: 2024-10-03T12:01:58-03:00
+---
 
 <h2>Introdução</h2>
 <p>Bem-vindo à revolução que vai começar agora no seu segundo cérebro. Neste ebook, vamos explorar os princípios e as razões por trás dessa revolução, e como você pode começar a fazer parte dela. Veremos por que é tão importante estender sua mente e como isso pode mudar sua vida para melhor.</p>

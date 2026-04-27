@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: Mais Esperto que o Diabo — Napoleon Hill
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 3
 tags:
   - livro
   - mindset
@@ -13,6 +14,7 @@ source_file: "[[Mais Esperto que o Diabo - Napoleon Hill                  AUDIOB
 source_url: https://www.amazon.com/dp/B0153SZLXO
 author: Napoleon Hill
 date_published: 2021-02-04
+
 ---
 
 # Mais Esperto que o Diabo — Napoleon Hill

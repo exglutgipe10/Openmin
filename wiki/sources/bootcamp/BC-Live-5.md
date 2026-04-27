@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 5. Como entregar resultados para qualquer cliente com marketing digital"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags:
   - 5-as-marketing
   - bootcamp
@@ -16,7 +17,8 @@ source_file: "raw/Anotações/BC - Live 5. Como entregar resultados para qualque
 source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2024-09-25
-date_ingested: 2026-04-27---
+date_ingested: 2026-04-27
+---
 
 
 ## TL;DR

@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "BC - Live 4. Jornada do Consumidor"
 date_created: 2024-03-18
 date_updated: 2026-04-27
-source_count: 2
+source_count: 4
 tags: [bootcamp, live, jornada, consumidor, funnel]
 status: draft
 source_file: raw/Anotações/BC - Live 4. Jornada do Consumidor.md
+
 ---
 
 # BC - Live 4. Jornada do Consumidor

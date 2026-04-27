@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Ultra-aprendizado"
 aliases: [ultraaprendizado, self-directed-learning, aprendizado-accelerated, meta-aprendizado]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags: [aprendizado, educacao, auto-aprendizado, desenvolvimento, metacognicao]
 status: stub
+
 ---
 
 ## Resumo

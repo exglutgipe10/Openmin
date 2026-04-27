@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 98. Gestão do Tempo, Rotina e Produtividade"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, produtividade, gestao-tempo, rotinas, google-agenda]
 status: draft
 source_file: "raw/Anotações/BC - Live 98. GESTÃO DO TEMPO, ROTINA E PRODUTIVIDADE.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2024-12
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

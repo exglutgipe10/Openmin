@@ -1,14 +1,16 @@
 ---
+
 type: entity
 title: Rafael Melgaço
 aliases: []
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 3
+source_count: 1
 tags:
   - vibe-coding
   - empresario
 status: draft
+
 ---
 
 # Rafael Melgaço

@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Automação de Atendimento"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 8
 tags: [automacao, atendimento, bots, whatsapp, ia]
 status: draft
+
 ---
 
 # Automação de Atendimento

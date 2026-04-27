@@ -1,7 +1,9 @@
 ---
+
 tipo: concept
 titulo: Serviço de Gestão de Jornada de Compra
 criado: 2026-04-19
+source_count: 5
 tags: [servico, gestao-jornada, produto, valor]
 fonte: raw/sources/bootcamp-l-felix/Bootcamp-L-Felix-Aula1-Parte1.md
 status: stable

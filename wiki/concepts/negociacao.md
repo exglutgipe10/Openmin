@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Negociação"
 aliases: [negociacao, negociacao commercial, bargain, deal-making]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags:
   - fechamento
   - negociacao
@@ -12,7 +13,8 @@ tags:
   - pricing
   - proposta
   - venda
-status: draft---
+status: draft
+---
 
 
 # Negociação

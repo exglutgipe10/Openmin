@@ -1,11 +1,13 @@
 ---
+
 type: entity
 title: "Kelvin Cleito — Persona Completa"
 date_created: 2026-04-15
 date_updated: 2026-04-22
-source_count: 0
+source_count: 1
 tags: [ia]
 status: stable
+
 ---
 
 # KELVIN CLEITO — PERSONA COMPLETA

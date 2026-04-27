@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Stack"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags: [stack, ferramentas, tecnologia, marketing, automacao]
 status: draft
+
 ---
 
 # Stack

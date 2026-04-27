@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Orçamento"
 aliases: [orcamento, budget, orçamento de projeto, gestão financeira, estimativa de custos]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 3
+source_count: 5
 tags:
   - custos
   - gestao-financeira
@@ -13,7 +14,8 @@ tags:
   - planejamento
   - precificacao
   - projeto
-status: draft---
+status: draft
+---
 
 
 # Orçamento

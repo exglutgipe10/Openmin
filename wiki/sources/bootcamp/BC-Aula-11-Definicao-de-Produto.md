@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 11 - Definição de Produto e Por Que Entender Isso"
 date_created: 2025-05-17
@@ -8,14 +9,15 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 3
 tags:
   - bootcamp
   - ciclo2
   - definicao
   - framework
   - produto
-status: draft---
+status: draft
+---
 
 
 # BC - Aula 11 — Definição de Produto e Por Que Entender Isso

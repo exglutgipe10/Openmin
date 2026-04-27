@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "CAC"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 8
 tags:
   - cac
   - cliente
   - custo-aquisicao
   - marketing
   - venda
-status: draft---
+status: draft
+---
 
 
 # CAC

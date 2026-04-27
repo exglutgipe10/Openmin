@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Fidelização e LTV"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 9
 tags: [fidelizacao, ltv, retencao, cliente, lifetime-value, marketing]
 status: stable
+
 ---
 
 # Fidelização e LTV

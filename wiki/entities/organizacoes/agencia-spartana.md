@@ -1,6 +1,8 @@
 ---
+
 tipo: concept
 criado: 2026-04-14
+source_count: 17
 tags: [agencia, spartana, growth, positioning]
 ---
 

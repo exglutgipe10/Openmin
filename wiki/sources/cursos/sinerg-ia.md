@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "Sinerg.IA — Curso de IA aplicada a negócios (Lucas Félix)"
 date_created: 2025-05-02
 date_updated: 2026-04-22
-source_count: 4
+source_count: 1
 tags:
   - curso
   - ia
@@ -11,7 +12,8 @@ tags:
   - negocios
   - venda
 status: draft
-source_file: raw/Anotações/Sinerg.IA - Princípios de IA aplicada a negócios.md---
+source_file: raw/Anotações/Sinerg.IA - Princípios de IA aplicada a negócios.md
+---
 
 
 # Sinerg.IA — Curso IA aplicada a negócios

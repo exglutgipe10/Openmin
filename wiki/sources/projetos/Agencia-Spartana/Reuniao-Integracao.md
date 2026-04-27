@@ -1,6 +1,8 @@
 ---
+
 tipo: processo
 criado: 2026-04-15
+source_count: 1
 tags: [growth-advisor, reuniao, integracao, diagnostico]
 links: [[Sistema-Vendas-Modular], [Bootcamp-Rugido-Ciclos]]
 ---

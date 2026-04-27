@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Gestão de Negócios"
 aliases: [gestao-negocios, gestao-empresarial, business-management, administracao]
@@ -9,7 +10,8 @@ tags:
   - gestao
   - gestao-operacional
   - negocios
-status: stub---
+status: stub
+---
 
 
 ## Resumo

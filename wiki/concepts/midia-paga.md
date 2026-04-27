@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Mídia Paga"
 aliases: [tráfego pago, paid media, ads, anúncios]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 78
+source_count: 1
 tags: [midia-paga, trafego, anuncios, facebook-ads, google-ads]
 status: stub
+
 ---
 
 ## Resumo

@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ciclo 1"
 date_created: 2025-04-10
@@ -8,9 +9,10 @@ source_url: ""
 author: "Lucas Félix / Growth Advisor"
 date_published: 2025-04-10
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 7
 tags: [bootcamp, ciclo1, fundamentos, growth-advisor]
 status: stable
+
 ---
 
 # BC - Ciclo 1

@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 12 — O Framework de Produto (Gary Bencivenga)"
 date_created: 2025-05-18
@@ -8,9 +9,10 @@ source_url: ""
 author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-18
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo2, copywriting, oferta-produtos, framework-produto, checklist]
 status: draft
+
 ---
 
 # Transcrição - BC - Aula 12 — O Framework de Produto (Gary Bencivenga)

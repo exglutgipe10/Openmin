@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Relacionamento"
 aliases: [relacionamento, relationship, client relationship, long-term]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 4
 tags: [relacionamento, clientes, retencao, long-term, partnership, business]
 status: draft
+
 ---
 
 # Relacionamento

@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Experiência do Cliente"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 7
 tags:
   - cliente
   - experiencia
   - jornada
   - retencao
-status: draft---
+status: draft
+---
 
 
 # Experiência do Cliente

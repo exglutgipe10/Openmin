@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Confiança"
 aliases: [confianca, trust, confiabilidade, trustworthiness, trusted advisor]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 7
 tags:
   - confianca
   - credibility
@@ -12,7 +13,8 @@ tags:
   - trust
   - trusted-advisor
   - venda
-status: draft---
+status: draft
+---
 
 
 # Confiança

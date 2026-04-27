@@ -1,10 +1,12 @@
 ---
+
 id: "moc-gestao-agencia-uuid"
 tipo: map-of-content
 titulo: "MOC - Gestão de Agência"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 4
 tags: [moc, gestao, agencia]
 fonte: manual
 agente_criador: manual

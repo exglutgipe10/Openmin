@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 09 - Princípio Nº1 - Velocidade de Execução"
 date_created: 2025-05-17
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 4
 tags: [bootcamp, ciclo1, principio, velocidade, execucao, agile]
 status: draft
+
 ---
 
 # BC - Aula 09 — Princípio Nº1: Velocidade de Execução

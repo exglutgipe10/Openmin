@@ -1,9 +1,12 @@
 ---
+
 tipo: concept
 titulo: Equipe Multidisciplinar — Dupla de Execução
 criado: 2026-04-19
+source_count: 1
 tags: [equipe, estrutura, gestao]
-fonte: raw/sources/ace-mentoria/21---Introdução-ao-método-de-4-etapas.mp3.txt
+fonte: raw/sources/ace-mentoria/21
+---Introdução-ao-método-de-4-etapas.mp3.txt
 status: stable
 ---
 

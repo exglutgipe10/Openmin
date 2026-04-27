@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Sistemas de Workflow"
 aliases: [workflow-sistemas, sistemas-workflow, workflow-bpm]
@@ -7,6 +8,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [workflow, sistemas, automacao, processos, n8n]
 status: stub
+
 ---
 
 ## Resumo

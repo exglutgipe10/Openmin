@@ -1,10 +1,12 @@
 ---
+
 id: "moc-vendas-sdr-uuid"
 tipo: map-of-content
 titulo: "MOC - Vendas / SDR"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 16
 tags: [moc, venda, sdr]
 fonte: manual
 agente_criador: manual

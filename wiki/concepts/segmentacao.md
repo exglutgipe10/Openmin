@@ -1,16 +1,18 @@
 ---
+
 type: concept
 title: "Segmentação"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 5
 tags:
   - audiencia
   - lead
   - marketing
   - personalizacao
   - segmentacao
-status: draft---
+status: draft
+---
 
 
 # Segmentação

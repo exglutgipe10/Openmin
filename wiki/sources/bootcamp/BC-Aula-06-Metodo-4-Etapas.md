@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 06 - O Método de 4 Etapas para Vender Através da Internet"
 date_created: 2025-05-17
@@ -8,9 +9,10 @@ source_url: ""
 author: "Lucas Félix / Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 2
+source_count: 7
 tags: [bootcamp, ciclo1, metodo, exploracao, escala, extracao]
 status: stable
+
 ---
 
 # BC - Aula 06 — O Método de 4 Etapas para Vender Através da Internet

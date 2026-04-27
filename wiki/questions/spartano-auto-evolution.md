@@ -1,11 +1,13 @@
 ---
+
 type: question
 title: "Spartano Auto Evolution"
 date_created: 2026-04-20
 date_updated: 2026-04-20
-source_count: 0
+source_count: 2
 tags: [auto-evolution, research, spartano]
 status: stub
+
 ---
 
 # Spartano Auto Evolution

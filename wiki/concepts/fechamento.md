@@ -1,17 +1,19 @@
 ---
+
 type: concept
 title: "Fechamento"
 aliases: [fechamento, close, fechar negocio, close sale]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 8
 tags:
   - assinatura
   - close
   - fechamento
   - negocio-fechado
   - venda
-status: draft---
+status: draft
+---
 
 
 # Fechamento

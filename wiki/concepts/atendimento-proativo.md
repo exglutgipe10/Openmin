@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Atendimento Proativo e Preventivo"
 aliases: [atendimento-proativo, customer-success-proativo, proactive-customer-care]
@@ -7,6 +8,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [atendimento, proativo, preventivo, retencao, cliente]
 status: stub
+
 ---
 
 ## Resumo

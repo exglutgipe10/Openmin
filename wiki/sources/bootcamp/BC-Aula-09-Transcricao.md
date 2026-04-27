@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 09 — Princípio Nº1 — Velocidade de Execução"
 date_created: 2025-05-18
@@ -11,6 +12,7 @@ date_ingested: 2026-04-27
 source_count: 0
 tags: [bootcamp, ciclo1, principio, velocidade, execucao, metodo-4-etapas]
 status: draft
+
 ---
 
 # Transcrição - BC - Aula 09 — Princípio Nº1 — Velocidade de Execução

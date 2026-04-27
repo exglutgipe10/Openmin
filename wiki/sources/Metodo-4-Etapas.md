@@ -1,6 +1,8 @@
 ---
+
 tipo: conceito
 criado: 2025-05-15
+source_count: 59
 tags: [growth-advisor, metodo, exploracao, escala, extracao]
 ---
 

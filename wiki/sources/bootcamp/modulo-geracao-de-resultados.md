@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "Módulo - Geração de Resultados"
 date_created: 2024-10-14
 date_updated: 2026-04-27
-source_count: 3
+source_count: 7
 tags: [bootcamp, modulo, resultados, metricas, reporting]
 status: draft
 source_file: raw/Anotações/Módulo - Geração de Resultados.md
+
 ---
 
 # Módulo - Geração de Resultados

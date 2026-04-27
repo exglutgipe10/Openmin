@@ -1,14 +1,17 @@
 ---
+
 tipo: learning
 titulo: WVE Workshop Vendas — Resumo Executivo
 criado: 2026-04-19
+source_count: 2
 tags:
   - fechamento
   - metodologia
   - venda
   - workshop
 fonte: raw/sources/wve/WVE1-Transcricao-Completa.md
-status: draft---
+status: draft
+---
 
 
 # WVE Workshop Vendas — Resumo

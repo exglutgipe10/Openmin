@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 dias"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, servicos-digitais, renda-rapida, fechamento]
 status: draft
 source_file: "raw/Anotações/BC - Live 79. 2 serviços SIMPLES para fazer R$ 1.000 em 15 DIAS.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2025-06-18
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

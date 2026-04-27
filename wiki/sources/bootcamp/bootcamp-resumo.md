@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "BootCamp — Resumo"
 date_created: 2026-04-20
 date_updated: 2026-04-20
-source_count: 0
+source_count: 5
 tags: [bootcamp, learning, sales, marketing]
 status: draft
 source_file: raw/Anotações/
+
 ---
 
 # BootCamp — Resumo

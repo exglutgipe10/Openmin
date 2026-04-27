@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Valor Percebido vs Valor Entregue"
 aliases: [valor-percebido, valor-entregue, perceived-value, delivered-value, valor-percebido-x-complexidade]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags: [valor, precificacao, marketing, perception, entrega]
 status: draft
+
 ---
 
 ## Resumo

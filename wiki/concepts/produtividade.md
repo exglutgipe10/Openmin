@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Produtividade"
 aliases: [produtividade-pessoal, gerenciamento-tempo, output, eficiencia-pessoal]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 5
 tags: [produtividade, tempo, gestao, performance, eficiencia]
 status: draft
+
 ---
 
 ## Resumo

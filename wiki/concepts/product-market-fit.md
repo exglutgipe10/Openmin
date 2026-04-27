@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Product-Market Fit"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 11
 tags: [product-market-fit, produto, mercado, validacao, crescimento, pmf]
 status: draft
+
 ---
 
 # Product-Market Fit

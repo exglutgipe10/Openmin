@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Persuasao — Framework Completo"
 date_created: 2026-04-20
@@ -10,7 +11,8 @@ tags:
   - growth
   - persuasao
   - venda
-status: draft---
+status: draft
+---
 
 
 # Persuasão — Framework Completo

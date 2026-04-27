@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Marca"
 aliases: [brand, branding, identidade]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 88
+source_count: 5
 tags:
   - branding
   - identidade-visual
   - marca
-status: stub---
+status: stub
+---
 
 
 ## Resumo

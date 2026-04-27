@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 56. Como usar as Reuniões Semanais para Reter os seus clientes"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, ciclo2, reunioes-semanais, retencao, metricas, north-star]
 status: draft
 source_file: "raw/Anotações/BC - Live 56. Como usar as REUNIÕES SEMANAIS para RETER os seus clientes.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2023-08
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

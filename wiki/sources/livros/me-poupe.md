@@ -1,15 +1,17 @@
 ---
+
 type: source
 title: "Me Poupe! — Nathalia Arcuri"
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 2
 tags: [livro, financaspessoais, nathalia-arcuri]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/Me Poupe!-Arcuri.md
 source_url: "https://www.amazon.com/dp/B07CX9GJ2R"
 author: "Nathalia Arcuri"
 date_published: 2022-09-12
+
 ---
 
 # Me Poupe! — Nathalia Arcuri

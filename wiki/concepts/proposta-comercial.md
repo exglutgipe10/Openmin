@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Proposta Comercial"
 aliases: [proposta comercial, proposta de serviços, proposta de valor B2B, commercial proposal]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 7
 tags:
   - fechamento
   - orcamento
@@ -12,7 +13,8 @@ tags:
   - proposta-de-servicos
   - vendas
   - vendas-b2b
-status: draft---
+status: draft
+---
 
 
 # Proposta Comercial

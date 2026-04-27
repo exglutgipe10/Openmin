@@ -1,14 +1,16 @@
 ---
+
 type: concept
 title: "Avatar"
 aliases: [persona, perfil ideal, ICP, cliente ideal]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 124
+source_count: 8
 tags:
   - icp
   - persona
-status: stub---
+status: stub
+---
 
 
 ## Resumo

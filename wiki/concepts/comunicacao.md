@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "Comunicação"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 50
+source_count: 3
 tags:
   - comunicacao
   - marketing
   - venda
-status: stub---
+status: stub
+---
 
 
 ## Resumo

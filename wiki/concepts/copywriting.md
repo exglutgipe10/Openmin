@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Copywriting"
 aliases: [copy, copywriter, redacao persuasiva, texto de vendas]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 5
+source_count: 11
 tags:
   - aida
   - comunicacao
@@ -14,7 +15,8 @@ tags:
   - marketing
   - persuasao
   - venda
-status: draft---
+status: draft
+---
 
 
 # Copywriting

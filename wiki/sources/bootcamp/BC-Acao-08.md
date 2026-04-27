@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ação 08"
 date_created: 2024-10-14
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2024-10-14
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo2, acao, copywriting, produto, tam]
 status: draft
+
 ---
 
 # BC - Ação 08

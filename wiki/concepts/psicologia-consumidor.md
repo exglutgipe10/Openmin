@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Psicologia do Consumidor"
 aliases: [psicologia-consumidor, comportamento-do-consumidor, psicologia-do-cliente]
@@ -7,6 +8,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [psicologia, consumidor, comportamento, neuromarketing, marketing]
 status: stub
+
 ---
 
 ## Resumo

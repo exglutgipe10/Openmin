@@ -1,9 +1,12 @@
 ---
+
 tipo: concept
 titulo: Cronograma de Execução — 15 Dias
 criado: 2026-04-19
+source_count: 3
 tags: [execucao, onboarding, 15-dias, cliente]
-fonte: raw/sources/ace-mentoria/12---O-framework-de-produto-que-será-o-seu-guia.mp3.txt
+fonte: raw/sources/ace-mentoria/12
+---O-framework-de-produto-que-será-o-seu-guia.mp3.txt
 status: stable
 ---
 

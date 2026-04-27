@@ -1,10 +1,13 @@
 ---
+
+source_count: 1
 tags:
   - obsidian
 criado: 2025-04-20T09:18:49-03:00
 atualizado: 2025-04-20T09:19:06-03:00
 Atualizado: 2025-04-20T09:19
-Criado: 2025-04-20T09:18:49-03:00---
+Criado: 2025-04-20T09:18:49-03:00
+---
 
 ## O que é o Segundo Cérebro?
 

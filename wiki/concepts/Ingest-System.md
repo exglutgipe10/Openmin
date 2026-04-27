@@ -1,7 +1,9 @@
 ---
+
 tipo: conceito
 criado: 2026-04-20
 atualizado: 2026-04-20
+source_count: 0
 tags: [system, backend, ingest, rag, pipeline]
 stack: [FastAPI, spaCy, sentence-transformers, Supabase]
 ---

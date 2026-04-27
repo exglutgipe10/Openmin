@@ -1,7 +1,9 @@
 ---
+
 tipo: project
 criado: 2026-04-14
 atualizado: 2026-04-14
+source_count: 2
 tags: [aiox, workflow, n8n, evolutionapi, whatsapp]
 origem: aiox
 links: [[LLM-WIKI]], [[04-Follow-Up]]

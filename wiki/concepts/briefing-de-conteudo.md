@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Briefing de Conteúdo"
 date_created: 2026-04-27
@@ -6,6 +7,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [briefing, conteudo, ia, pesquisa, persona, neuromarketing]
 status: stable
+
 ---
 
 # Briefing de Conteúdo

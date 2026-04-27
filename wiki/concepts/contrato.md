@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Contrato"
 aliases: [contrato, contract, acordo, terms, conditions, assinatura]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 4
 tags:
   - acordo
   - assinatura
@@ -13,7 +14,8 @@ tags:
   - legal
   - terms
   - vendas
-status: draft---
+status: draft
+---
 
 
 # Contrato

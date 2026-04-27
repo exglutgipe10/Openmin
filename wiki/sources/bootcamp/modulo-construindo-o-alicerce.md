@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "Módulo - Construindo o Alicerce"
 date_created: 2024-10-14
 date_updated: 2026-04-27
-source_count: 6
+source_count: 13
 tags: [bootcamp, modulo, alicerce, fundamentos]
 status: draft
 source_file: raw/Anotações/Módulo - Construindo o Alicerce.md
+
 ---
 
 # Módulo - Construindo o Alicerce

@@ -1,14 +1,17 @@
 ---
+
 title: Retenção de Clientes
 date_created: 2026-04-23
 date_updated: 2026-04-23
 type: concept
 status: stub
+source_count: 20
 tags:
   - clientes
   - retencao
   - successao
-  - venda---
+  - venda
+---
 
 
 # Retenção de Clientes

@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Otimização"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 5
 tags: [otimizacao, performance, eficiencia, melhoria, iteracao]
 status: draft
+
 ---
 
 # Otimização

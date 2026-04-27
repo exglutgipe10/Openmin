@@ -1,9 +1,10 @@
 ---
+
 type: concept
 title: "Funil de Vendas — Inbound vs Tradicional"
 date_created: 2026-04-22
 date_updated: 2026-04-22
-source_count: 1
+source_count: 6
 tags:
   - conversao
   - funil
@@ -12,7 +13,8 @@ tags:
   - marketing
   - outbound
   - venda
-status: draft---
+status: draft
+---
 
 
 # Funil de Vendas — Inbound vs Tradicional

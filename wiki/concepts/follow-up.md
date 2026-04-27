@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Follow-up"
 aliases: [followup, follow-up, pos-venda, reengajamento, revitalizacao, follow up]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 9
 tags:
   - follow-up
   - nurturing
@@ -12,7 +13,8 @@ tags:
   - reengajamento
   - retencao
   - venda
-status: draft---
+status: draft
+---
 
 
 # Follow-up

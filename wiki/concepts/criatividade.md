@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Criatividade"
 aliases: [criativo, criatividade em marketing, processo criativo, design, criativos de anúncios]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 4
+source_count: 5
 tags:
   - adobe
   - anuncios
@@ -14,7 +15,8 @@ tags:
   - marketing
   - photoshop
   - processo-criativo
-status: draft---
+status: draft
+---
 
 
 # Criatividade

@@ -1,15 +1,17 @@
 ---
+
 type: source
 title: "Seja Foda! — Caio Carneiro"
 date_created: 2024-09-27
 date_updated: 2026-04-22
-source_count: 1
+source_count: 2
 tags: [livro, mindset, produtividade, caio-carneiro]
 status: draft
 source_file: raw/Recursos/Highlights Kindle/Seja foda!-Carneiro.md
 source_url: "https://www.amazon.com/dp/B079GZM3P5"
 author: "Caio Carneiro"
 date_published: 2022-11-21
+
 ---
 
 # Seja Foda! — Caio Carneiro

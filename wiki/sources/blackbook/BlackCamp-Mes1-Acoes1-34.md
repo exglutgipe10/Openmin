@@ -1,11 +1,14 @@
 ---
+
 tipo: programa
 criado: 2026-04-14
+source_count: 0
 tags:
   - blackcamp
   - fundamentos
   - prospeccao
-  - venda---
+  - venda
+---
 
 
 # BlackCamp Mês 1 — Primeiros R$ 10K

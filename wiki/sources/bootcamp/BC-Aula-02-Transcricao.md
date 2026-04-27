@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 02 — Fundamentos de Marketing"
 date_created: 2025-05-16
@@ -16,7 +17,8 @@ tags:
   - jornada
   - kotler
   - marketing
-status: draft---
+status: draft
+---
 
 
 # Transcrição - BC - Aula 02 — Fundamentos de Marketing

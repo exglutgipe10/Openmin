@@ -1,7 +1,9 @@
 ---
+
 tipo: project
 criado: 2026-04-14
 atualizado: 2026-04-15
+source_count: 16
 tags: [prospeccao, automacao, n8n, whatsapp]
 ---
 

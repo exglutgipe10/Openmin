@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Objeção"
 aliases: [objecao, objeccao, handle objection, objection-handling]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 5
 tags:
   - fechamento
   - handle
@@ -12,7 +13,8 @@ tags:
   - objecao
   - resposta
   - venda
-status: draft---
+status: draft
+---
 
 
 # Objeção

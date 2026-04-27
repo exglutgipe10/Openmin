@@ -1,7 +1,9 @@
 ---
+
 tipo: index
 criado: 2026-04-16
 atualizado: 2026-04-16
+source_count: 1
 tags: [livros, learning, index]
 ---
 

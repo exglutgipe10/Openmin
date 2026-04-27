@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Checkpoint do Conhecimento 006: Fluxo de Vendas Estratégico"
 date_created: 2025-05-14
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-14
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 6
 tags: [bootcamp, checkpoint]
 status: stable
+
 ---
 
 # Checkpoint do Conhecimento 006: Fluxo de Vendas Estratégico

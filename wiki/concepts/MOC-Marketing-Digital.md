@@ -1,10 +1,12 @@
 ---
+
 id: "moc-marketing-digital-uuid"
 tipo: map-of-content
 titulo: "MOC - Marketing Digital"
 criado: 2026-04-13
 atualizado: 2026-04-16
 status: permanente
+source_count: 6
 tags: [moc, marketing, digital]
 fonte: manual
 agente_criador: manual

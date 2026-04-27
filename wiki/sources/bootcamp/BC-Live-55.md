@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 55. Etapas de um contrato de R$ 3.000 — da Prospecção à Gestão"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, ciclo2, etapas-projeto, contrato-3k, onboarding]
 status: draft
 source_file: "raw/Anotações/BC - Live 55. ETAPAS de um contrato de R$ 3.000 da PROSPECÇÃO a GESTÃO.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

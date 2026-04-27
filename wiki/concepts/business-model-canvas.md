@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Business Model Canvas"
 aliases: [BMC, business model canvas, canvas de Inovação, Osterwalder, modelo de negócio]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags:
   - bmc
   - business-model-canvas
@@ -12,7 +13,8 @@ tags:
   - modelo-de-negocio
   - osterwalder
   - planejamento
-status: draft---
+status: draft
+---
 
 
 # Business Model Canvas

@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Kelvin Cleito — 4 Frameworks Core"
 date_created: 2026-04-15
 date_updated: 2026-04-22
-source_count: 0
+source_count: 1
 tags: [frameworks, modelo-negocio]
 status: stable
+
 ---
 
 # KELVIN CLEITO — 4 FRAMEWORKS CORE

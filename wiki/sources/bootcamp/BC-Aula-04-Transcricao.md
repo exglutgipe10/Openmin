@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "Transcrição - BC - Aula 04 — Classificação dos Negócios pela Complexidade do Funil"
 date_created: 2025-05-18
@@ -15,7 +16,8 @@ tags:
   - complexidade
   - funil
   - precificacao
-status: draft---
+status: draft
+---
 
 
 # Transcrição - BC - Aula 04 — Classificação dos Negócios pela Complexidade do Funil

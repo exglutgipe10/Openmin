@@ -1,12 +1,15 @@
 ---
+
 tipo: conceito
 criado: 2026-04-15
+source_count: 0
 tags:
   - equacao
   - formula
   - growth-advisor
   - venda
-links: [[Metodo-4-Etapas], [Sistema-Vendas-Modular]]---
+links: [[Metodo-4-Etapas], [Sistema-Vendas-Modular]]
+---
 
 
 # Equação PIRE

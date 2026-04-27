@@ -1,14 +1,17 @@
 ---
+
 tipo: concept
 titulo: O Que Fazer Quando o Cliente Não Fecha na Hora
 criado: 2026-04-19
+source_count: 4
 tags:
   - fechamento
   - follow-up
   - objection-handling
   - venda
 fonte: raw/sources/bootcamp-l-felix/Bootcamp-L-Felix-Clientes-que-Pagam.md
-status: stable---
+status: stable
+---
 
 
 # Follow-Up — Quando o Cliente Não Fecha na Hora

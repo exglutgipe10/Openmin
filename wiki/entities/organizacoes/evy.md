@@ -1,11 +1,13 @@
 ---
+
 type: entity
 title: "Evy — Rainha Spartana"
 date_created: 2026-04-17
 date_updated: 2026-04-22
-source_count: 0
+source_count: 7
 tags: [evy, persona, hermes, rainha-spartana]
 status: stable
+
 ---
 
 # Evy — Rainha Spartana

@@ -1,13 +1,16 @@
 ---
+
 tipo: concept
 titulo: ICP — Perfil de Cliente Ideal (R$ 3.000/mês)
 criado: 2026-04-19
+source_count: 11
 tags:
   - growth
   - icp
   - venda
 fonte: raw/sources/bootcamp-l-felix/Bootcamp-L-Felix-Aula1-Parte1.md
-status: stable---
+status: stable
+---
 
 
 # ICP — Cliente que Paga R$ 3.000/mês

@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Kelvin Cleito — Pitches e Scripts"
 date_created: 2026-04-15
 date_updated: 2026-04-22
-source_count: 0
+source_count: 1
 tags: [scripts, vendas]
 status: stable
+
 ---
 
 # KELVIN CLEITO — PITCHES E SCRIPTOS DE VENDA

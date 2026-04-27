@@ -1,12 +1,14 @@
 ---
+
 type: source
 title: "Módulo - Fluxo de Atendimento"
 date_created: 2024-10-14
 date_updated: 2026-04-27
-source_count: 4
+source_count: 3
 tags: [bootcamp, modulo, atendimento, fluxo]
 status: draft
 source_file: raw/Anotações/Módulo - Fluxo de Atendimento.md
+
 ---
 
 # Módulo - Fluxo de Atendimento

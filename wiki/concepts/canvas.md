@@ -1,10 +1,11 @@
 ---
+
 type: concept
 title: "Canvas"
 aliases: [canvas, business model canvas, canvas de negócio, modelo canvas]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 2
+source_count: 4
 tags:
   - business-model-canvas
   - canvas
@@ -12,7 +13,8 @@ tags:
   - lean-canvas
   - modelo-de-negocio
   - planejamento
-status: draft---
+status: draft
+---
 
 
 # Canvas

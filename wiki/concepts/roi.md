@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "ROI"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 7
 tags: [roi, retorno, investimento, financeiro, lucratividade]
 status: draft
+
 ---
 
 # ROI

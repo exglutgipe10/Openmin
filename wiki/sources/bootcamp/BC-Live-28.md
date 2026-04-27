@@ -1,9 +1,10 @@
 ---
+
 type: source
 title: "BC - Live 28. Repertório - o que separa o bom do excepcional"
 date_created: 2025-04-27
 date_updated: 2025-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, live, ciclo2, repertorio, diferencial-competitivo, gestao]
 status: draft
 source_file: "raw/Anotações/BC - Live 28. Repertório - o que separa o bom do excepcional.md"
@@ -11,6 +12,7 @@ source_url: ""
 author: "Lucas (Rugido)"
 date_published: 2025-02-01
 date_ingested: 2026-04-27
+
 ---
 
 ## TL;DR

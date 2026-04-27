@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Produção"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 0
+source_count: 3
 tags: [producao, entrega, servicos, operacoes, output, criacao]
 status: draft
+
 ---
 
 # Produção

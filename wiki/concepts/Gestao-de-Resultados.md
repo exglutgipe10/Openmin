@@ -1,11 +1,14 @@
 ---
+
 tipo: conceito
 criado: 2025-05-15
+source_count: 41
 tags:
   - first-value
   - gestao
   - icp
-  - resultados---
+  - resultados
+---
 
 
 # Gestão de Resultados e Equação do Projeto de Alto Valor

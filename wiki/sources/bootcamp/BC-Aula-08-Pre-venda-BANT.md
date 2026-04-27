@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 08 - Pré-venda (BANT)"
 date_created: 2025-05-17
@@ -8,7 +9,7 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-17
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags:
   - bant
   - bootcamp
@@ -16,7 +17,8 @@ tags:
   - lead
   - pre-venda
   - qualificacao
-status: draft---
+status: draft
+---
 
 
 # BC - Aula 08 — Pré-venda (BANT)

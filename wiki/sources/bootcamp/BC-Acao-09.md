@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ação 09"
 date_created: 2024-03-24
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2024-03-24
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo2, acao, geracao-de-resultados, metodo-4-etapas]
 status: draft
+
 ---
 
 # BC - Ação 09

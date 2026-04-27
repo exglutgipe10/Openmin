@@ -1,15 +1,17 @@
 ---
+
 type: concept
 title: "E-mail Marketing"
 aliases: [email marketing, mailing, newsletter]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 74
+source_count: 1
 tags:
   - automacao
   - mailing
   - nutricao
-status: stub---
+status: stub
+---
 
 
 ## Resumo

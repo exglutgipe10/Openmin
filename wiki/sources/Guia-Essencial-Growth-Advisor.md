@@ -1,6 +1,8 @@
 ---
+
 tipo: guia
 criado: 2025-05-15
+source_count: 8
 tags: [growth-advisor, fundamentos, quiz, gabarito]
 ---
 

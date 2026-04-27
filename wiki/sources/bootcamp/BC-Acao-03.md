@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Ação 03"
 date_created: 2024-03-19
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2024-03-19
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags: [bootcamp, ciclo1, acao, fundamentos, growth-advisor]
 status: draft
+
 ---
 
 # BC - Ação 03

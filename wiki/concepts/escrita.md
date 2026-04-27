@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Escrita"
 aliases: []
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 11
+source_count: 3
 tags: [escrita, copywriting, conteudo]
 status: stub
+
 ---
 
 ## Resumo

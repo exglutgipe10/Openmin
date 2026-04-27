@@ -1,4 +1,5 @@
 ---
+
 type: concept
 title: "Oratória"
 aliases: [comunicacao-oral, falar-em-publico, apresentacao-oral, el-professor-da-oratoria]
@@ -7,6 +8,7 @@ date_updated: 2026-04-27
 source_count: 1
 tags: [comunicacao, oratoria, persuasao, public-speaking]
 status: stub
+
 ---
 
 ## Resumo

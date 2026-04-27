@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Arquitetura"
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 4
 tags: [arquitetura, sistemas, design, bots, automacao]
 status: draft
+
 ---
 
 # Arquitetura

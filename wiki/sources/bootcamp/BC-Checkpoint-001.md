@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Checkpoint do Conhecimento 001"
 date_created: 2025-04-25
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-04-25
 date_ingested: 2026-04-27
-source_count: 1
+source_count: 2
 tags: [bootcamp, ciclo1, checkpoint, fundamentos, growth-advisor]
 status: stable
+
 ---
 
 # BC - Checkpoint do Conhecimento 001

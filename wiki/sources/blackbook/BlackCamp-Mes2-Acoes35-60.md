@@ -1,6 +1,8 @@
 ---
+
 tipo: programa
 criado: 2026-04-14
+source_count: 0
 tags: [blackcamp, recorrencia, integracao, upsell]
 ---
 

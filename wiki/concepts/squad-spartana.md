@@ -1,11 +1,13 @@
 ---
+
 type: concept
 title: "Squad Spartana"
 date_created: 2026-04-20
 date_updated: 2026-04-22
-source_count: 0
+source_count: 8
 tags: [squad, agentes, automacao, stack, hermes, n8n]
 status: stable
+
 ---
 
 # Squad Spartana

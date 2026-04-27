@@ -1,12 +1,14 @@
 ---
+
 type: concept
 title: "Gestão Ágil de Projetos"
 aliases: [gestao-agil, agile-management, agile-project-management, scrum, kanban]
 date_created: 2026-04-27
 date_updated: 2026-04-27
-source_count: 1
+source_count: 2
 tags: [gestao, agile, projetos, scrum, kanban, metodologia]
 status: draft
+
 ---
 
 ## Resumo

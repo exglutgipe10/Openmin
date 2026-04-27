@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 15 - Outros Produtos Quentes no Mercado"
 date_created: 2025-05-19
@@ -8,9 +9,10 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 2
 tags: [bootcamp, ciclo2, produto, validacao, mercado, promessa-unica]
 status: draft
+
 ---
 
 # BC - Aula 15 — Outros Produtos Quentes no Mercado

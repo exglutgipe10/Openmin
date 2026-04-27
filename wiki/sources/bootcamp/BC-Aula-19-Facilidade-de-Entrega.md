@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 19 - Facilidade de Entrega e a Lapidação Aplicada aos Processos"
 date_created: 2025-05-19
@@ -8,7 +9,7 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-19
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 1
 tags:
   - bootcamp
   - ciclo2
@@ -16,7 +17,8 @@ tags:
   - escala
   - operacional
   - processos
-status: draft---
+status: draft
+---
 
 
 # BC - Aula 19 — Facilidade de Entrega e a Lapidação Aplicada aos Processos

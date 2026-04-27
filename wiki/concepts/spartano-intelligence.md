@@ -1,8 +1,10 @@
 ---
+
 type: concept
 title: "Spartano Intelligence System"
 date_created: 2026-04-22
 date_updated: 2026-04-22
+source_count: 1
 tags: [prospeccao, ia, spartano, inteliencia]
 status: draft
 ---

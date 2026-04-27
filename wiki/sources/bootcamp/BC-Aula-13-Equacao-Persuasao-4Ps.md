@@ -1,4 +1,5 @@
 ---
+
 type: source
 title: "BC - Aula 13 - A Equação de Persuasão e os 4Ps de Copywriting"
 date_created: 2025-05-18
@@ -8,7 +9,7 @@ source_url: ""
 author: "Growth Advisor"
 date_published: 2025-05-18
 date_ingested: 2026-04-27
-source_count: 0
+source_count: 4
 tags:
   - 4ps
   - bootcamp
@@ -16,7 +17,8 @@ tags:
   - copywriting
   - persuasao
   - produto
-status: draft---
+status: draft
+---
 
 
 # BC - Aula 13 — A Equação de Persuasão e os 4Ps de Copywriting
