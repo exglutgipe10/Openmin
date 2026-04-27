@@ -5,7 +5,7 @@ tags:
   - conceito
 criado: 2025-04-26T00:12:47-03:00
 atualizado: 2025-05-14T17:29:40-03:00
-Atualizado: 2025-05-14T17:29
+Atualizado: 2026-04-27
 Criado: 2025-04-26T00:12:47-03:00
 ---
 ## 🤔 O que é?
@@ -36,7 +36,7 @@ Pense numa feira livre. Milhares de pessoas passam pelos corredores. Algumas par
 ## 🌉 Conexões
 
 - [[BC - Live 4. Jornada do Consumidor]]
-- [[Gatilhos Mentais]]
+- [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 - [[🧠 Copywriting]]
 - [[🧠 Lead Qualificado]]
 

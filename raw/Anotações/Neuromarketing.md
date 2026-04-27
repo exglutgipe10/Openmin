@@ -6,7 +6,7 @@ tags:
   - Funil-de-vendas
 criado: 2025-05-03T12:09:55-03:00
 atualizado: 2025-05-14T17:29:40-03:00
-Atualizado: 2025-05-14T17:29
+Atualizado: 2026-04-27
 Criado: 2025-05-03T12:09:55-03:00
 ---
 ## 🤔 O que é?
@@ -36,7 +36,7 @@ Pense em um termômetro que mede emoções em vez de temperatura. O neuromarketi
 ---
 ## 🌉 Conexões
 
-- [[Gatilhos Mentais]]
+- [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 - [[🧠 Psicologia do Consumo]]
 - [[🧠 Teste A/B]]
 - [[🧠 Branding]]

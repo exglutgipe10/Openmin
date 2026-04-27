@@ -5,7 +5,7 @@ tags:
   - Gatilho
 criado: 2025-05-14T14:51:12-03:00
 atualizado: 2025-05-14T17:29:24-03:00
-Atualizado: 2025-05-14T17:29
+Atualizado: 2026-04-27
 Criado: 2025-05-14T14:51:12-03:00
 ---
 ## 🤔 O que é?
@@ -36,7 +36,7 @@ Um restaurante sem fila pode ser ótimo, mas o com fila parece melhor. A **fila 
 ---
 ## 🌉 Conexões
 
-- [[Gatilhos Mentais]]
+- [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 - [[BC - Live 4. Jornada do Consumidor]]
 - [[Neuromarketing]]
 

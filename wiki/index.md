@@ -14,6 +14,9 @@ source_count: ~400+
 
 - [[wiki/sources/bootcamp/bootcamp-resumo]] — Resumo + referências para `raw/Anotações/`
 - [[wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto]] — Aula 07: linha do tempo do projeto (pré-venda → execução)
+- [[wiki/sources/bootcamp/BC-Ciclo-1]] — Ciclo 1: Alicerce do profissional mais bem pago do mercado
+- [[wiki/sources/bootcamp/BC-Checkpoint-001]] — Checkpoint 001: Fundamentos do Growth Advisor
+- [[wiki/sources/bootcamp/BC-Aula-06-Metodo-4-Etapas]] — Aula 06: Método de 4 Etapas
 - [[wiki/sources/bootcamp/BC-Ciclo-2]] — Ciclo 2: Excelência em Gestão e Geração de Resultados
 - [[wiki/sources/bootcamp/modulo-copywriting-oferta-produtos]] — Módulo: Copywriting, Oferta e Produtos
 - [[wiki/sources/bootcamp/modulo-construindo-o-alicerce]] — Módulo: Construindo o Alicerce
@@ -28,6 +31,7 @@ source_count: ~400+
 - [[wiki/sources/Livros-Vendas-Persuasao]] — Livros de vendas e persuasão
 - [[wiki/sources/WVE-Workshop-Vendas-Resumo]] — Workshop de vendas
 - [[wiki/sources/No-Show-Playbook]] — Playbook para casos de no-show
+- [[wiki/sources/campanhas/N8N-Workflows]] — N8N: Automação visual de processos
 
 ### Growth & Management
 
@@ -284,6 +288,11 @@ source_count: ~400+
 ### Sales & Business
 
 
+- [[wiki/concepts/gatilhos-mentais]] — Gatilhos Mentais (persuasão, neuromarketing)
+- [[wiki/concepts/fidelizacao-e-ltv]] — Fidelização e LTV (Lifetime Value)
+- [[wiki/concepts/processo-comercial-consultivo]] — Processo Comercial Consultivo
+- [[wiki/concepts/briefing-de-conteudo]] — Briefing de Conteúdo (criação com IA)
+- [[wiki/concepts/oito-pilares-produto-perfeito]] — 8 Pilares de um Produto Perfeito (Gary Bencivenga)
 - [[wiki/concepts/blackbook-vendas]] — Black book de vendas
 - [[wiki/concepts/icp-cliente-ideal]] — ICP do cliente ideal
 - [[wiki/concepts/prospeccao-b2b-metodologia]] — Metodologia de prospecção B2B

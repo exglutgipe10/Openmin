@@ -3,7 +3,7 @@ tags:
   - IA
   - Conteudo
 Criado: 2025-04-09T10:45:20-03:00
-Atualizado: 2025-05-14T12:08
+Atualizado: 2026-04-27
 ---
 b
 *Objetivo* -
@@ -39,6 +39,6 @@ Usar a ia para ter ideias é reunir o maior numero de ideias correlacionada ao a
 - [[wiki/concepts/neuromarketing]] — Neuromarketing para criar conteúdo com impacto emocional
 - [[wiki/concepts/marketing-4-0]] — Framework de marketing digital
 - [[Persona]] — Definição do público-alvo ideal
-- [[Gatilhos Mentais]] — Gatilhos para engajar e converter
+- [[wiki/concepts/gatilhos-mentais|Gatilhos Mentais]] — ✅ criado 2026-04-27
 Ex:
 1. Uma segunda opção também válida seria perguntar isso no perplexity. "O que os donos de gatos estão comentando nas redes sociais e fóruns sobre a saúde deles? Quais dúvidas eles geralmente perguntam na internet como se estivessem em uma consulta veterinária?"

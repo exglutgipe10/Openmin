@@ -46,7 +46,7 @@ Em vez de pensar só na "carinha que conversa com o usuário", você entende **o
 - [[wiki/concepts/automacao-de-atendimento|Automação de Atendimento]] — criado
 - [[Citizen Developer]]
 - [[wiki/concepts/inteligencia-artificial|Inteligência Artificial]] — criado
-- [[N8N]]
+- [[wiki/sources/campanhas/N8N-Workflows|N8N]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

@@ -7,6 +7,38 @@ source_count: 0
 
 # Wiki Log
 
+## 2026-04-27 — wiki-linker batch 2 | 10 notas criadas | links atualizados
+
+### Sources Criados
+
+- `wiki/sources/bootcamp/BC-Ciclo-1.md` — Ciclo 1: Alicerce do profissional mais bem pago
+- `wiki/sources/bootcamp/BC-Aula-06-Metodo-4-Etapas.md` — Aula 06: Método de 4 Etapas
+- `wiki/sources/bootcamp/BC-Checkpoint-001.md` — Checkpoint 001: Fundamentos Growth Advisor
+- `wiki/sources/campanhas/N8N-Workflows.md` — N8N: Automação visual de processos
+
+### Concepts Criados
+
+- `wiki/concepts/oito-pilares-produto-perfeito.md` — 8 Pilares de um Produto Perfeito (Gary Bencivenga)
+- `wiki/concepts/gatilhos-mentais.md` — Gatilhos Mentais (neuromarketing, persuasão)
+- `wiki/concepts/fidelizacao-e-ltv.md` — Fidelização e LTV (Lifetime Value)
+- `wiki/concepts/processo-comercial-consultivo.md` — Processo Comercial Consultivo
+- `wiki/concepts/briefing-de-conteudo.md` — Briefing de Conteúdo (criação com IA)
+- `wiki/concepts/crm.md` — CRM (Customer Relationship Management) — já existia, verificado
+
+### Arquivos raw Atualizados
+
+- `Arquitetura de Bots.md` — link N8N atualizado
+- `Briefing de Conteúdo.md` — link Gatilhos Mentais atualizado
+- `Influência e Prova Social.md` — link Gatilhos Mentais atualizado
+- `Funil de Vendas.md` — link Gatilhos Mentais atualizado
+- `Neuromarketing.md` — link Gatilhos Mentais atualizado
+
+### Index Atualizado
+
+- `wiki/index.md` — Bootcamp, Sales & Persuasion e Sales & Business atualizados
+
+---
+
 ## 2026-04-27 — ingest | BC - Aula 07 + Funil Estratégico + Jornada do Consumidor
 
 ### Conceitos Criados
