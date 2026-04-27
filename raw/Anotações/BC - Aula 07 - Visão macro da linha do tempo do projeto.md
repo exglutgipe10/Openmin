@@ -9,7 +9,7 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce
 Categoria: Aula
 Criado: 2025-05-17T13:10:48-03:00
-Atualizado: 2025-06-16T13:30
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -80,10 +80,10 @@ Pense numa fábrica:
 ## 🌉 Conexões
 
 - [[BC - Aula 06 - O método de 4 etapas para vender através da internet]]
-- [[Funil Estratégico]]
-- [[BC - Live 4. Jornada do Consumidor]]
-- [[ Organização e Previsibilidade de Projetos]]
-  [[BC - Checkpoint do Conhecimento 009]]
+- [[wiki/concepts/funil-estrategico|Funil Estratégico]] — ✅ criado
+- [[wiki/concepts/jornada-do-consumidor|BC - Live 4. Jornada do Consumidor]] — ✅ criado
+- [[wiki/concepts/Gestao-de-Resultados|Gestão de Resultados]] — organização e previsibilidade
+- [[BC - Checkpoint do Conhecimento 009]]
 - [[Transcrição - BC - Aula 07 - Visão macro da linha do tempo do projeto]]
 - [[Módulo - Construindo o Alicerce]]
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Recursos/Livros/A mágica de pensar grande.md",
+                "file": "wiki/concepts/jornada-do-consumidor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "A mágica de pensar grande"
+              "title": "jornada-do-consumidor"
             }
           }
         ]
@@ -237,13 +237,14 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
-    "Biblioteca/+ Lista Livros.md",
-    "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
-    "wiki/sources/daily/2026-04-27.md",
     "raw/Anotações/BC - Aula 07 - Visão macro da linha do tempo do projeto.md",
+    "wiki/concepts/funil-estrategico.md",
+    "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
+    "Biblioteca/+ Lista Livros.md",
+    "raw/Recursos/Livros/A mágica de pensar grande.md",
+    "wiki/sources/daily/2026-04-27.md",
     "wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto.md",
     "wiki/concepts/jornada-do-consumidor.md",
-    "wiki/concepts/funil-estrategico.md",
     "raw/Youtube/Vou gerar R$33 milhões pelo Instagram seguindo esses 6 passos.md",
     "wiki/sources/Agencia-Spartana-Compilacao.md",
     "wiki/sources/projetos/Caixa-Rapido/WORKFLOWS/02-Analise-Dores.md",
@@ -265,7 +266,6 @@
     "wiki/sources/blackbook/bb-8.md",
     "wiki/sources/blackbook/bb-3.md",
     "wiki/sources/blackbook/bb-2.md",
-    "wiki/sources/blackbook/bb-1.md",
     "wiki/sources/blackbook/Ação 1 a 7 do BlackBook.pdf",
     "wiki/sources/blackbook/06 - Ações 44 a 52 do BlackBook.pdf",
     "wiki/sources/blackbook/05 - Ações 35 a 44 do BlackBook.pdf",
