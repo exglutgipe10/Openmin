@@ -1,16 +1,57 @@
 # WIKI-LINKER SKILL
 
-**Versão:** 1.0
+**Versão:** 2.0
 **Autor:** Spartano AI
 **Data:** 2026-04-27
+**Tipo:** Passive + Active Commands
 
 ---
 
 ## OVERVIEW
 
-Esta skill automatiza o fluxo de **criar notas wiki** a partir de links não-criados encontrados em arquivos raw, e **atualizar os links** na nota original quando a nota wiki é criada.
+Skill para **criar notas wiki** a partir de links não-criados encontrados em arquivos raw, e **atualizar os links** na nota original quando a nota wiki é criada.
 
 **Regra central:** Quando um link `[[nome-da-nota]]` é encontrado em um arquivo raw e a nota wiki correspondente não existe, criar a nota wiki E atualizar o link no arquivo original para apontar para a wiki.
+
+---
+
+## COMMANDS
+
+### `/wiki-linker scan`
+**O que faz:** Escaneia todos os arquivos raw em `raw/Anotações/` e encontra todos os links `[[...]]` que ainda não existem na wiki.
+
+**Output:**
+```
+## Links NÃO CRIADOS na wiki
+
+Total: XX orphan links encontrados
+
+Prioridade Alta:
+1. [[Nome]] — XX refs — Principais arquivos: file1.md, file2.md
+2. [[Nome]] — XX refs — ...
+```
+
+### `/wiki-linker create <nome-da-nota>`
+**O que faz:** Cria a nota wiki e atualiza todos os links nos arquivos raw.
+
+**Fluxo:**
+1. Grep em wiki/ para verificar se existe
+2. Se não existe, criar `wiki/concepts/nome.md` ou `wiki/sources/...`
+3. Grep em raw/ para encontrar todos os arquivos que linkam para ela
+4. Atualizar cada arquivo raw com `[[wiki/path/nota|Title]] — ✅ criado`
+5. Atualizar frontmatter `Atualizado: YYYY-MM-DD`
+6. Adicionar ao log.md
+7. Adicionar ao index.md
+
+### `/wiki-linker ingest <arquivo raw>`
+**O que faz:** Faz o ingest completo de um arquivo raw como source na wiki.
+
+**Fluxo:**
+1. Ler o arquivo raw completo
+2. Criar `wiki/sources/...` com template de source
+3. Atualizar links internos do arquivo raw
+4. Atualizar frontmatter
+5. Adicionar ao log.md e index.md
 
 ---
 
@@ -20,7 +61,7 @@ Esta skill automatiza o fluxo de **criar notas wiki** a partir de links não-cri
 
 ```
 1. DETECTAR   → Encontrar link [[Nome da Nota]] em arquivo raw
-2. VERIFICAR  → Buscar se wiki/concepts/nome-da-nota.md existe
+2. VERIFICAR  → Buscar se wiki/concepts/nome-da-nota.md existe (Grep)
 3. CRIAR      → Se não existe, criar a nota wiki com template
 4. ATUALIZAR  → Modificar link no arquivo raw para [[wiki/concepts/nome-da-nota|Title]] — ✅ criado
 5. CONFIRMAR  → Adicionar ao log.md e index.md
@@ -134,11 +175,6 @@ status: stable
 - [[wiki/sources/pasta/arquivo|Title]] — ✅ criado
 ```
 
-### Se o arquivo original for a fonte direta:
-```markdown
-- [[Transcrição - BC - Aula 07]] → [[wiki/sources/bootcamp/BC-Aula-07|Transcrição - BC - Aula 07]] — ✅ ingest criado
-```
-
 ---
 
 ## ATUALIZAÇÃO OBRIGATÓRIA DO FRONTMATTER
@@ -153,24 +189,6 @@ Quando atualizar um link em arquivo raw:
    ```
 
 2. **Formato da data:** `YYYY-MM-DD` ou `YYYY-MM-DDTHH:MM`
-
----
-
-## FLUXO: QUANDO NOTA NOVA CHEGA NO RAW
-
-### Gatilho: Novo arquivo detectado em `raw/`
-
-```
-1. IDENTIFICAR  → Notar novo arquivo em raw/
-2. VERIFICAR    → Buscar se existe nota wiki correspondente em wiki/sources/
-3. ATUALIZAR    → Se raw é mais novo que wiki:
-                  a. Atualizar frontmatter date_updated no wiki
-                  b. Verificar se backlinks estão corretos
-                  c. Adicionar entrada no log.md
-4. LINKAR       → Se raw tem links para conceitos:
-                  a. Verificar se conceitos existem na wiki
-                  b. Adicionar links faltantes na wiki
-```
 
 ---
 
@@ -200,17 +218,34 @@ Ao editar qualquer arquivo, fazer **antes de salvar**:
  wiki: wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto.md (aula + transcrição)
 ```
 
-### Link para checkpoint
+### Módulos do Bootcamp
 ```
- raw: [[BC - Checkpoint do Conhecimento 009]]
- wiki: wiki/sources/bootcamp/BC-Checkpoint-009.md (se existir)
+ raw: [[Módulo - Construindo o Alicerce]]
+ wiki: wiki/sources/bootcamp/modulo-construindo-o-alicerce.md
 ```
 
-### Conceitos existentes que não são "não criados":
+### Ciclo do Bootcamp
 ```
- raw: [[Gestão de Resultados]] → wiki/concepts/Gestao-de-Resultados.md (EXISTE)
- raw: [[Funil Estratégico]] → wiki/concepts/funil-estrategico.md (CRIADO)
+ raw: [[BC - Ciclo 2]]
+ wiki: wiki/sources/bootcamp/BC-Ciclo-2.md
 ```
+
+---
+
+## TOP LINKS NÃO CRIADOS (por volume de refs)
+
+| Prioridade | Link | Refs | Categoria |
+|------------|------|------|----------|
+| 1 | [[BC - Ciclo 2]] | 27 | source |
+| 2 | [[Módulo - Copywriting, Oferta e Produtos]] | 21 | source |
+| 3 | [[Módulo - Construindo o Alicerce]] | 19 | source |
+| 4 | [[Automação de Atendimento]] | 14 | concept |
+| 5 | [[Inteligência Artificial]] | 11 | concept |
+| 6 | [[BC - Live 4. Jornada do Consumidor]] | 9 | source |
+| 7 | [[Modulo - Geração de Resultados]] | 8 | source |
+| 8 | [[Modulo - Fluxo de Atendimento]] | 8 | source |
+| 9 | [[Funil de Vendas]] | 8 | concept |
+| 10 | [[Os 8 Pilares de um produto perfeito]] | 8 | concept |
 
 ---
 
@@ -220,18 +255,7 @@ Ao editar qualquer arquivo, fazer **antes de salvar**:
 2. **NÃO deixar link quebrado** — Se não existe e não vai criar, avisar usuário
 3. **NÃO esquecer de atualizar frontmatter** — Data de atualização deve refletir a edição
 4. **NÃO pular log e index** — Cada nota criada ou atualizada deve ser registrada
-
----
-
-## COMANDO TRIGGER
-
-Esta skill é **passiva** — é ativada automaticamente quando:
-
-1. Você pede para "criar nota wiki" ou "fazer ingest"
-2. Encontra links `[[...]]` em arquivos raw
-3. Responde a "atualize os links"
-
-Não tem comando trigger próprio. Ela integra ao fluxo de trabalho do CLAUDE.md.
+5. **NÃO fazer ingest sem ler o arquivo completo** — Ler todo o conteúdo antes de resumir
 
 ---
 
@@ -241,9 +265,10 @@ Não tem comando trigger próprio. Ela integra ao fluxo de trabalho do CLAUDE.md
 □ Link [[Nome]] encontrado em raw/
 □ Grep em wiki/ retorna "No files found"
 □ Criar wiki/concepts/nome.md com template
-□ Editar raw/ → [[wiki/concepts/nome|Title]] — ✅ criado
+□ Grep em raw/ para encontrar todos os refs
+□ Para cada arquivo: Editar raw/ → [[wiki/concepts/nome|Title]] — ✅ criado
 □ Atualizar frontmatter raw/ (Atualizado: YYYY-MM-DD)
-□ Grep → wiki/index.md → adicionar entrada
-□ wiki/log.md → adicionar entrada do ingest
-□ Daily note → adicionar entrada
+□ Adicionar ao wiki/log.md
+□ Adicionar ao wiki/index.md
+□ Adicionar à daily note
 ```
