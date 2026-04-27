@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Recursos/Modelos/📋 Planner Semanal.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-27"
+              "title": "📋 Planner Semanal"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Recursos/Modelos/📋 Planner Semanal.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-27"
+              "title": "Gráfico de 📋 Planner Semanal"
             }
           },
           {
@@ -234,10 +234,13 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "efbee4f3d3d4edb7",
+  "active": "c7c1f5aa8144dba8",
   "lastOpenFiles": [
-    "raw/Diário/2026-04-26.md",
+    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
+    "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
+    "raw/Recursos/Modelos/Planner Semanal.md",
     "raw/Diário/2026-04-27.md",
+    "raw/Diário/2026-04-26.md",
     "raw/Diário/2026-04-23.md",
     "raw/Diário/2026-04-22.md",
     "raw/1. Projetos/Marketing e Vendas/EVD/Aqui primeiro/Nível 3 - Facebook Ads. Setup, Escala e Contingência.md",
@@ -260,9 +263,6 @@
     "wiki/concepts/relevancia-estatistica.md",
     "wiki/concepts/atendimento-proativo.md",
     "wiki/concepts/treinamento-comercial.md",
-    "wiki/concepts/metricas-marketing-performance.md",
-    "wiki/concepts/abordagem-consultiva-vendas.md",
-    "wiki/concepts/gestao-agil-projetos.md",
     "raw/_debug_snippet.txt",
     "raw/Anotações/sedgIrsAs",
     "raw/Anotações/sedSN9VSL",
