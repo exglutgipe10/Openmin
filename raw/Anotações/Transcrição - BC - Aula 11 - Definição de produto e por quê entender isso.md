@@ -16,6 +16,7 @@ Atualizado: 2025-06-16T13:32
 [[BC - Aula 11 - Definição de produto e por quê entender isso]]
 [[BC - Checkpoint do Conhecimento 013]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-11-Transcricao|Transcrição - BC - Aula 11]] — wiki/sources/bootcamp/BC-Aula-11-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

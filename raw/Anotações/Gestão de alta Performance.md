@@ -3,7 +3,7 @@ tags:
   - livro
 criado: 2024-03-24T10:17:13-03:00
 atualizado: 2024-09-23T16:00:53-03:00
-Atualizado: 2024-09-23T16:01
+Atualizado: 2026-04-27T16:01
 Criado: 2024-03-24T10:17:13-03:00
 ---
 ![](https://t8426834.p.clickup-attachments.com/t8426834/25edbc85-1689-4656-a85b-d79bf7dfa067/71KnkSHhpgL.jpg)
@@ -235,3 +235,7 @@ Pedir a um membro da equipe para fazer algo inédito pode ser uma experiência d
 No entanto, ao invés de deixá-los aprender apenas com a experiência de resolver essa tarefa, avalie onde cada membro da equipe se encontra e oriente-as com base maturidade relevante para a tarefa (TRM). À medida que suas habilidades se desenvolvam, continue a orientá-los através de treinamentos _one on one._
 
 Gestão, seja ela de alta performance ou não, é uma série de desafios sem fim. Como gestor, você deve ser capaz de se adaptar, empatizar e escutar, habilidades essenciais de todo gestor de alta performance.
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/resistencia|Resistência]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27

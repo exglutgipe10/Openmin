@@ -5,7 +5,7 @@ tags:
   - conceito
 Categoria: Conceito
 Criado: 2025-05-19
-Atualizado: 2025-05-19T15:02
+Atualizado: 2026-04-27
 ---
 
 ---
@@ -39,6 +39,7 @@ Imagine um cliente como um amigo: quanto mais tempo essa amizade dura e mais tro
 - [[Valor Percebido]]
 - [[Proposta única de valor]]
 - [[Influência e Prova Social]]
+- [[wiki/concepts/fidelizacao-e-ltv|Fidelização e LTV]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

@@ -6,7 +6,7 @@ tags:
   - Aprofundamento
 criado: 2025-04-29T14:11:29-03:00
 atualizado: 2025-05-14T17:30:48-03:00
-Atualizado: 2025-05-14T17:30
+Atualizado: 2026-04-27T17:30
 Criado: 2025-04-29T14:11:29-03:00
 ---
 ## 🤔 O que é?
@@ -47,3 +47,6 @@ Imagine que em vez de jogar a mesma isca para todos os peixes, você **escolhe a
 - Coleta leads de forma automatizada e estratégica
 - Usa comportamento do usuário como gatilho
 - Gera mais conversões com menos fricção
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/atencao|Atenção]] — ✅ criado 2026-04-27

@@ -8,8 +8,8 @@ tags:
   - Relacionamento
   - Aprofundamento
 criado: 2025-04-29T14:13:07-03:00
-atualizado: 2025-05-14T17:30:48-03:00
-Atualizado: 2025-05-14T17:30
+atualizado: 2026-04-27
+Atualizado: 2026-04-27
 Criado: 2025-04-29T14:13:07-03:00
 ---
 ## 🤔 O que é?
@@ -40,6 +40,7 @@ Imagine um vendedor com um **caderno mágico** onde cada página é um cliente: 
 - [[Captura Inteligente de Leads]]
 - [[Experiência do Cliente]]
 - [[Automação de Atendimento]]
+- [[wiki/concepts/crm|CRM]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

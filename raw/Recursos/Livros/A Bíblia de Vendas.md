@@ -13,7 +13,7 @@ Leitura_Inico: null
 Leitura_Término: null
 Descrição: "Sales guru Jeffrey Gitomer's bestselling classic is now available in paperback Jeffrey Gitomer's Sales Bible was listed as one of 'The Ten Books Every Salesperson Should Own and Read' by the Dale Carnegie Sales Advantage Program. Now completely revised, this book is available for the first time in paperback. The Sales Bible has helped tens of thousands of salespeople all over the world reach their potential and close the big deal. Gitomer gives sales professionals the right answers to the toughest questions: How to make sales in any economic environment Twenty-five ways to get that most-elusive appointment Top-down selling How to fill the sales pipeline with prospects ready to buy How to use the right questions to make more sales in half the time This book is everything its title claims to be."
 Criado: 2025-06-04
-Atualizado: 2025-06-04 13:27:27
+Atualizado: 2026-04-27 13:27:27
 ---
 
 ---
@@ -173,3 +173,11 @@ Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliaç�
 From "raw/Recursos/Livros" 
 WHERE contains(Autor, "Jeffrey Gitomer") 
 ```
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/aprendizado|Aprendizado]] — ✅ criado 2026-04-27
+- [[wiki/concepts/raciocinio|Raciocínio]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/resistencia|Resistência]] — ✅ criado 2026-04-27

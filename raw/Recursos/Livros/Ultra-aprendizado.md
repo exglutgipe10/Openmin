@@ -11,7 +11,7 @@ Nota: 0
 Leitura_Inico:
 Leitura_Término:
 Desccrição: "Quem você pode se tornar se adotar a abordagem certa para ser bem-sucedido? Conheça a estratégia de aquisição de habilidades e conhecimento que vai impulsionar sua carreira e te ajudar a alcançar qualquer objetivo. Pratique o melhor jeito de aprender com Ultra-aprendizado . O desafio de aprender uma nova habilidade é que sempre acreditamos conhecer o melhor método para isso. Mas do que adianta repetir rotinas ultrapassadas? Para fugir desse padrão, Scott H. Young – escritor, programador e best-seller do Wall Street Journal – apresenta as estratégias que o ajudaram a aprender quatro idiomas em um ano e o currículo de ciência da computação do MIT em metade do tempo normalmente requerido. Sem se ater aos conceitos pré-definidos de aprendizado, Young introduz novos métodos de treinamento que o ajudarão a elevar seus níveis de retenção de conhecimento a partir de nove princípios: meta-aprendizagem, recuperação, feedback, foco, prática direta, repetição, retenção, intuição e experimentação. Quer seu objetivo seja aprender um idioma ― ou dez ―, ou ter a habilidade de construir do zero um produto ou negócio prósperos, Ultra-aprendizado é a chave que irá guiá-lo ao sucesso."
-Atualizado: 2025-04-20T11:00
+Atualizado: 2026-04-27T11:00
 Criado: 2024-10-03T13:12:20-03:00
 ---
 
@@ -145,3 +145,5 @@ Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliaç�
 From "raw/Recursos/Livros" 
 WHERE contains(Autor, "Scott Young") 
 ```
+- [[wiki/concepts/aprendizado|Aprendizado]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27

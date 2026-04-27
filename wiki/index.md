@@ -39,6 +39,25 @@ source_count: ~400+
 - [[wiki/sources/bootcamp/BC-Aula-18-Produtos-Auxiliares]] — Aula 18: Potencial de Venda de Produtos Auxiliares
 - [[wiki/sources/bootcamp/BC-Aula-19-Facilidade-de-Entrega]] — Aula 19: Facilidade de Entrega e Lapidação de Processos
 - [[wiki/sources/bootcamp/BC-Aula-20-Muro-Concorrentes]] — Aula 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/BC-Aula-11-Transcricao]] — Transcrição 11: Definição de Produto
+- [[wiki/sources/bootcamp/BC-Aula-12-Transcricao]] — Transcrição 12: O Framework de Produto (Gary Bencivenga)
+- [[wiki/sources/bootcamp/BC-Aula-13-Transcricao]] — Transcrição 13: A Equação de Persuasão e os 4Ps
+- [[wiki/sources/bootcamp/BC-Aula-14-Transcricao]] — Transcrição 14: Total Addressable Market (TAM)
+- [[wiki/sources/bootcamp/BC-Aula-15-Transcricao]] — Transcrição 15: Outros Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/BC-Aula-16-Transcricao]] — Transcrição 16: Boas Margens e Por Que Só o ROI Não Importa
+- [[wiki/sources/bootcamp/BC-Aula-17-Transcricao]] — Transcrição 17: Potencial de Recorrência
+- [[wiki/sources/bootcamp/BC-Aula-18-Transcricao]] — Transcrição 18: Potencial de Venda de Produtos Auxiliares
+- [[wiki/sources/bootcamp/BC-Aula-19-Transcricao]] — Transcrição 19: Facilidade de Entrega e Lapidação
+- [[wiki/sources/bootcamp/BC-Aula-20-Transcricao]] — Transcrição 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/BC-Aula-21-Transcricao]] — Transcrição 21: Introdução ao Método das 4 Etapas
+- [[wiki/sources/bootcamp/BC-Aula-22-Transcricao]] — Transcrição 22: Exploração
+- [[wiki/sources/bootcamp/BC-Aula-23-Transcricao]] — Transcrição 23: Lapidação
+- [[wiki/sources/bootcamp/BC-Aula-24-Transcricao]] — Transcrição 24: Escala
+- [[wiki/sources/bootcamp/BC-Aula-25-Transcricao]] — Transcrição 25: Extração
+- [[wiki/sources/bootcamp/BC-Aula-26-Transcricao]] — Transcrição 26: Introdução ao Fluxo de Atendimento
+- [[wiki/sources/bootcamp/BC-Aula-27-Transcricao]] — Transcrição 27: A Importância do Atendimento
+- [[wiki/sources/bootcamp/BC-Aula-28-Transcricao]] — Transcrição 28: Processo de Iteração
+- [[wiki/sources/bootcamp/BC-Aula-29-Transcricao]] — Transcrição 29: As 3 Perguntas do Framework
 - [[wiki/sources/bootcamp/BC-Aula-21-Introducao-Metodo-4-Etapas]] — Aula 21: Introdução ao Método das 4 Etapas
 - [[wiki/sources/bootcamp/BC-Aula-22-Exploracao]] — Aula 22: Exploração — Encontrar o Criativo Vencedor
 - [[wiki/sources/bootcamp/BC-Aula-23-Lapidacao]] — Aula 23: Lapidação — Testes A/B do Criativo Vencedor
@@ -420,9 +439,39 @@ source_count: ~400+
 - [[wiki/concepts/proposta-comercial]] — Proposta Comercial (artefato de vendas B2B)
 - [[wiki/concepts/orcamento]] — Orçamento (gestão de custos de projeto)
 - [[wiki/concepts/autoridade]] — Autoridade (gatilho de persuasão, Cialdini)
+- [[wiki/concepts/arquitetura]] — Arquitetura (organização de sistemas e conexões)
+- [[wiki/concepts/stack]] — Stack (conjunto de ferramentas sob medida)
+- [[wiki/concepts/api]] — API (Interface de Programação de Aplicações)
+- [[wiki/concepts/webhook]] — Webhook (sinal automático event-driven)
+- [[wiki/concepts/integracao]] — Integração (conectar sistemas e ferramentas)
+- [[wiki/concepts/automacao-marketing]] — Automação de Marketing
+- [[wiki/concepts/segmentacao]] — Segmentação (divisão de audiência)
+- [[wiki/concepts/personalizacao]] — Personalização (comunicação adaptada)
+- [[wiki/concepts/conversao]] — Conversão (transformação em resultado)
+- [[wiki/concepts/otimizacao]] — Otimização (melhoria contínua de resultados)
+- [[wiki/concepts/metricas]] — Métricas (números que medem performance)
+- [[wiki/concepts/kpis]] — KPIs (indicadores-chave de performance)
+- [[wiki/concepts/roi]] — ROI (Return on Investment, retorno sobre investimento)
+- [[wiki/concepts/cac]] — CAC (Customer Acquisition Cost, custo de aquisição)
+- [[wiki/concepts/ltv]] — LTV (Lifetime Value, valor do cliente no tempo)
 - [[wiki/concepts/retencao-de-clientes]] — Retenção de Clientes
 - [[wiki/concepts/automacoes]] — Automações
 - [[wiki/concepts/bots-whatsapp]] — Bots de WhatsApp
+- [[wiki/concepts/psicologia]] — Psicologia (estudo do comportamento e processos mentais)
+- [[wiki/concepts/comportamento]] — Comportamento (ações e padrões observáveis)
+- [[wiki/concepts/motivacao]] — Motivação (força que impulsiona ação)
+- [[wiki/concepts/habitos]] — Hábitos (padrões automatizados de comportamento)
+- [[wiki/concepts/decisao]] — Decisão (seleção entre alternativas)
+- [[wiki/concepts/percepcao]] — Percepção (processamento de estímulos sensoriais)
+- [[wiki/concepts/memoria]] — Memória (codificação, armazenamento e recuperação)
+- [[wiki/concepts/atencao]] — Atenção (foco de recursos mentais)
+- [[wiki/concepts/emocao]] — Emoção (respostas fisiológicas e subjetivas)
+- [[wiki/concepts/raciocinio]] — Raciocínio (processo de inferência e argumentação)
+- [[wiki/concepts/aprendizado]] — Aprendizado (aquisição de conhecimentos e habilidades)
+- [[wiki/concepts/mudanca]] — Mudança (transição de um estado para outro)
+- [[wiki/concepts/resistencia]] — Resistência (força oposta à ação proposta)
+- [[wiki/concepts/inercia]] — Inércia (tendência de manter o estado atual)
+- [[wiki/concepts/transformacao]] — Transformação (mudança profunda e estrutural)
 - [[wiki/concepts/automacao-de-atendimento]] — Automação de Atendimento
 - [[wiki/concepts/inteligencia-artificial]] — Inteligência Artificial
 - [[wiki/concepts/experiencia-do-cliente]] — Experiência do Cliente

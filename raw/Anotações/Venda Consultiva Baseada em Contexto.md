@@ -5,7 +5,7 @@ tags:
   - conceito
 Categoria: Conceito
 Criado: 2025-05-28
-Atualizado: 2025-05-28T00:46
+Atualizado: 2026-04-27T00:46
 ---
 
 ---
@@ -229,3 +229,11 @@ Comece otimizando o momento de proposta. Transforme de “oferta” para “conv
 - [[wiki/concepts/neuromarketing|Neuromarketing]] — ✅ criado 2026-04-27
 
 ---
+
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/raciocinio|Raciocínio]] — ✅ criado 2026-04-27
+- [[wiki/concepts/resistencia|Resistência]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
+- [[wiki/concepts/aprendizado|Aprendizado]] — ✅ criado 2026-04-27

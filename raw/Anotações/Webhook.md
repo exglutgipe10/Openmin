@@ -5,8 +5,8 @@ tags:
   - API
   - Aprofundamento
 criado: 2025-04-29T10:37:44-03:00
-atualizado: 2025-04-29T14:21:50-03:00
-Atualizado: 2025-04-29T14:21
+atualizado: 2026-04-27
+Atualizado: 2026-04-27
 Criado: 2025-04-29T10:37:44-03:00
 ---
 ## 💡 Explicação Simplificada
@@ -36,3 +36,4 @@ O webhook é essa **campainha inteligente** que só toca quando algo relevante a
 ## Conexões
 [[wiki/concepts/automacoes]]
 [[wiki/sources/projetos/Caixa-Rapido]]
+[[wiki/concepts/webhook|Webhook]] — ✅ criado 2026-04-27

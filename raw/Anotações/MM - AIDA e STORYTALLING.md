@@ -6,7 +6,7 @@ Curso: Manual do Marketing
 Módulo: AIDA e Storytalling
 Categoria:
 Criado: 2025-08-11
-Atualizado: 2025-08-11T07:19
+Atualizado: 2026-04-27T07:19
 ---
 
 ## Conexões
@@ -26,6 +26,12 @@ Atualizado: 2025-08-11T07:19
 - [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
 - [[wiki/concepts/prova-social|Prova Social]] — ✅ criado 2026-04-22
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/atencao|Atenção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/emocao|Emoção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/memoria|Memória]] — ✅ criado 2026-04-27
+- [[wiki/concepts/raciocinio|Raciocínio]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
 
 ---
 Marcio Marçal iniciou a sessão especial do "Manual do Marketing" com convidados da ETHOS Maker, focando no capítulo sobre storytelling e copywriting, que considera o maior livro de copywriting existente. Ele explicou que o livro, com 523 páginas, aborda temas como AIDA, storytelling e copywriting, e expressou sua intenção de ir contra visões de autores como Sealdini e Kotler, baseando-se em resultados. Em seguida, Marcio Marçal enfatizou que AIDA vai além de um simples acrônimo, sendo a "anatomia pura da persuasão" e neurologia aplicada ao consumo, e agradeceu a Matheus Ferreira e Carol por se disponibilizarem como moderadores.

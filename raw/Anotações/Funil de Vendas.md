@@ -47,3 +47,11 @@ Pense numa feira livre. Milhares de pessoas passam pelos corredores. Algumas par
 - O funil de vendas mostra a jornada do cliente até a compra
 - Divide o processo em etapas: atenção, interesse, desejo, ação (modelo AIDA)
 - Ajuda a oferecer o conteúdo certo no momento certo para cada tipo de cliente
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/emocao|Emoção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/atencao|Atenção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/aprendizado|Aprendizado]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27

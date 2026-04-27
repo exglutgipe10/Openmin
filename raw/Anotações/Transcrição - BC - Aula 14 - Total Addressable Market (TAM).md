@@ -16,6 +16,7 @@ Atualizado: 2025-06-16T13:32
 [[BC - Aula 14 - Total Addressable Market (TAM)]]
 [[BC - Checkpoint do Conhecimento 015]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-14-Transcricao|Transcrição - BC - Aula 14]] — wiki/sources/bootcamp/BC-Aula-14-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

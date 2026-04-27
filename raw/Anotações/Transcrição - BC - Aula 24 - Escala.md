@@ -8,14 +8,15 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Geração de Resultados
 Categoria: Transcrição
 Criado: 2025-05-20
-Atualizado: 2025-06-16T13:19
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 24 - Escala]]
 [[BC - Checkpoint do Conhecimento 025]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-24-Transcricao|Transcrição - BC - Aula 24]] — wiki/sources/bootcamp/BC-Aula-24-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

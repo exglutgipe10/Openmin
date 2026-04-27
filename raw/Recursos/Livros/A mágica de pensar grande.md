@@ -13,7 +13,7 @@ Leitura_Inico:
 Leitura_Término: 
 Desccrição: A Mágica de Pensar Grande, de David J. Schwartz, vendeu mais de 6 milhões de exemplares ao redor do mundo e oferece métodos práticos para desenvolver confiança, superar crenças limitantes e alcançar o sucesso através do pensamento positivo. Com dicas baseadas em histórias reais, o livro ensina a melhorar suas vendas, liderança, criatividade e proatividade, promovendo uma vida mais gratificante e feliz, tanto no trabalho quanto nos relacionamentos pessoais. É considerado um dos melhores livros de desenvolvimento pessoal das últimas décadas.
 Criado: 2024-10-14T18:22:12-03:00
-Atualizado: 2024-10-07T15:10
+Atualizado: 2026-04-27T15:10
 ---
 
 ![cover|150](http://books.google.com/books/content?id=8CgGEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api)
@@ -134,3 +134,6 @@ Table ("![|100](" + cover + ")") as Capa, total as Páginas, rating as Avaliaç�
 From "raw/Recursos/Livros" 
 WHERE contains(Autor, "David J. Schwartz") 
 ```
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/raciocinio|Raciocínio]] — ✅ criado 2026-04-27
+- [[wiki/concepts/transformacao|Transformação]] — ✅ criado 2026-04-27

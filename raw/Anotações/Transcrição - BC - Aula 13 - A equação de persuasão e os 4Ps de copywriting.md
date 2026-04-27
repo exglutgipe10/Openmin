@@ -15,6 +15,7 @@ Atualizado: 2025-06-16T13:32
 [[BC - Aula 13 - A equação de persuasão e os 4Ps de copywriting]]
 [[BC - Checkpoint do Conhecimento 014]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-13-Transcricao|Transcrição - BC - Aula 13]] — wiki/sources/bootcamp/BC-Aula-13-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

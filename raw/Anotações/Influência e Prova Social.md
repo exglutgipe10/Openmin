@@ -46,3 +46,7 @@ Um restaurante sem fila pode ser ótimo, mas o com fila parece melhor. A **fila 
 - Prova social é um **gatilho psicológico**: seguimos o comportamento de outros
 - Depoimentos, avaliações e quantidade de usuários funcionam como **validação externa**
 - Uma das ferramentas mais fortes na etapa de **consideração** e **apologia**
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/memoria|Memória]] — ✅ criado 2026-04-27
+- [[wiki/concepts/emocao|Emoção]] — ✅ criado 2026-04-27

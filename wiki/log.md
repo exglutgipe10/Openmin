@@ -7,59 +7,123 @@ source_count: 0
 
 # Wiki Log
 
-## 2026-04-27 — wiki-linker batch 15 | 14 concepts orphans restantes (Sistemas/Processos/Vendas)
+## 2026-04-27 — wiki-linker batch 18 | 15 concepts orphans marketing/métricas
 
 ### Concepts Criados
 
-- `wiki/concepts/sistemas.md` — Sistemas (processos + ferramentas + pessoas, source_count: 0)
-- `wiki/concepts/processo.md` — Processo (etapas ordenadas e reproduzíveis, source_count: 0)
-- `wiki/concepts/fluxo.md` — Fluxo (movimento entre etapas, source_count: 0)
-- `wiki/concepts/workflow.md` — Workflow (fluxo de trabalho automatizado, source_count: 0)
-- `wiki/concepts/funil.md` — Funil (modelo de conversão visual, source_count: 0)
-- `wiki/concepts/pipeline.md` — Pipeline (gestão de oportunidades de venda, source_count: 0)
-- `wiki/concepts/geracao-leads.md` — Geração de Leads (aquisição de contatos, source_count: 0)
-- `wiki/concepts/captacao-leads.md` — Captação de Leads (captura de dados, source_count: 0)
-- `wiki/concepts/producao.md` — Produção (criação e execução do serviço, source_count: 0)
-- `wiki/concepts/entrega.md` — Entrega (handoff ao cliente, source_count: 0)
-- `wiki/concepts/escala.md` — Escala (replicação em volume, source_count: 0)
-- `wiki/concepts/crescimento.md` — Crescimento (expansão de métricas de negócio, source_count: 0)
-
-### Conceitos já existentes (verificados)
-
-- `wiki/concepts/qualificacao-leads.md` — já existia (stub, source_count: 37)
-- `wiki/concepts/nutricao-leads.md` — já existia (stub, source_count: 7)
-- `wiki/concepts/crm.md` — já existia (verificado batch anterior)
+- `wiki/concepts/arquitetura.md` — Arquitetura (organização de sistemas e conexões, stack Spartano)
+- `wiki/concepts/stack.md` — Stack (conjunto de ferramentas sob medida, stack digital)
+- `wiki/concepts/api.md` — API (Interface de Programação de Aplicações, cardápio de restaurante)
+- `wiki/concepts/webhook.md` — Webhook (sinal automático event-driven, campainha inteligente)
+- `wiki/concepts/integracao.md` — Integração (conectar sistemas e ferramentas, fluxo contínuo)
+- `wiki/concepts/automacao-marketing.md` — Automação de Marketing (captura, segmentação, nutrição)
+- `wiki/concepts/segmentacao.md` — Segmentação (divisão de audiência, mensagem certa para pessoa certa)
+- `wiki/concepts/personalizacao.md` — Personalização (comunicação adaptada, relevância em escala)
+- `wiki/concepts/conversao.md` — Conversão (transformação em resultado, taxas de conversão)
+- `wiki/concepts/otimizacao.md` — Otimização (melhoria contínua de resultados, ciclo explorar→lapidar→escalar→extrair)
+- `wiki/concepts/metricas.md` — Métricas (números que medem performance, GPS do negócio)
+- `wiki/concepts/kpis.md` — KPIs (indicadores-chave de performance, números que não podem falhar)
+- `wiki/concepts/roi.md` — ROI (Return on Investment, retorno sobre investimento, meta > 3x)
+- `wiki/concepts/cac.md` — CAC (Customer Acquisition Cost, custo de aquisição de cliente)
+- `wiki/concepts/ltv.md` — LTV (Lifetime Value, valor do cliente no tempo, meta LTV:CAC > 3:1)
 
 ### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
 
-- `Sistemas de Workflow.md` — link Sistemas
-- `Fluxo Multifatorial.md` — link Fluxo
-- `N8N.md` — link Workflow
-- `Funil de Vendas.md` — link Funil
-- `Captura Inteligente de Leads.md` — link Captação de Leads
-- `BC - Live 5. Como entregar resultados...md` — link Entrega
-- `Automações.md` — link Sistemas
-- `Stack Digital.md` — link Workflow
-- `No-Code.md` — link Workflow
-- `Fluxos conversacionais inteligentes.md` — link Fluxo
-- `MM - Aquisição.md` — link Geração de Leads
-- `Growth Advisor.md` — link Crescimento
-- `Processo Comercial Consultivo.md` — link Processo
-- `BC - Ciclo 2.md` — links Produção/Entrega + Updated: 2026-04-27
-- `BC - Framework Ciclo 1.md` — links Processo/Escala
-- `BC - Live 56.md` — link Entrega
-- `BC - Live 79.md` — links Escala/Crescimento
-- `Qualificação de Leads.md` — link Qualificação de Leads
+- `Arquitetura de Bots.md` — links Arquitetura + Updated: 2026-04-27
+- `Stack Digital.md` — links Stack + Updated: 2026-04-27
+- `API (Interface de Programação de Aplicações).md` — links API + Updated: 2026-04-27
+- `Webhook.md` — links Webhook + Updated: 2026-04-27
+- `CRM (Customer Relationship Management).md` — links CRM + Updated: 2026-04-27
+- `Fidelização e LTV.md` — links Fidelização e LTV + Updated: 2026-04-27
 
 ### Index Atualizado
 
-- `wiki/index.md` — Sales & Business atualizado com 14 entries (batch 15)
+- `wiki/index.md` — Sales & Business atualizado com 16 novas entries (batch 18)
 
 ### Notas
 
-- CRM: já existia (não recriado)
-- Qualificação de Leads e Nutrição de Leads: já existiam (stubs verificados, frontmatter Atualizado: 2026-04-27 adicionado)
-- 14 concepts criados do zero com template concept completo (YAML frontmatter, TL;DR, backlinks, fontes)
+- Todos os 15 concepts verificados via grep antes da criação (não existiam)
+- CRM já existia (stub verificado), não recriado — conectado no index
+- Conversão já existia (stub), atualizada com versão completa
+- Template: YAML frontmatter completo (type: concept, status: draft, TL;DR, tabelas, conexões, backlinks)
+- Fontes raw identificadas via grep para cada concept
+
+---
+
+## 2026-04-27 — wiki-linker batch 17 | 15 concepts orphans psicológicos
+
+### Concepts Criados
+
+- `wiki/concepts/psicologia.md` — Psicologia (estudo do comportamento e processos mentais)
+- `wiki/concepts/comportamento.md` — Comportamento (ações e padrões observáveis)
+- `wiki/concepts/motivacao.md` — Motivação (força que impulsiona ação)
+- `wiki/concepts/habitos.md` — Hábitos (padrões automatizados de comportamento)
+- `wiki/concepts/decisao.md` — Decisão (seleção entre alternativas)
+- `wiki/concepts/percepcao.md` — Percepção (processamento de estímulos sensoriais)
+- `wiki/concepts/memoria.md` — Memória (codificação, armazenamento e recuperação)
+- `wiki/concepts/atencao.md` — Atenção (foco de recursos mentais)
+- `wiki/concepts/emocao.md` — Emoção (respostas fisiológicas e subjetivas)
+- `wiki/concepts/raciocinio.md` — Raciocínio (processo de inferência e argumentação)
+- `wiki/concepts/aprendizado.md` — Aprendizado (aquisição de conhecimentos e habilidades)
+- `wiki/concepts/mudanca.md` — Mudança (transição de um estado para outro)
+- `wiki/concepts/resistencia.md` — Resistência (força oposta à ação proposta)
+- `wiki/concepts/inercia.md` — Inércia (tendência de manter o estado atual)
+- `wiki/concepts/transformacao.md` — Transformação (mudança profunda e estrutural)
+
+### Arquivos raw Atualizados (frontmatter Atualizado: 2026-04-27)
+
+- `Neuromarketing.md` — links Psicologia, Percepção, Atenção, Memória, Emoção
+- `Gatilhos Mentais.md` — links Psicologia, Comportamento, Motivação, Decisão, Emoção, Inércia
+- `Qualificação de Leads.md` — links Psicologia, Comportamento, Motivação, Decisão
+- `MM - AIDA e STORYTALLING.md` — links Psicologia, Atenção, Emoção, Memória, Raciocínio, Decisão
+- `Funil de Vendas.md` — links Psicologia, Comportamento, Decisão, Motivação, Emoção, Atenção, Aprendizado, Mudança
+- `A Bíblia de Vendas.md` — links Psicologia, Comportamento, Motivação, Aprendizado, Raciocínio, Decisão, Mudança, Resistência
+- `MM - Growth Marketing.md` — links Mudança, Transformação, Inércia, Resistência, Hábitos, Motivação
+- `Captura Inteligente de Leads.md` — links Psicologia, Comportamento, Atenção
+- `Gestão de alta Performance.md` — links Motivação, Comportamento, Resistência, Mudança
+- `Influência e Prova Social.md` — links Psicologia, Comportamento, Memória, Emoção
+- `Ultra-aprendizado.md` — links Aprendizado, Mudança
+- `Venda Consultiva Baseada em Contexto.md` — links Psicologia, Comportamento, Raciocínio, Resistência, Mudança, Decisão, Aprendizado
+- `BC - Framework Ciclo 1.md` — links Mudança, Resistência, Inércia, Hábitos, Motivação, Comportamento
+- `A mágica de pensar grande.md` — links Mudança, Raciocínio, Transformação
+
+### Index Atualizado
+
+- `wiki/index.md` — Sales & Business atualizado com 17 novas entries (batch 17)
+
+### Notas
+
+- Todos os 15 concepts verificados via grep antes da criação (não existiam)
+- Template: YAML frontmatter (type: concept, status: stub, date_created/date_updated: 2026-04-27)
+- Backlinks cruzados estabelecidos entre conceitos relacionados
+
+---
+
+## 2026-04-27 — wiki-linker batch 16 | 19 transcrições orphans BC Aulas 11-29
+
+**19 notas criadas:**
+- `wiki/sources/bootcamp/BC-Aula-11-Transcricao.md` — Definição de Produto
+- `wiki/sources/bootcamp/BC-Aula-12-Transcricao.md` — O Framework de Produto (Gary Bencivenga)
+- `wiki/sources/bootcamp/BC-Aula-13-Transcricao.md` — A Equação de Persuasão e os 4Ps de Copywriting
+- `wiki/sources/bootcamp/BC-Aula-14-Transcricao.md` — Total Addressable Market (TAM)
+- `wiki/sources/bootcamp/BC-Aula-15-Transcricao.md` — Outros Produtos Quentes no Mercado
+- `wiki/sources/bootcamp/BC-Aula-16-Transcricao.md` — Boas Margens e Por Que Só o ROI Não Importa
+- `wiki/sources/bootcamp/BC-Aula-17-Transcricao.md` — Potencial de Recorrência
+- `wiki/sources/bootcamp/BC-Aula-18-Transcricao.md` — Potencial de Venda de Produtos Auxiliares
+- `wiki/sources/bootcamp/BC-Aula-19-Transcricao.md` — Facilidade de Entrega e Lapidação de Processos
+- `wiki/sources/bootcamp/BC-Aula-20-Transcricao.md` — Criando um Muro para os Concorrentes
+- `wiki/sources/bootcamp/BC-Aula-21-Transcricao.md` — Introdução ao Método das 4 Etapas
+- `wiki/sources/bootcamp/BC-Aula-22-Transcricao.md` — Exploração
+- `wiki/sources/bootcamp/BC-Aula-23-Transcricao.md` — Lapidação
+- `wiki/sources/bootcamp/BC-Aula-24-Transcricao.md` — Escala
+- `wiki/sources/bootcamp/BC-Aula-25-Transcricao.md` — Extração
+- `wiki/sources/bootcamp/BC-Aula-26-Transcricao.md` — Introdução ao Fluxo de Atendimento
+- `wiki/sources/bootcamp/BC-Aula-27-Transcricao.md` — A Importância do Atendimento
+- `wiki/sources/bootcamp/BC-Aula-28-Transcricao.md` — Processo de Iteração
+- `wiki/sources/bootcamp/BC-Aula-29-Transcricao.md` — As 3 Perguntas do Framework
+
+**Links atualizados:** 19 arquivos raw/Anotações/ (frontmatter Atualizado: 2026-04-27 + link wiki no final)
+**Index:** wiki/index.md — Bootcamp atualizado com 19 entradas (BC-Aula-11 a 29-Transcricao)
 
 ---
 

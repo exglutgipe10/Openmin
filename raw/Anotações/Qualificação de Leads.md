@@ -5,7 +5,7 @@ tags:
   - Aprofundamento
 criado: 2025-04-26T00:25:45-03:00
 atualizado: 2025-04-29T14:22:32-03:00
-Atualizado: 2025-04-29T14:22
+Atualizado: 2026-04-27T14:22
 Criado: 2025-04-26T00:25:45-03:00
 ---
 
@@ -16,6 +16,10 @@ Criado: 2025-04-26T00:25:45-03:00
 - [[wiki/concepts/qualificacao-leads|Qualificação de Leads]] — ✅ criado 2026-04-27
 - [[wiki/concepts/atendimento-claro]]
 - [[wiki/concepts/precificacao-estrategica]]
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
 
 ## Definição é:
 

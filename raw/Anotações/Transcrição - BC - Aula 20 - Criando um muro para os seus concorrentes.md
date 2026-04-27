@@ -7,14 +7,15 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Copywriting, Oferta e Produtos
 Categoria: Transcrição
 Criado: 2025-05-19
-Atualizado: 2025-06-16T13:23
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 20 - Criando um muro para os seus concorrentes]]
 [[BC - Checkpoint do Conhecimento 021]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-20-Transcricao|Transcrição - BC - Aula 20]] — wiki/sources/bootcamp/BC-Aula-20-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

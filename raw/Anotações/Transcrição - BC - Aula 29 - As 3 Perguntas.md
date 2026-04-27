@@ -7,14 +7,15 @@ Curso: Bootcamp - Growth Advisor
 Módulo: Fluxo de Atendimento
 Categoria: Transcrição
 Criado: 2025-05-30
-Atualizado: 2025-06-18T01:27
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 29 - As 3 Perguntas]]
 [[BC - Checkpoint do Conhecimento 030]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-29-Transcricao|Transcrição - BC - Aula 29]] — wiki/sources/bootcamp/BC-Aula-29-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

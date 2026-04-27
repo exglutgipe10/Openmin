@@ -16,6 +16,7 @@ Atualizado: 2025-06-16T13:30
 [[BC - Aula 15 - Outros produtos quentes no mercado]]
 [[BC - Checkpoint do Conhecimento 016]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-15-Transcricao|Transcrição - BC - Aula 15]] — wiki/sources/bootcamp/BC-Aula-15-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

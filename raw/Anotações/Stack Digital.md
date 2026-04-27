@@ -1,11 +1,11 @@
 ---
 criado: 2025-05-14T14:42:10-03:00
-atualizado: 2025-05-14T17:30:43-03:00
+atualizado: 2026-04-27
 tags:
   - conceito
   - Ferramentas
   - marketing
-Atualizado: 2025-05-14T17:31
+Atualizado: 2026-04-27
 Criado: 2025-05-14T14:42:10-03:00
 ---
 ## 🤔 O que é?
@@ -38,6 +38,7 @@ Um bom profissional não carrega um caminhão de ferramentas — carrega apenas 
 - [[Sistemas de Workflow]]
 - [[Precificação Estratégica]]
 - [[wiki/concepts/workflow|Workflow]] — ✅ criado 2026-04-27
+- [[wiki/concepts/stack|Stack]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

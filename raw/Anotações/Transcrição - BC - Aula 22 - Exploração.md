@@ -1,17 +1,19 @@
 ---
-tags: 
-Curso: 
-Módulo: 
-Categoria: 
+tags:
+  - Ciclo2
+Curso:
+Módulo:
+Categoria:
 Criado: 2025-05-20
-Atualizado: 2025-05-20T15:20
+Atualizado: 2026-04-27
 ---
 
 ---
-## Notas Relacionadas 
+## Notas Relacionadas
 [[BC - Aula 22 - Exploração]]
 [[BC - Checkpoint do Conhecimento 023]]
 [[BC - Ciclo ]]
+[[wiki/sources/bootcamp/BC-Aula-22-Transcricao|Transcrição - BC - Aula 22]] — wiki/sources/bootcamp/BC-Aula-22-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

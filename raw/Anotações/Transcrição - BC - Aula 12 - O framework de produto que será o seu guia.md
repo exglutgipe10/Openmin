@@ -12,6 +12,7 @@ Atualizado: 2025-06-16T13:32
 ## Notas Relacionadas 
 [[BC - Aula 12 - O framework de produto que será o seu guia]]
 [[BC - Ciclo 2]]
+[[wiki/sources/bootcamp/BC-Aula-12-Transcricao|Transcrição - BC - Aula 12]] — wiki/sources/bootcamp/BC-Aula-12-Transcricao.md ✅ criada
 
 ---
 ## Transcrição

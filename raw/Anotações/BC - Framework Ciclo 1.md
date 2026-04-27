@@ -5,7 +5,7 @@ tags:
 Curso: Bootcamp - Growth Advisor
 Categoria: Framework
 Criado: 2025-08-30
-Atualizado: 2025-08-30T13:53
+Atualizado: 2026-04-27T13:53
 ---
 
 ---
@@ -712,3 +712,9 @@ FASE 3: Execução Cíclica e Otimização (Contínuo)
 - [[wiki/concepts/automacoes]]
 - [[wiki/concepts/processo|Processo]] — ✅ criado 2026-04-27
 - [[wiki/concepts/escala|Escala]] — ✅ criado 2026-04-27
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/resistencia|Resistência]] — ✅ criado 2026-04-27
+- [[wiki/concepts/inercia|Inércia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/habitos|Hábitos]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27

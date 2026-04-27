@@ -49,9 +49,11 @@ Pense em um termômetro que mede emoções em vez de temperatura. O neuromarketi
 - [[wiki/concepts/proposta-comercial|Proposta Comercial]] — ✅ criado 2026-04-27
 - [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
-- [[🧠 Psicologia do Consumo]]
-- [[🧠 Teste A-B]]
-- [[🧠 Branding]]
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/percepcao|Percepção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/atencao|Atenção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/memoria|Memória]] — ✅ criado 2026-04-27
+- [[wiki/concepts/emocao|Emoção]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

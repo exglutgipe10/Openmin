@@ -47,6 +47,12 @@ Imagine que sua mente tem vários botões invisíveis. Quando alguém aperta o b
 - [[wiki/concepts/orcamento|Orçamento]] — ✅ criado 2026-04-27
 - [[wiki/concepts/canvas|Canvas]] — ✅ criado 2026-04-27
 - [[wiki/concepts/capes|CAPES]] — ✅ criado 2026-04-27
+- [[wiki/concepts/psicologia|Psicologia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/comportamento|Comportamento]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/decisao|Decisão]] — ✅ criado 2026-04-27
+- [[wiki/concepts/emocao|Emoção]] — ✅ criado 2026-04-27
+- [[wiki/concepts/inercia|Inércia]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo

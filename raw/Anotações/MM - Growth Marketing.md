@@ -5,7 +5,7 @@ Curso: Manual do Marketing
 Módulo:
 Categoria: Livro
 Criado: 2025-08-15
-Atualizado: 2025-08-18T07:50
+Atualizado: 2026-04-27T07:50
 ---
 
 ## Conexões
@@ -52,3 +52,9 @@ Marcio Marçal enfatizou a importância da superação constante e incremental, 
 Marcio Marçal explicou que a construção de um hábito, como aprender inglês, se dá passo a passo, diariamente, comparando-o a degraus, e não a um salto, enfatizando que não se constrói um hábito de repente. Leandro Camargo e Marcio Marçal discutiram a frase de que uma mentira contada mil vezes se torna uma verdade, sendo esta uma analogia de como a repetição leva à aceitação, enquanto a verdade ignorada se perde, citando a propaganda de Hitler como exemplo. Marcio Marçal finalizou dizendo que a filosofia de 1% ao dia, que prega melhoria constante, um dia de cada vez, é o caminho verdadeiro para o crescimento, algo que ele considera uma filosofia de guerra para a construção de um império real.
 
 Marcio Marçal explicou que growth hacking não é apenas sobre aplicar técnicas pontuais, mas sim uma obsessão estratégica e um comprometimento com a busca contínua por resultados reais. Ele enfatizou que o objetivo do capítulo era transformar o leitor em um arquiteto estratégico da própria expansão de vida, ensinando princípios profundos e a importância de pequenos ajustes diários. Marcio Marçal também salientou que as ferramentas e análises de comportamento são essenciais para dominar mercados, mas devem ser implementadas gradualmente, e que o growth hacking é um estilo de vida estratégico e uma postura filosófica agressiva.
+- [[wiki/concepts/mudanca|Mudança]] — ✅ criado 2026-04-27
+- [[wiki/concepts/transformacao|Transformação]] — ✅ criado 2026-04-27
+- [[wiki/concepts/inercia|Inércia]] — ✅ criado 2026-04-27
+- [[wiki/concepts/resistencia|Resistência]] — ✅ criado 2026-04-27
+- [[wiki/concepts/habitos|Hábitos]] — ✅ criado 2026-04-27
+- [[wiki/concepts/motivacao|Motivação]] — ✅ criado 2026-04-27

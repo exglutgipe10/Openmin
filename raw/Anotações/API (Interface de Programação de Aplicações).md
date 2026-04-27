@@ -4,8 +4,8 @@ tags:
   - API
   - Aprofundamento
 criado: 2025-04-29T10:40:15-03:00
-atualizado: 2025-04-29T14:21:56-03:00
-Atualizado: 2025-04-29T14:21
+atualizado: 2026-04-27
+Atualizado: 2026-04-27
 Criado: 2025-04-29T10:40:15-03:00
 ---
 ## 💡 Explicação Simplificada
@@ -32,8 +32,9 @@ Você sabe o que pode pedir, mas **não precisa saber como é feito por dentro**
 - Puxar informações de um banco de dados remoto
 - Integrar múltiplos sistemas automaticamente com n8n
 
-## 🌉 Conexões
+## Conexões
 
 - [[wiki/concepts/automacoes]]
 - [[wiki/concepts/segundo-cerebro]]
 - [[wiki/sources/projetos/Caixa-Rapido]]
+- [[wiki/concepts/api|API]] — ✅ criado 2026-04-27

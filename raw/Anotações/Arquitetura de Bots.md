@@ -5,7 +5,7 @@ tags:
   - conceito
 criado: 2025-04-29T10:22:22-03:00
 atualizado: 2026-04-27
-Atualizado: 2025-05-14T17:29
+Atualizado: 2026-04-27
 Criado: 2025-04-29T10:22:22-03:00
 ---
 ## 💡 Explicação Simplificada
@@ -47,6 +47,7 @@ Em vez de pensar só na "carinha que conversa com o usuário", você entende **o
 - [[Citizen Developer]]
 - [[wiki/concepts/inteligencia-artificial|Inteligência Artificial]] — criado
 - [[wiki/sources/campanhas/N8N-Workflows|N8N]] — ✅ criado 2026-04-27
+- [[wiki/concepts/arquitetura|Arquitetura]] — ✅ criado 2026-04-27
 
 ---
 ## 🌟 Resumo
