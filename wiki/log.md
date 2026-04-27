@@ -1,11 +1,30 @@
 ---
 title: Wiki Log
 date_created: 2026-04-20
-date_updated: 2026-04-22
+date_updated: 2026-04-27
 source_count: 0
 ---
 
 # Wiki Log
+
+## 2026-04-27 — ingest | BC - Aula 07 + Funil Estratégico + Jornada do Consumidor
+
+### Conceitos Criados
+
+- `wiki/concepts/funil-estrategico.md` — Funil Estratégico (AIDA, ToFu/MoFu/BoFu, Flywheel)
+- `wiki/concepts/jornada-do-consumidor.md` — Jornada do Consumidor (touchpoints, mapa de jornada, persona)
+
+### Source Criado
+
+- `wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto.md` — Ingest da aula 07
+
+### Conexões Estabelecidas
+
+- Funil Estratégico ↔ Jornada do Consumidor (perspectivas complementar)
+- Funil Estratégico → [[wiki/concepts/funil-de-vendas]], [[wiki/concepts/cinco-as-marketing]]
+- Aula 07 → [[wiki/sources/Metodo-4-Etapas]], [[wiki/concepts/funil-estrategico]], [[wiki/concepts/jornada-do-consumidor]]
+
+---
 
 ## 2026-04-23 — ghost pages | 3 notas criadas
 

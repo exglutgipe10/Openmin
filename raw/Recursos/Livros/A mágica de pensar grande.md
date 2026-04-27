@@ -15,6 +15,7 @@ Desccrição: A Mágica de Pensar Grande, de David J. Schwartz, vendeu mais de 6
 Criado: 2024-10-14T18:22:12-03:00
 Atualizado: 2024-10-07T15:10
 ---
+
 ![cover|150](http://books.google.com/books/content?id=8CgGEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api)
 
 

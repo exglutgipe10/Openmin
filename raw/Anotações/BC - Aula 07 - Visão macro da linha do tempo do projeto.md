@@ -4,7 +4,6 @@ tags:
   - vendas
   - Ciclo1
   - Agência
-  - flashcards
   - Processos
 Curso: Bootcamp - Growth Advisor
 Módulo: Construindo o Alicerce

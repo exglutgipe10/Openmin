@@ -13,6 +13,7 @@ source_count: ~400+
 
 
 - [[wiki/sources/bootcamp/bootcamp-resumo]] — Resumo + referências para `raw/Anotações/`
+- [[wiki/sources/bootcamp/BC-Aula-07-Linha-do-Tempo-Projeto]] — Aula 07: linha do tempo do projeto (pré-venda → execução)
 
 ### Sales & Persuasion
 
@@ -286,6 +287,8 @@ source_count: ~400+
 - [[wiki/concepts/marketing-4-0]] — Marketing 4.0 (Kotler)
 - [[wiki/concepts/cinco-as-marketing]] — 5 A's do Marketing (Kotler)
 - [[wiki/concepts/funil-inbound-vs-tradicional]] — Funil Inbound vs Tradicional
+- [[wiki/concepts/funil-estrategico]] — Funil Estratégico (AIDA, ToFu/MoFu/BoFu, frameworks)
+- [[wiki/concepts/jornada-do-consumidor]] — Jornada do Consumidor (touchpoints, mapa, persona)
 - [[wiki/concepts/segundo-cerebro]] — Segundo Cérebro (Tiago Forte/Obsidian)
 - [[wiki/concepts/growth-advisor]] — Growth Advisor framework
 - [[wiki/concepts/product-market-fit]] — Product-Market Fit
