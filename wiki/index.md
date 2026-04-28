@@ -109,3 +109,15 @@
 - [[wiki/sources/anotacoes/philip-kotler-marketing-4-0]] — Stub, Marketing 4.0
 - [[wiki/sources/anotacoes/precificacao-estrategica-servicos]] — Abordagens: valor, custo-plus, dinâmica, freemium
 - [[wiki/sources/anotacoes/precificacao-estrategica]] — Precificação por complexidade e valor entregue
+
+---
+
+## Daily
+
+- [[wiki/sources/daily/2026-04-22]] — Execução vs pensamento; vídeo El Profesor
+- [[wiki/sources/daily/2026-04-23]] — SDR Agent Phase 3 concluída; N8N Follow-Up configurado
+- [[wiki/sources/daily/2026-04-24]] — Dia tranquilo; revisão de prioridades
+- [[wiki/sources/daily/2026-04-25]] — Boilerplate (sem eventos registrados)
+- [[wiki/sources/daily/2026-04-26]] — Boilerplate (sem eventos registrados)
+- [[wiki/sources/daily/2026-04-27]] — BlackCamp: módulo Segundo Cérebro concluído, Obsidian configurado
+- [[wiki/sources/daily/2026-04-28]] — Batch ingest 4 batches (C-P), 61 wiki pages criadas, index.md corrigido

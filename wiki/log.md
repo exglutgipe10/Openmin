@@ -78,7 +78,21 @@
 
 ---
 
-## 2025-04-28 — ingest | Anotações batch 7 (O–P, 14 files)
+## 2026-04-28 — ingest | Diário (7 arquivos)
+
+- **Contexto:** 7 arquivos raw/Diário processados (2026-04-22 a 2026-04-28)
+- **Ações:** 7 wiki/sources/daily/ criados/atualizados
+- **Pages criadas:**
+  1. 2026-04-22.md — Execução vs pensamento acelerado; vídeo El Profesor
+  2. 2026-04-23.md — SDR Agent Phase 3 + N8N Follow-Up Sequence
+  3. 2026-04-24.md — Dia tranquilo, revisão de prioridades
+  4. 2026-04-25.md — Boilerplate (sem eventos)
+  5. 2026-04-26.md — Boilerplate (sem eventos)
+  6. 2026-04-27.md — BlackCamp: módulo Segundo Cérebro, Obsidian configurado
+  7. 2026-04-28.md — Batch ingest 4 batches, 61 wiki pages, index.md corrigido
+- **Nota:** 2026-04-28.md já existia — sobreposto com conteúdo mais rico
+- **index.md:** seção "Daily" adicionada ao final
+- **Conflitos:** 2026-04-25 e 2026-04-26 são boilerplate vazio — páginas criado com nota "sem eventos"
 
 - **Contexto:** 14 arquivos raw/Anotações processados (letras O a P)
 - **Ações:** 14 wiki/sources/anotacoes/ criados
