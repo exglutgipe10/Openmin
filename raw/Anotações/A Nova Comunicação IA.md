@@ -5,7 +5,8 @@ tags:
 criado: 2025-04-22T07:30:02-03:00
 atualizado: 2025-04-22T07:41:02-03:00
 Atualizado: 2025-04-22T07:41
-Criado: 2025-04-22T07:30:02-03:00---
+Criado: 2025-04-22T07:30:02-03:00
+---
 
 ## Os Novos prompts de Comando 
 

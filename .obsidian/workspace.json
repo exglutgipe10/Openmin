@@ -11,10 +11,14 @@
             "id": "efbee4f3d3d4edb7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "raw/Anotações/Links-Referencia.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Links-Referencia"
             }
           }
         ]
@@ -150,6 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "raw/Anotações/Links-Referencia.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -177,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "title": "Gráfico de Links-Referencia"
             }
           },
           {
@@ -229,45 +234,44 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "efbee4f3d3d4edb7",
+  "active": "c7c1f5aa8144dba8",
   "lastOpenFiles": [
-    "wiki/index.md",
-    "wiki/log.md",
-    "wiki/Fluxo-Atendimento-15-Dias.md",
-    "wiki/Cerebro-Spartano-Status.md",
-    "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
-    "wiki/concepts/design-md.md",
-    "wiki/concepts/colorimetria.md",
-    "wiki/concepts/Colorimetria.md",
-    "CLAUDE.md",
-    "raw/Diário/2026-04-28.md",
-    "raw/Diário/2026-04-27.md",
-    "wiki/sources/skills/ui-ux-pro-max.md",
-    "wiki/sources/skills/digital-products-pipeline.md",
-    "wiki/sources/skills",
-    "wiki/sources/agents/success-clone.md",
-    "wiki/sources/agents/sdr-clone.md",
-    "wiki/sources/agents",
-    "raw/Recursos/Audiobook/Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS.md",
-    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
-    "wiki/sources/livros/esteja-viva-permaneça-presente-moraes.md",
-    "wiki/sources/livros/tecnicas-proibidas-allen.md",
-    "wiki/sources/livros/como-sair-da-zona-de-conforto-anderson.md",
-    "wiki/sources/livros/aprendendo-inteligencia-piazzi.md",
-    "wiki/sources/projetos/Prospeccao-Campanha.md",
-    "wiki/sources/daily/2026-04-28.md",
-    "update_source_count.py",
-    "raw/1. Projetos/backend/rna/output/mensagens_personalizadas.csv",
-    "raw/1. Projetos/backend/rna/__pycache__/message_gen.cpython-313.pyc",
-    "raw/1. Projetos/backend/rna/__pycache__/analyzer.cpython-313.pyc",
-    "raw/1. Projetos/backend/rna/__pycache__/scraper.cpython-313.pyc",
-    "raw/1. Projetos/backend/rna/__pycache__",
-    "raw/1. Projetos/backend/rna/runner.py",
-    "raw/1. Projetos/backend/rna/message_gen.py",
-    "raw/Aprendizados/Session-2026-04-27-1700.md",
-    "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
-    "raw/Recursos/Modelos/📋 Planner Semanal.md",
+    "raw/Anotações/BC - Ação 02.md",
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
+    "wiki/Aprendizados",
+    "wiki/sources/anotacoes/precificacao-estrategica.md",
+    "wiki/sources/anotacoes/precificacao-estrategica-servicos.md",
+    "wiki/sources/anotacoes/philip-kotler-marketing-4-0.md",
+    "wiki/sources/anotacoes/geralistas-vencem-mundo-especialistas.md",
+    "wiki/sources/anotacoes/planejamento-semanal.md",
+    "wiki/sources/anotacoes/planejamento-mensal.md",
+    "wiki/sources/anotacoes/persona-willian-jornada-vitalicia.md",
+    "wiki/sources/anotacoes/persona-com-gemini-1206.md",
+    "wiki/sources/anotacoes/perfil-persona-marcus-natsuke.md",
+    "wiki/sources/anotacoes/osint-inteligencia-fontes-abertas.md",
+    "wiki/sources/anotacoes/os-8-pilares-produto-perfeito.md",
+    "wiki/sources/anotacoes/obsidian-bootcamp-growth-advisor.md",
+    "wiki/sources/anotacoes/obsidian-ferramenta-ideal-segundo-cerebro.md",
+    "wiki/sources/anotacoes/o-profissional-acima-da-media.md",
+    "wiki/sources/daily/2026-04-28.md",
+    "wiki/sources/anotacoes/roteiro-argumentar-preco-valor-percebido.md",
+    "wiki/sources/anotacoes/retencao-clientes.md",
+    "wiki/sources/anotacoes/relevancia-estatistica.md",
+    "wiki/sources/anotacoes/redes-neurais.md",
+    "wiki/sources/anotacoes/crm-customer-relationship-management.md",
+    "wiki/sources/anotacoes/recursos-avancados-markdown-obsidian.md",
+    "wiki/sources/anotacoes/criando-seu-primeiro-projeto-vibe-coding-stack.md",
+    "wiki/sources/anotacoes/qualificacao-leads.md",
+    "wiki/sources/anotacoes/comunicacao-magnetica.md",
+    "wiki/sources/bootcamp",
+    "wiki/questions",
+    "wiki/entities",
+    "wiki/concepts",
+    "wiki/sources/daily",
+    "wiki/sources/anotacoes",
+    "wiki/sources",
+    "wiki/sources/skills",
+    "wiki/sources/agents",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",

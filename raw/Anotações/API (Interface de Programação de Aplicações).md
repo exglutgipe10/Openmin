@@ -6,7 +6,8 @@ tags:
 criado: 2025-04-29T10:40:15-03:00
 atualizado: 2026-04-27
 Atualizado: 2026-04-27
-Criado: 2025-04-29T10:40:15-03:00---
+Criado: 2025-04-29T10:40:15-03:00
+---
 
 ## 💡 Explicação Simplificada
 
