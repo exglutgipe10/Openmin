@@ -33,13 +33,7 @@
 - [[wiki/sources/anotacoes/empresas-feitas-para-vencer]] — Jim Collins: Good to Great, liderança nível 5 e conceito do ouriço
 
 ### AI & Tools
-- [[wiki/sources/anotacoes/load-checkpoint]] — Node ComfyUI: carrega modelo Stable Diffusion (CLIP, VAE, UNet)
-- [[wiki/sources/anotacoes/load-diffusion-model]] — Node ComfyUI: modelo modular para SDXL/Flux com componentes separados
-- [[wiki/sources/anotacoes/load-lora]] — Node ComfyUI: LoRA para aplicar estilos/personagens sem trocar checkpoint
 - [[wiki/sources/anotacoes/lora-code]] — Tabela de códigos LoRA para Flux.1D e SDXL
-- [[wiki/sources/anotacoes/machine-learning-aprendizado-de-maquina]] — ML: máquinas aprendem com dados por repetição, erro e ajuste
-- [[wiki/sources/anotacoes/flux]] — Flux.1: modelo open-source mais avançado de geração de imagens por IA
-- [[wiki/sources/anotacoes/decodificadores]] — Load VAE: decodificação final da imagem no ComfyUI
 - [[wiki/sources/anotacoes/engenharia-de-prompt]] — Engenharia de prompt não é profissão do futuro — as duas habilidades que importam
 - [[wiki/sources/anotacoes/evolution-api]] — Evolution API: plataforma de automação de mensagens WhatsApp
 - [[wiki/sources/anotacoes/fluxos-conversacionais-inteligentes]] — Fluxos conversacionais: diálogos planejados que se adaptam
@@ -52,10 +46,6 @@
 - [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-003]] — CitizenAI: checkpoint 003
 - [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-004]] — CitizenAI: checkpoint 004
 - [[wiki/sources/anotacoes/citizen-developer]] — Citizen Developer: automação sem código
-- [[wiki/sources/anotacoes/clip-nodes-comfyui]] — CLIP Nodes: codificação de texto em imagens ComfyUI
-- [[wiki/sources/anotacoes/codificadores]] — Codificadores: transformação de latente em imagem
-- [[wiki/sources/anotacoes/processamento]] — Processamento: pipeline de geração de imagem
-- [[wiki/sources/anotacoes/primeiros-passos-comfyui]] — Primeiros passos no ComfyUI
 - [[wiki/sources/anotacoes/cm-pesquisa-grok]] — Pesquisa Grok: IA da xAI
 - [[wiki/sources/anotacoes/cm-pesquisa-perplexity]] — Pesquisa Perplexity: IA conversacional
 - [[wiki/sources/anotacoes/criando-seu-primeiro-projeto-vibe-coding-stack]] — Vibe Coding Stack: criar projeto com IA
@@ -280,7 +270,6 @@
 ### Ferramentas & Tecnologia
 - [[wiki/sources/anotacoes/n8n|N8N]] — Automação visual via workflows de nós
 - [[wiki/sources/anotacoes/no-code|No-Code]] — Criação de tecnologia sem programar
-- [[wiki/sources/anotacoes/modelos-base|Modelos Base]] — Workflows ComfyUI (stub)
 - [[wiki/sources/anotacoes/neuromarketing|Neuromarketing]] — Neurociência aplicada ao marketing
 
 ### Pensadores & Metodologia
@@ -390,11 +379,9 @@
 - [[wiki/sources/evd/venda-raiz]] — MasterClass: vida é venda, dores frias/mornas/latentes, aceitação social
 - [[wiki/sources/evd/persona-com-chatgpt]] — Método construção persona: 30 dores, 5 medos, 20 transformações, frustrações, 50 conteúdos
 
-### IA — Automações & ComfyUI
+### IA — Automações
 - [[wiki/sources/ia/citizenbot]] — Automação atendimento: chatbot N8N + EvolutionAPI + OpenAI
 - [[wiki/sources/ia/sinerg-ia]] — Sinerg.IA: princípios IA negócio + prospecção leads com IA
-- [[wiki/sources/ia/comfyui-pro]] — Curso ComfyUI PRO: 5 módulos (Inputs/Samplers/Outputs/Workflows/Extras), RunPod/Nordy
-- [[wiki/sources/ia/comfyui]] — Interface node-based Stable Diffusion, lógica base: Modelo→Codificação→Decodificação→Output
 
 ### Seu Costela
 - [[wiki/sources/seu-costela/lista-de-conferencia-seu-costela]] — Checklist conferência semanal: temperos/embalagens/carnes/adicionais
