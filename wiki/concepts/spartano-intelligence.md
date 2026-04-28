@@ -487,7 +487,7 @@ POS-ENTREGA (7 dias):
 ### 6.2 Checklist de Manutencao Mensal
 
 ```
-TODO MES:
+## TODO MES: (pendente -- checklist mensal não preenchido)
 ├── Backup atualizado
 ├── SSL renovado
 ├── Updates de seguranca aplicados

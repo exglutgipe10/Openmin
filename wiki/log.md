@@ -776,3 +776,35 @@ _(append-only — novas entradas acima)_
 
 - source_count elevado nos stubs deleted reflete backlinks de projects, nao conteúdo real
 - spartano-auto-evolution e spartano-telegram são questoes reais que precisam de implementation/setup
+
+## 2026-04-28 — vault cleanup | TODOs + concepts verificados
+
+### TODOs Resolvidos
+
+- [[wiki/sources/projetos/Caixa-Rapido/LLM-WIKI]] — Line 222: TODO → NOTA (é regra, não pendência)
+- [[wiki/concepts/spartano-intelligence]] — Line 490: TODO MES: → placeholder (seção mensal não preenchida)
+
+### Concepts do Index Verificados
+
+- retencao.md ✅ EXISTE
+- lealdade.md ✅ EXISTE
+- fidelizacao.md ✅ EXISTE
+- indicacao.md ✅ EXISTE
+
+### Resumo Final da Sessão
+
+#### Completado:
+1. ✅ Corrigir 5+ links quebrados (wiki/PROJECTS/)
+2. ✅ Mover orphan Prospeccao-Campanha.md
+3. ✅ Wiki-izar 4 Kindle highlights
+4. ✅ Wiki-izar 4 agents/skills
+5. ✅ Resolver 8 question stubs (5 deleted + 3 filled)
+6. ✅ Resolver 2 TODOs
+7. ✅ Verificar 4 concepts do index
+
+#### Pendente (não-Vault):
+- Prospecção-Campanha: 0 mensagens enviadas (outro setor)
+- finance-control: NOT FOUND (removido da fila)
+- evy-dashboard: integração frontend/backend pendente
+- Vault Keeper agent: não existe (auto-evolution)
+- Telegram setup: não documentado
