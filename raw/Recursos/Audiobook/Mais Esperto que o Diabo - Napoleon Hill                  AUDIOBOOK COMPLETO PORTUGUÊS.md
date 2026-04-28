@@ -1,15 +1,13 @@
 ---
-title: "AUDIOLIVRO - Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS"
-source: "https://www.youtube.com/watch?v=v-x416Awbvw"
-author:
-  - "[[Sabedoria Narrada]]"
+title: AUDIOLIVRO - Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS
+source: https://www.youtube.com/watch?v=v-x416Awbvw
 published: 2025-05-13
 created: 2026-04-23
-description: "O YouTube decidiu não monetizar este canal, alegando que o conteúdo é \"reutilizado\" e não segue suas políticas de monetização, ignorando completamente as dezenas de horas de trabalho, estudo e dedicaç"
+description: O YouTube decidiu não monetizar este canal, alegando que o conteúdo é "reutilizado" e não segue suas políticas de monetização, ignorando completamente as dezenas de horas de trabalho, estudo e dedicaç
 tags:
-  - "Clippings"
-  - "livros"
-  - "napoleon-hill"
+  - Clippings
+  - livros
+  - napoleon-hill
 ---
 ![](https://www.youtube.com/watch?v=v-x416Awbvw)
 

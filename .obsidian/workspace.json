@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Recursos/Modelos/Missao-4K-Mensais.md",
+                "file": "raw/Diário/2026-04-27.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Missao-4K-Mensais"
+              "title": "2026-04-27"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Recursos/Modelos/Missao-4K-Mensais.md",
+                "file": "raw/Diário/2026-04-27.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Missao-4K-Mensais"
+              "title": "Gráfico de 2026-04-27"
             }
           },
           {
@@ -234,8 +234,17 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "c7c1f5aa8144dba8",
+  "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "wiki/sources/skills/ui-ux-pro-max.md",
+    "wiki/sources/skills/digital-products-pipeline.md",
+    "wiki/sources/skills",
+    "wiki/sources/agents/success-clone.md",
+    "wiki/sources/agents/sdr-clone.md",
+    "wiki/sources/agents",
+    "raw/Diário/2026-04-28.md",
+    "raw/Recursos/Audiobook/Mais Esperto que o Diabo - Napoleon Hill                  AUDIOBOOK COMPLETO PORTUGUÊS.md",
+    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
     "wiki/sources/livros/esteja-viva-permaneça-presente-moraes.md",
     "wiki/sources/livros/tecnicas-proibidas-allen.md",
     "wiki/sources/livros/como-sair-da-zona-de-conforto-anderson.md",
@@ -250,12 +259,9 @@
     "raw/1. Projetos/backend/rna/__pycache__",
     "raw/1. Projetos/backend/rna/runner.py",
     "raw/1. Projetos/backend/rna/message_gen.py",
-    "raw/1. Projetos/backend/rna/analyzer.py",
-    "raw/1. Projetos/backend/rna/scraper.py",
     "raw/Aprendizados/Session-2026-04-27-1700.md",
     "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
     "raw/Recursos/Modelos/📋 Planner Semanal.md",
-    "raw/Recursos/Modelos/Missao-4K-Mensais.md",
     "raw/Recursos/Modelos/Planner Semanal.md",
     "raw/Diário/2026-04-27.md",
     "raw/Diário/2026-04-26.md",
@@ -267,12 +273,6 @@
     "wiki/concepts/automacoes.md",
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
     "raw/Recursos/Aprendizados/Session-2026-04-23-2301.md",
-    "raw/1. Projetos/IA/ComfyUI/ComfyUI.md",
-    "raw/Diário/2026-04-25.md",
-    "raw/Diário/2026-04-24.md",
-    "raw/Anotações/2026-04-28.md",
-    "raw/Recursos/Modelos/BlackCamp - Dia.md",
-    "raw/Recursos/Modelos/Livro.md",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",
