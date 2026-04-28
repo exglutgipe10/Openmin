@@ -725,3 +725,23 @@ Estrutura anterior caótica migrada para o padrão LLM Wiki (Karpathy).
 ## Histórico
 
 _(append-only — novas entradas acima)_
+## 2026-04-28 — ingest | 4 Kindle highlights wiki-izados
+
+### Fontes Criadas
+
+- [[wiki/sources/livros/esteja-viva-permaneça-presente-moraes]] — Joel Moraes, 30 highlights, presenca/foco/disciplina
+- [[wiki/sources/livros/tecnicas-proibidas-allen]] — Steve Allen, 11 highlights, persuasao/PNL/linguagem
+- [[wiki/sources/livros/como-sair-da-zona-de-conforto-anderson]] — Susan Anderson, 2 highlights, superacao
+- [[wiki/sources/livros/aprendendo-inteligencia-piazzi]] — Pierluigi Piazzi, 1 highlight, aprendizado
+
+### Pages Tocadas
+
+- [[wiki/sources/livros/Influence-Cialdini]] — atualizado tags e frontmatter (ja existia full summary)
+- [[wiki/sources/livros/The-Ultimate-Sales-Letter-Dan-Lok]] — atualizado tags e frontmatter (ja existia full summary)
+- [[wiki/index]] — adicionadas 4 entradas
+
+### Observacoes
+
+- Influence-Cialdini e The-Ultimate-Sales-Letter-Dan-Lok ja existiam como notes geradas pelo agente (tipo: nota), convertidas para source pages padrao
+- Aprendendo-inteligencia-Piazzi tem apenas 1 highlight — livro requer releitura para extrair mais valor
+- Como-Sair-Da-Zona-De-Conforto-Anderson tem apenas 2 highlights — mesmo caso
