@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-17|BC - Transcrição Aula 17]] — Transcrição completa: Potencial de recorrência

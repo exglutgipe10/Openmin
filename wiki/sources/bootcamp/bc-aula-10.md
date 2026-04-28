@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-10|BC - Transcrição Aula 10]] — Transcrição completa: Princípio do Plano existe para ser quebrado

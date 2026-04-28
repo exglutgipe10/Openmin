@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-12|BC - Transcrição Aula 12]] — Transcrição completa: Framework de produto de Gary Bencivenga

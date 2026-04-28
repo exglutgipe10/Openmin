@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-06|BC - Transcrição Aula 06]] — Transcrição completa: Método das 4 Etapas (Exploração/Lapidação/Escala/Extração)

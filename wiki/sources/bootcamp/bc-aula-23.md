@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-23|BC - Transcrição Aula 23]] — Transcrição completa: Lapidação — Teste A/B do criativo vencedor

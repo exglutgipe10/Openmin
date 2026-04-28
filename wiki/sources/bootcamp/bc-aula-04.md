@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-04|BC - Transcrição Aula 04]] — Transcrição completa: Classificação por complexidade do funil, precificação

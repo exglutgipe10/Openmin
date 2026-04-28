@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-26|BC - Transcrição Aula 26]] — Transcrição completa: Introdução ao Fluxo de Atendimento

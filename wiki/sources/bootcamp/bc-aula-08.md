@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-08|BC - Transcrição Aula 08]] — Transcrição completa: Pré-venda BANT, Budget/Authority/Need/Timing

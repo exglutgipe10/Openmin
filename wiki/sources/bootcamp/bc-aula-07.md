@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-07|BC - Transcrição Aula 07]] — Transcrição completa: Visão macro da linha do tempo do projeto

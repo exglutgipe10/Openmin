@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-20|BC - Transcrição Aula 20]] — Transcrição completa: Criando um muro para os concorrentes

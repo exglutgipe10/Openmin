@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-11|BC - Transcrição Aula 11]] — Transcrição completa: Definição de produto e por quê entender isso

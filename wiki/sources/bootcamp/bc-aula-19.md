@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-19|BC - Transcrição Aula 19]] — Transcrição completa: Facilidade de entrega e lapidação de processos

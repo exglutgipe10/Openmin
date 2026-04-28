@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-05|BC - Transcrição Aula 05]] — Transcrição completa: Relação do cliente com dinheiro, mentalidade de retorno

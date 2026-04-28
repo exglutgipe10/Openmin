@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-15|BC - Transcrição Aula 15]] — Transcrição completa: Outros produtos quentes no mercado

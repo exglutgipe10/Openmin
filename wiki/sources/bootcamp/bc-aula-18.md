@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-18|BC - Transcrição Aula 18]] — Transcrição completa: Potencial de venda de produtos auxiliares

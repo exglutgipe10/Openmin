@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-29|BC - Transcrição Aula 29]] — Transcrição completa: As 3 Perguntas do framework de atendimento

@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-16|BC - Transcrição Aula 16]] — Transcrição completa: Boas Margens e Por Que Só o ROI Não Importa

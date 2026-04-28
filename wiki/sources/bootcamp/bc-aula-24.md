@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-24|BC - Transcrição Aula 24]] — Transcrição completa: Escala — investir pesado no criativo validado

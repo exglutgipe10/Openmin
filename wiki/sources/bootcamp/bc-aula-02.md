@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-02|BC - Transcrição Aula 02]] — Transcrição completa: Fundamentos de Marketing, 5 A's aprofundados

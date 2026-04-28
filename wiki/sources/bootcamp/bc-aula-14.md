@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-14|BC - Transcrição Aula 14]] — Transcrição completa: TAM, Total Addressable Market

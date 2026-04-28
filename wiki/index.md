@@ -133,6 +133,37 @@
 - [[wiki/sources/bootcamp/bc-resumo-bc-live-79]] — Resumo Live 79: 2 serviços para R$1k em 15 dias
 - [[wiki/sources/bootcamp/bc-resumo-bc-live-98]] — Resumo Live 98: Gestão do tempo e produtividade
 
+### BootCamp — Transcrições (Aulas 01–29)
+- [[wiki/sources/bootcamp/bc-transcricao-aula-01]] — Aula 01: Introdução — Os 5 A's do Marketing
+- [[wiki/sources/bootcamp/bc-transcricao-aula-02]] — Aula 02: Fundamentos de Marketing — 5 A's aprofundados
+- [[wiki/sources/bootcamp/bc-transcricao-aula-03]] — Aula 03: Funil de Vendas como Guia do Trabalho
+- [[wiki/sources/bootcamp/bc-transcricao-aula-04]] — Aula 04: Classificação pela Complexidade do Funil
+- [[wiki/sources/bootcamp/bc-transcricao-aula-05]] — Aula 05: Relação do Cliente com o Dinheiro
+- [[wiki/sources/bootcamp/bc-transcricao-aula-06]] — Aula 06: Método de 4 Etapas para Vender pela Internet
+- [[wiki/sources/bootcamp/bc-transcricao-aula-07]] — Aula 07: Visão Macro da Linha do Tempo do Projeto
+- [[wiki/sources/bootcamp/bc-transcricao-aula-08]] — Aula 08: Pré-venda (Framework BANT)
+- [[wiki/sources/bootcamp/bc-transcricao-aula-09]] — Aula 09: Princípio Nº1 — Velocidade de Execução
+- [[wiki/sources/bootcamp/bc-transcricao-aula-10]] — Aula 10: Princípio Nº2 — O Plano Existe para Ser Quebrado
+- [[wiki/sources/bootcamp/bc-transcricao-aula-11]] — Aula 11: Definição de Produto e Por Quê Entender Isso
+- [[wiki/sources/bootcamp/bc-transcricao-aula-12]] — Aula 12: O Framework de Produto (Gary Bencivenga)
+- [[wiki/sources/bootcamp/bc-transcricao-aula-13]] — Aula 13: Equação de Persuasão e os 4Ps de Copywriting
+- [[wiki/sources/bootcamp/bc-transcricao-aula-14]] — Aula 14: Total Addressable Market (TAM)
+- [[wiki/sources/bootcamp/bc-transcricao-aula-15]] — Aula 15: Outros Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/bc-transcricao-aula-16]] — Aula 16: Boas Margens e Por Que Só o ROI Não Importa
+- [[wiki/sources/bootcamp/bc-transcricao-aula-17]] — Aula 17: Potencial de Recorrência
+- [[wiki/sources/bootcamp/bc-transcricao-aula-18]] — Aula 18: Potencial de Venda de Produtos Auxiliares
+- [[wiki/sources/bootcamp/bc-transcricao-aula-19]] — Aula 19: Facilidade de Entrega e Lapidação de Processos
+- [[wiki/sources/bootcamp/bc-transcricao-aula-20]] — Aula 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/bc-transcricao-aula-21]] — Aula 21: Introdução ao Método das 4 Etapas
+- [[wiki/sources/bootcamp/bc-transcricao-aula-22]] — Aula 22: Exploração — Testando Todas as Hipóteses
+- [[wiki/sources/bootcamp/bc-transcricao-aula-23]] — Aula 23: Lapidação — Teste A/B do Criativo Vencedor
+- [[wiki/sources/bootcamp/bc-transcricao-aula-24]] — Aula 24: Escala — Investir Pesado no Criativo Validado
+- [[wiki/sources/bootcamp/bc-transcricao-aula-25]] — Aula 25: Extração — Maximizar Receita da Base de Clientes
+- [[wiki/sources/bootcamp/bc-transcricao-aula-26]] — Aula 26: Introdução ao Fluxo de Atendimento
+- [[wiki/sources/bootcamp/bc-transcricao-aula-27]] — Aula 27: A Importância do Atendimento
+- [[wiki/sources/bootcamp/bc-transcricao-aula-28]] — Aula 28: Processo de Iteração — Melhoria Contínua
+- [[wiki/sources/bootcamp/bc-transcricao-aula-29]] — Aula 29: As 3 Perguntas do Framework de Atendimento
+
 ### Ferramentas & Tecnologia
 - [[wiki/sources/anotacoes/n8n|N8N]] — Automação visual via workflows de nós
 - [[wiki/sources/anotacoes/no-code|No-Code]] — Criação de tecnologia sem programar

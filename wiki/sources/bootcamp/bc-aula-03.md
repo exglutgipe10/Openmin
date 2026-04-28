@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-03|BC - Transcrição Aula 03]] — Transcrição completa: Funil de Vendas como guia, otimização de todas as etapas

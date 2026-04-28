@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-13|BC - Transcrição Aula 13]] — Transcrição completa: Equação de persuasão, 4Ps de copywriting

@@ -173,3 +173,43 @@
 - **Arquivos resumos criados:** bc-resumo-bc-live-28.md, bc-resumo-bc-live-35.md, bc-resumo-bc-live-36.md
 - **Index atualizado:** Nova seção "BootCamp — Fontes" com 45 entries em wiki/index.md
 - **Pendências:** ~100+ arquivos BC restantes (Checkpoints 003-034, Aulas 01-29, Áudios)
+
+---
+
+## 2026-04-28 — ingest | BC Transcrições (Aulas 01–29, 29 arquivos)
+
+- **Contexto:** 29 arquivos raw/Anotações/Transcrição - BC - Aula XX processados
+- **Ações:** 29 wiki/sources/bootcamp/bc-transcricao-aula-XX.md criados; 29 bc-aula-XX.md atualizados com cross-links
+- **Pages criadas:**
+  1. bc-transcricao-aula-01.md — Introdução, 5 A's do Marketing
+  2. bc-transcricao-aula-02.md — Fundamentos de Marketing, 5 A's aprofundados
+  3. bc-transcricao-aula-03.md — Funil de Vendas como Guia do Trabalho
+  4. bc-transcricao-aula-04.md — Classificação pela Complexidade do Funil
+  5. bc-transcricao-aula-05.md — Relação do Cliente com o Dinheiro
+  6. bc-transcricao-aula-06.md — Método de 4 Etapas (Exploração/Lapidação/Escala/Extração)
+  7. bc-transcricao-aula-07.md — Visão Macro da Linha do Tempo do Projeto
+  8. bc-transcricao-aula-08.md — Pré-venda BANT (Budget/Authority/Need/Timing)
+  9. bc-transcricao-aula-09.md — Princípio da Velocidade de Execução
+  10. bc-transcricao-aula-10.md — Princípio do Plano Existe para Ser Quebrado
+  11. bc-transcricao-aula-11.md — Definição de Produto e Por Quê Entender Isso
+  12. bc-transcricao-aula-12.md — Framework de Produto (Gary Bencivenga, 8 pontos)
+  13. bc-transcricao-aula-13.md — Equação de Persuasão, 4Ps de Copywriting (PIRE)
+  14. bc-transcricao-aula-14.md — TAM, Total Addressable Market
+  15. bc-transcricao-aula-15.md — Outros Produtos Quentes no Mercado
+  16. bc-transcricao-aula-16.md — Boas Margens e Por Que Só o ROI Não Importa
+  17. bc-transcricao-aula-17.md — Potencial de Recorrência
+  18. bc-transcricao-aula-18.md — Potencial de Venda de Produtos Auxiliares (esteira)
+  19. bc-transcricao-aula-19.md — Facilidade de Entrega e Lapidação de Processos
+  20. bc-transcricao-aula-20.md — Criando um Muro para os Concorrentes
+  21. bc-transcricao-aula-21.md — Introdução ao Método das 4 Etapas
+  22. bc-transcricao-aula-22.md — Exploração (testar todas as hipóteses)
+  23. bc-transcricao-aula-23.md — Lapidação (Teste A/B do criativo vencedor)
+  24. bc-transcricao-aula-24.md — Escala (investir pesado no criativo validado)
+  25. bc-transcricao-aula-25.md — Extração (maximizar receita da base de clientes)
+  26. bc-transcricao-aula-26.md — Introdução ao Fluxo de Atendimento
+  27. bc-transcricao-aula-27.md — A Importância do Atendimento
+  28. bc-transcricao-aula-28.md — Processo de Iteração (melhoria contínua)
+  29. bc-transcricao-aula-29.md — As 3 Perguntas do Framework de Atendimento
+- **Cross-links adicionados:** 29 bc-aula-XX.md atualizados com "Related Sources" apontando para bc-transcricao-aula-XX.md
+- **Index atualizado:** Nova seção "BootCamp — Transcrições (Aulas 01–29)" com 29 entries
+- **Conceitos-chave cobertos:** 5 A's, funil de vendas, método 4 etapas, BANT, TAM, framework Bencivenga, ROI, recorrência, esteira de produtos, iteração, framework 3 perguntas

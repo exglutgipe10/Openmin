@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-22|BC - Transcrição Aula 22]] — Transcrição completa: Exploração — testando todas as hipóteses

@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-25|BC - Transcrição Aula 25]] — Transcrição completa: Extração — maximizar receita da base de clientes

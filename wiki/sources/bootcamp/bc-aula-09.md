@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-09|BC - Transcrição Aula 09]] — Transcrição completa: Princípio da Velocidade de Execução

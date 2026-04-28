@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-21|BC - Transcrição Aula 21]] — Transcrição completa: Introdução ao Método das 4 Etapas

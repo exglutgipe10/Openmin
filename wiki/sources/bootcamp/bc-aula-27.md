@@ -24,3 +24,7 @@ status: stub
 ## Concepts
 
 - [[growth-advisor]]
+
+## Related Sources
+
+- [[wiki/sources/bootcamp/bc-transcricao-aula-27|BC - Transcrição Aula 27]] — Transcrição completa: A Importância do Atendimento
