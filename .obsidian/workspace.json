@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Anotações/Produtividade.md",
+                "file": "raw/Youtube/Como Usar IA Para Ficar Mais Inteligente (E Mais Rico).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Produtividade"
+              "title": "Como Usar IA Para Ficar Mais Inteligente (E Mais Rico)"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Anotações/Produtividade.md",
+                "file": "raw/Youtube/Como Usar IA Para Ficar Mais Inteligente (E Mais Rico).md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Produtividade"
+              "title": "Gráfico de Como Usar IA Para Ficar Mais Inteligente (E Mais Rico)"
             }
           },
           {
@@ -236,6 +236,8 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Anotações/Produtividade.md",
+    "raw/Youtube/Como Usar IA Para Ficar Mais Inteligente (E Mais Rico).md",
     "wiki/sources/bootcamp/bc-live-98.md",
     "wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-016.md",
     "wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-017.md",
@@ -260,8 +262,6 @@
     "wiki/sources/bootcamp/bc-transcricao-aula-13.md",
     "wiki/sources/bootcamp/bc-transcricao-aula-12.md",
     "wiki/sources/bootcamp/bc-transcricao-aula-11.md",
-    "wiki/sources/bootcamp/bc-transcricao-aula-10.md",
-    "wiki/sources/bootcamp/bc-transcricao-aula-09.md",
     "wiki/Pessoas",
     "Recursos",
     "wiki/sources/squads",
