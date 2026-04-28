@@ -1,6 +1,6 @@
 ---
 type: concept
-title: "白石"
+title: "Guia Markdown Obsidian"
 date_created: 2026-04-28
 date_updated: 2026-04-28
 source_count: 0
@@ -8,7 +8,7 @@ tags: [concept]
 status: stub
 ---
 
-# 白石
+# Guia Markdown Obsidian
 
 > Stub — needs expansion
 

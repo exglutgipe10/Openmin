@@ -156,4 +156,4 @@ O protocolo alimenta:
 
 - [[wiki/concepts/spartano-intelligence]] — sistema Spartano
 - [[wiki/concepts/meta-learning]] — conceito de meta-aprendizado
-- [[wiki/sources/daily/YYYY-MM-DD]] — notas diárias de sessão
+- [[wiki/sources/daily/2026-04-28|Notas diárias de sessão]]

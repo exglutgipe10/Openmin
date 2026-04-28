@@ -21,7 +21,7 @@ Ação 02 do Ciclo 1 — assistir módulos de aulas (Aulas 05-10) e áudios de a
 
 ## Entities
 
-- [[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]]
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005|Checkpoint do Conhecimento 005]]
 - [[wiki/sources/bootcamp/BC-Ciclo-1|Ciclo 1]]
 
 ## Concepts

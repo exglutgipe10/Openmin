@@ -21,7 +21,7 @@ Ação 06 do Ciclo 1 — pesquisar Bancos de Ações e Fórum de Projetos no Dis
 
 ## Entities
 
-- [[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]]
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005|Checkpoint do Conhecimento 005]]
 - [[wiki/sources/bootcamp/BC-Ciclo-1|Ciclo 1]]
 
 ## Concepts

@@ -43,6 +43,26 @@
 - [[wiki/sources/anotacoes/engenharia-de-prompt]] — Engenharia de prompt não é profissão do futuro — as duas habilidades que importam
 - [[wiki/sources/anotacoes/evolution-api]] — Evolution API: plataforma de automação de mensagens WhatsApp
 - [[wiki/sources/anotacoes/fluxos-conversacionais-inteligentes]] — Fluxos conversacionais: diálogos planejados que se adaptam
+- [[wiki/sources/anotacoes/citizenai-aula-01-objetivo-do-projeto-e-publico-alvo]] — CitizenAI: aula 01, objetivo e público-alvo
+- [[wiki/sources/anotacoes/citizenai-aula-02-nichos-que-voce-pode-explorar]] — CitizenAI: aula 02, nichos para explorar
+- [[wiki/sources/anotacoes/citizenai-aula-03-ferramentas-utilizadas]] — CitizenAI: aula 03, ferramentas utilizadas
+- [[wiki/sources/anotacoes/citizenai-aula-04-testando-um-bot-de-pre-agendamento]] — CitizenAI: aula 04, testando bot de pré-agendamento
+- [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-001]] — CitizenAI: checkpoint 001
+- [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-002]] — CitizenAI: checkpoint 002
+- [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-003]] — CitizenAI: checkpoint 003
+- [[wiki/sources/anotacoes/citizenai-checkpoint-do-conhecimento-004]] — CitizenAI: checkpoint 004
+- [[wiki/sources/anotacoes/citizen-developer]] — Citizen Developer: automação sem código
+- [[wiki/sources/anotacoes/clip-nodes-comfyui]] — CLIP Nodes: codificação de texto em imagens ComfyUI
+- [[wiki/sources/anotacoes/codificadores]] — Codificadores: transformação de latente em imagem
+- [[wiki/sources/anotacoes/processamento]] — Processamento: pipeline de geração de imagem
+- [[wiki/sources/anotacoes/primeiros-passos-comfyui]] — Primeiros passos no ComfyUI
+- [[wiki/sources/anotacoes/cm-pesquisa-grok]] — Pesquisa Grok: IA da xAI
+- [[wiki/sources/anotacoes/cm-pesquisa-perplexity]] — Pesquisa Perplexity: IA conversacional
+- [[wiki/sources/anotacoes/criando-seu-primeiro-projeto-vibe-coding-stack]] — Vibe Coding Stack: criar projeto com IA
+- [[wiki/sources/anotacoes/gpts]] — GPTs: custom ChatGPT assistants
+- [[wiki/sources/anotacoes/inteligencia-artificial]] — Inteligência Artificial: visão geral e aplicações
+- [[wiki/sources/anotacoes/redes-neurais]] — Redes Neurais: fundamentos e arquiteturas
+- [[wiki/sources/anotacoes/jogue-fora-seu-chatbot-aios]] — Jogue fora seu chatbot: automação com IA
 
 ### Productivity & Learning
 - [[wiki/sources/anotacoes/metodo-pomodoro]] — Técnica de foco: 25min trabalho, 5min pausa, ciclo de 4 com pausa longa
@@ -50,6 +70,29 @@
 - [[wiki/sources/anotacoes/dominando-o-obsidian]] — Curso Dominando o Obsidian: segundo cérebro e produtividade
 - [[wiki/sources/anotacoes/estrutura-prompt-estudo-feeynman]] — Método Feynman aplicado ao estudo com Obsidian
 - [[wiki/sources/anotacoes/empreendedorismo-digital]] — Empreendedorismo digital: internet como canal principal de vendas
+- [[wiki/sources/anotacoes/captura-inteligente-de-leads]] — Captura inteligente de leads: estratégias e ferramentas
+- [[wiki/sources/anotacoes/crm-customer-relationship-management]] — CRM: gestão de relacionamentos com clientes
+- [[wiki/sources/anotacoes/funil-de-vendas]] — Funil de vendas: etapas e otimização
+- [[wiki/sources/anotacoes/gatilhos-mentais]] — Gatilhos mentais: persuasão e conversão
+- [[wiki/sources/anotacoes/proposta-unica-de-valor]] — Proposta única de valor: diferenciação e posicionamento
+- [[wiki/sources/anotacoes/qualificacao-leads]] — Qualificação de leads: critérios e processos
+- [[wiki/sources/anotacoes/retencao-clientes]] — Retenção de clientes: estratégias e métricas
+- [[wiki/sources/anotacoes/roteiro-argumentar-preco-valor-percebido]] — Argumentação de preço e valor percebido
+- [[wiki/sources/anotacoes/gestao-agil-de-projetos]] — Gestão Ágil de Projetos: Scrum, Kanban, XP
+- [[wiki/sources/anotacoes/gestao-de-alta-performance]] — Gestão de Alta Performance: métricas e processos
+- [[wiki/sources/anotacoes/gestao-de-expectativas]] — Gestão de Expectativas: comunicação e alinhamento
+- [[wiki/sources/anotacoes/produtividade]] — Produtividade: hacks e sistemas para fazer mais
+- [[wiki/sources/anotacoes/comunicacao-magnetica]] — Comunicação Magnética: attracted audiences
+- [[wiki/sources/anotacoes/cada-pessoa-com-o-seu-proprio-tempo]] — Cada pessoa com o seu próprio tempo: gestão do tempo
+- [[wiki/sources/anotacoes/relevancia-estatistica]] — Relevância Estatística: análise de dados
+- [[wiki/sources/anotacoes/preparando-instalacao-sincronizacao-obsidian]] — Preparando instalação e sincronização Obsidian
+- [[wiki/sources/anotacoes/recursos-avancados-markdown-obsidian]] — Recursos Avançados Markdown no Obsidian
+- [[wiki/sources/anotacoes/prompts]] — Prompts: templates e estratégias
+- [[wiki/sources/anotacoes/growth-advisor]] — Growth Advisor: metodologia e posicionamento
+- [[wiki/sources/anotacoes/processocomercial-consultivo]] — Processo Comercial Consultivo: etapas e estratégias
+- [[wiki/sources/anotacoes/product-market-fit]] — Product Market Fit: validação de produto
+- [[wiki/sources/anotacoes/influencia-e-prova-social]] — Influência e Prova Social:说服力和社会认同
+- [[wiki/sources/anotacoes/jeffrey-gitomer]] — Jeffrey Gitomer: autor da bíblia de vendas
 
 ### Automation & Technology
 - [[wiki/sources/anotacoes/live-automacoes-make-paginas-captura]] — Make/Integromat: automatizar landing pages, formulários, CRM, e-mails
@@ -83,6 +126,11 @@
 - [[wiki/sources/bootcamp/modulo-fluxo-de-atendimento|Módulo - Fluxo de Atendimento]]
 - [[wiki/sources/bootcamp/modulo-geracao-de-resultados|Módulo - Geração de Resultados]]
 - [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]]
+- [[wiki/sources/bootcamp/modulo-caixa-preta-gestao-de-projetos|Módulo - Caixa Preta em Gestão de Projetos]]
+- [[wiki/sources/bootcamp/modulo-concepcao-e-apresentacao|Módulo - Concepção e Apresentação]]
+- [[wiki/sources/bootcamp/modulo-copyright-e-produto|Módulo - Copyright e Produto]]
+- [[wiki/sources/bootcamp/modulo-metodo-de-4-etapas|Módulo - Método de 4 Etapas]]
+- [[wiki/sources/bootcamp/modulo-reuniao-de-integracao|Módulo - Reunião de Integração]]
 
 ### BootCamp — Fontes
 - [[wiki/sources/bootcamp/bc-acao-01]] — Ação 01: 5 estágio da jornada do consumidor para cada negócio
@@ -164,6 +212,71 @@
 - [[wiki/sources/bootcamp/bc-transcricao-aula-28]] — Aula 28: Processo de Iteração — Melhoria Contínua
 - [[wiki/sources/bootcamp/bc-transcricao-aula-29]] — Aula 29: As 3 Perguntas do Framework de Atendimento
 
+### BootCamp — Aulas 01–29
+- [[wiki/sources/bootcamp/bc-aula-01]] — Aula 01: Fundamentos para Ser um Growth Advisor
+- [[wiki/sources/bootcamp/bc-aula-02]] — Aula 02: Os 5 A's do Marketing
+- [[wiki/sources/bootcamp/bc-aula-03]] — Aula 03: Funil de Vendas como Guia do Trabalho
+- [[wiki/sources/bootcamp/bc-aula-04]] — Aula 04: Classificação pela Complexidade do Funil
+- [[wiki/sources/bootcamp/bc-aula-05]] — Aula 05: Relação do Cliente com o Dinheiro
+- [[wiki/sources/bootcamp/bc-aula-06]] — Aula 06: Método de 4 Etapas para Vender pela Internet
+- [[wiki/sources/bootcamp/bc-aula-07]] — Aula 07: Visão Macro da Linha do Tempo do Projeto
+- [[wiki/sources/bootcamp/bc-aula-08]] — Aula 08: Pré-venda (Framework BANT)
+- [[wiki/sources/bootcamp/bc-aula-09]] — Aula 09: Princípio Nº1 — Velocidade de Execução
+- [[wiki/sources/bootcamp/bc-aula-10]] — Aula 10: Princípio Nº2 — O Plano Existe para Ser Quebrado
+- [[wiki/sources/bootcamp/bc-aula-11]] — Aula 11: Definição de Produto e Por Quê Entender Isso
+- [[wiki/sources/bootcamp/bc-aula-12]] — Aula 12: O Framework de Produto (Gary Bencivenga)
+- [[wiki/sources/bootcamp/bc-aula-13]] — Aula 13: Equação de Persuasão e os 4Ps de Copywriting
+- [[wiki/sources/bootcamp/bc-aula-14]] — Aula 14: Total Addressable Market (TAM)
+- [[wiki/sources/bootcamp/bc-aula-15]] — Aula 15: Outros Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/bc-aula-16]] — Aula 16: Boas Margens e Por Que Só o ROI Não Importa
+- [[wiki/sources/bootcamp/bc-aula-17]] — Aula 17: Potencial de Recorrência
+- [[wiki/sources/bootcamp/bc-aula-18]] — Aula 18: Potencial de Venda de Produtos Auxiliares
+- [[wiki/sources/bootcamp/bc-aula-19]] — Aula 19: Facilidade de Entrega e Lapidação de Processos
+- [[wiki/sources/bootcamp/bc-aula-20]] — Aula 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/bc-aula-21]] — Aula 21: Introdução ao Método das 4 Etapas
+- [[wiki/sources/bootcamp/bc-aula-22]] — Aula 22: Exploração — Testando Todas as Hipóteses
+- [[wiki/sources/bootcamp/bc-aula-23]] — Aula 23: Lapidação — Teste A/B do Criativo Vencedor
+- [[wiki/sources/bootcamp/bc-aula-24]] — Aula 24: Escala — Investir Pesado no Criativo Validado
+- [[wiki/sources/bootcamp/bc-aula-25]] — Aula 25: Extração — Maximizar Receita da Base de Clientes
+- [[wiki/sources/bootcamp/bc-aula-26]] — Aula 26: Introdução ao Fluxo de Atendimento
+- [[wiki/sources/bootcamp/bc-aula-27]] — Aula 27: A Importância do Atendimento
+- [[wiki/sources/bootcamp/bc-aula-28]] — Aula 28: Processo de Iteração — Melhoria Contínua
+- [[wiki/sources/bootcamp/bc-aula-29]] — Aula 29: As 3 Perguntas do Framework de Atendimento
+
+### BootCamp — Checkpoints (003–034)
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-003]] — Checkpoint 003: Fundamentos do Growth Advisor
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-004]] — Checkpoint 004: Os 5 A's do Marketing
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005]] — Checkpoint 005: Funil de Vendas
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-006]] — Checkpoint 006: Complexidade do Funil
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-007]] — Checkpoint 007: Relação do Cliente com o Dinheiro
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-008]] — Checkpoint 008: Método de 4 Etapas
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-009]] — Checkpoint 009: Velocidade de Execução
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-010]] — Checkpoint 010: O Plano Existe para Ser Quebrado
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-011]] — Checkpoint 011: Definição de Produto
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-012]] — Checkpoint 012: Framework de Produto
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-013]] — Checkpoint 013: Equação de Persuasão
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-014]] — Checkpoint 014: Total Addressable Market
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-015]] — Checkpoint 015: Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-016]] — Checkpoint 016: Margens e ROI
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-017]] — Checkpoint 017: Potencial de Recorrência
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-018]] — Checkpoint 018: Produtos Auxiliares
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-019]] — Checkpoint 019: Facilidade de Entrega
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-020]] — Checkpoint 020: Muro para Concorrentes
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-021]] — Checkpoint 021: Método das 4 Etapas
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-022]] — Checkpoint 022: Exploração
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-023]] — Checkpoint 023: Lapidação
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-024]] — Checkpoint 024: Escala
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-025]] — Checkpoint 025: Extração
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-026]] — Checkpoint 026: Fluxo de Atendimento
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-027]] — Checkpoint 027: Importância do Atendimento
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-028]] — Checkpoint 028: Iteração
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-029]] — Checkpoint 029: Framework de Atendimento
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-030]] — Checkpoint 030
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-031]] — Checkpoint 031
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-032]] — Checkpoint 032
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-033]] — Checkpoint 033
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-034]] — Checkpoint 034
+
 ### Ferramentas & Tecnologia
 - [[wiki/sources/anotacoes/n8n|N8N]] — Automação visual via workflows de nós
 - [[wiki/sources/anotacoes/no-code|No-Code]] — Criação de tecnologia sem programar
@@ -189,6 +302,71 @@
 - [[wiki/sources/anotacoes/philip-kotler-marketing-4-0]] — Stub, Marketing 4.0
 - [[wiki/sources/anotacoes/precificacao-estrategica-servicos]] — Abordagens: valor, custo-plus, dinâmica, freemium
 - [[wiki/sources/anotacoes/precificacao-estrategica]] — Precificação por complexidade e valor entregue
+
+### BootCamp — Aulas 01–29
+- [[wiki/sources/bootcamp/bc-aula-01]] — Aula 01: Fundamentos para Ser um Growth Advisor
+- [[wiki/sources/bootcamp/bc-aula-02]] — Aula 02: Os 5 A's do Marketing
+- [[wiki/sources/bootcamp/bc-aula-03]] — Aula 03: Funil de Vendas como Guia do Trabalho
+- [[wiki/sources/bootcamp/bc-aula-04]] — Aula 04: Classificação pela Complexidade do Funil
+- [[wiki/sources/bootcamp/bc-aula-05]] — Aula 05: Relação do Cliente com o Dinheiro
+- [[wiki/sources/bootcamp/bc-aula-06]] — Aula 06: Método de 4 Etapas para Vender pela Internet
+- [[wiki/sources/bootcamp/bc-aula-07]] — Aula 07: Visão Macro da Linha do Tempo do Projeto
+- [[wiki/sources/bootcamp/bc-aula-08]] — Aula 08: Pré-venda (Framework BANT)
+- [[wiki/sources/bootcamp/bc-aula-09]] — Aula 09: Princípio Nº1 — Velocidade de Execução
+- [[wiki/sources/bootcamp/bc-aula-10]] — Aula 10: Princípio Nº2 — O Plano Existe para Ser Quebrado
+- [[wiki/sources/bootcamp/bc-aula-11]] — Aula 11: Definição de Produto e Por Quê Entender Isso
+- [[wiki/sources/bootcamp/bc-aula-12]] — Aula 12: O Framework de Produto (Gary Bencivenga)
+- [[wiki/sources/bootcamp/bc-aula-13]] — Aula 13: Equação de Persuasão e os 4Ps de Copywriting
+- [[wiki/sources/bootcamp/bc-aula-14]] — Aula 14: Total Addressable Market (TAM)
+- [[wiki/sources/bootcamp/bc-aula-15]] — Aula 15: Outros Produtos Quentes no Mercado
+- [[wiki/sources/bootcamp/bc-aula-16]] — Aula 16: Boas Margens e Por Que Só o ROI Não Importa
+- [[wiki/sources/bootcamp/bc-aula-17]] — Aula 17: Potencial de Recorrência
+- [[wiki/sources/bootcamp/bc-aula-18]] — Aula 18: Potencial de Venda de Produtos Auxiliares
+- [[wiki/sources/bootcamp/bc-aula-19]] — Aula 19: Facilidade de Entrega e Lapidação de Processos
+- [[wiki/sources/bootcamp/bc-aula-20]] — Aula 20: Criando um Muro para os Concorrentes
+- [[wiki/sources/bootcamp/bc-aula-21]] — Aula 21: Introdução ao Método das 4 Etapas
+- [[wiki/sources/bootcamp/bc-aula-22]] — Aula 22: Exploração — Testando Todas as Hipóteses
+- [[wiki/sources/bootcamp/bc-aula-23]] — Aula 23: Lapidação — Teste A/B do Criativo Vencedor
+- [[wiki/sources/bootcamp/bc-aula-24]] — Aula 24: Escala — Investir Pesado no Criativo Validado
+- [[wiki/sources/bootcamp/bc-aula-25]] — Aula 25: Extração — Maximizar Receita da Base de Clientes
+- [[wiki/sources/bootcamp/bc-aula-26]] — Aula 26: Introdução ao Fluxo de Atendimento
+- [[wiki/sources/bootcamp/bc-aula-27]] — Aula 27: A Importância do Atendimento
+- [[wiki/sources/bootcamp/bc-aula-28]] — Aula 28: Processo de Iteração — Melhoria Contínua
+- [[wiki/sources/bootcamp/bc-aula-29]] — Aula 29: As 3 Perguntas do Framework de Atendimento
+
+### BootCamp — Checkpoints (003–034)
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-003]] — Checkpoint 003
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-004]] — Checkpoint 004
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005]] — Checkpoint 005
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-006]] — Checkpoint 006
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-007]] — Checkpoint 007
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-008]] — Checkpoint 008
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-009]] — Checkpoint 009
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-010]] — Checkpoint 010
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-011]] — Checkpoint 011
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-012]] — Checkpoint 012
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-013]] — Checkpoint 013
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-014]] — Checkpoint 014
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-015]] — Checkpoint 015
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-016]] — Checkpoint 016
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-017]] — Checkpoint 017
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-018]] — Checkpoint 018
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-019]] — Checkpoint 019
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-020]] — Checkpoint 020
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-021]] — Checkpoint 021
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-022]] — Checkpoint 022
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-023]] — Checkpoint 023
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-024]] — Checkpoint 024
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-025]] — Checkpoint 025
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-026]] — Checkpoint 026
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-027]] — Checkpoint 027
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-028]] — Checkpoint 028
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-029]] — Checkpoint 029
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-030]] — Checkpoint 030
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-031]] — Checkpoint 031
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-032]] — Checkpoint 032
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-033]] — Checkpoint 033
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-034]] — Checkpoint 034
 
 ---
 

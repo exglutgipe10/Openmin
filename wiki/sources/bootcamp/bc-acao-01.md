@@ -26,7 +26,7 @@ Ação 01 do Ciclo 1 do BootCamp Growth Advisor — exercício prático de cria�
 
 ## Entities
 
-- [[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]]
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005|Checkpoint do Conhecimento 005]]
 - [[wiki/sources/bootcamp/BC-Ciclo-1|Ciclo 1]]
 
 ## Concepts

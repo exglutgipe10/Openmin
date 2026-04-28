@@ -25,7 +25,7 @@ Ação 05 do Ciclo 1 — exercício prático de fluxo de 5 etapas para academia 
 
 ## Entities
 
-- [[wiki/sources/bootcamp/BC-Checkpoint-005|Checkpoint do Conhecimento 005]]
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-005|Checkpoint do Conhecimento 005]]
 - [[wiki/sources/bootcamp/BC-Ciclo-1|Ciclo 1]]
 
 ## Concepts
