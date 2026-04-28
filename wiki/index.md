@@ -89,7 +89,7 @@
 - [[wiki/sources/anotacoes/recursos-avancados-markdown-obsidian]] — Recursos Avançados Markdown no Obsidian
 - [[wiki/sources/anotacoes/prompts]] — Prompts: templates e estratégias
 - [[wiki/sources/anotacoes/growth-advisor]] — Growth Advisor: metodologia e posicionamento
-- [[wiki/sources/anotacoes/processocomercial-consultivo]] — Processo Comercial Consultivo: etapas e estratégias
+- [[wiki/sources/anotacoes/processo-comercial-consultivo]] — Processo Comercial Consultivo: etapas e estratégias
 - [[wiki/sources/anotacoes/product-market-fit]] — Product Market Fit: validação de produto
 - [[wiki/sources/anotacoes/influencia-e-prova-social]] — Influência e Prova Social:说服力和社会认同
 - [[wiki/sources/anotacoes/jeffrey-gitomer]] — Jeffrey Gitomer: autor da bíblia de vendas
@@ -424,6 +424,11 @@
 - [[wiki/sources/daily/2026-04-26]] — Boilerplate (sem eventos registrados)
 - [[wiki/sources/daily/2026-04-27]] — BlackCamp: módulo Segundo Cérebro concluído, Obsidian configurado
 - [[wiki/sources/daily/2026-04-28]] — Batch ingest 4 batches (C-P), 61 wiki pages criadas, index.md corrigido
+
+### Misc
+- [[wiki/sources/Caixa-Rapido]] — Caixa Rápido: projeto operacional
+- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]] — LLM Wiki Karpathy Video: Andrej Karpathy on LLM Wiki
+- [[wiki/sources/projetos/Caixa-Rapido]] — Projetos / Caixa Rápido
 
 ---
 
