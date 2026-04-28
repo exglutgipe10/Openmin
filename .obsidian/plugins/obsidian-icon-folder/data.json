@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiPen",
       "LiFlaskConical",
       "LiRocket",
       "LiRecycle",
-      "LiPackage",
-      "LiBookKey"
+      "LiPackage"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -42,5 +42,6 @@
   "raw/Recursos": "LiPackage",
   "raw/2. Áreas": "LiRecycle",
   "raw/1. Projetos": "LiRocket",
-  "raw/Anotações": "LiNotebookTabs"
+  "raw/Anotações": "LiNotebookTabs",
+  "raw/transcricao": "LiPen"
 }
