@@ -560,22 +560,7 @@ source_count: ~400+
 - [[wiki/entities/organizacoes/agencia-spartana]] — Agência Spartana
 - [[wiki/entities/organizacoes/evy]] — Evy (identidade)
 
-### Clientes
 
-
-- [[wiki/entities/clientes/n8n-69b49ae12289]] — Cliente n8n
-- [[wiki/entities/clientes/n8n-6ead39ee887c]] — Cliente n8n
-- [[wiki/entities/clientes/n8n-79169d781768]] — Cliente n8n
-- [[wiki/entities/clientes/n8n-aca38000e5a6]] — Cliente n8n
-
-### Produtos
-
-
-- [[wiki/entities/produtos/TPL_produto-armacao]] — Produto armação
-- [[wiki/entities/produtos/TPL_produto-lente-contato]] — Produto lente de contato
-- [[wiki/entities/produtos/TPL_produto-oculos-rayban]] — Produto óculos Rayban
-- [[wiki/entities/produtos/n8n-39d5a213840c]] — Produto n8n
-- [[wiki/entities/produtos/n8n-48cd17a0adce]] — Produto n8n
 
 ---
 

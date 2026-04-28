@@ -219,7 +219,7 @@ William
 
 ## REGRAS DE OURO
 
-1. TODO mensagem para cliente = SEM ACENTOS (EvolutionAPI nao suporta UTF-8)
+1. NOTA: mensagens para cliente = SEM ACENTOS (EvolutionAPI nao suporta UTF-8)
 2. William = pessoa real, nao "agencia"
 3. Objetivo = agendar reuniao, nao vender
 4. follow-up = sempre fazer (3/7/14 dias)
