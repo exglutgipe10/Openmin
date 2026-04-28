@@ -75,4 +75,4 @@ postgresql/ → follow-up tracking
 
 - [[MOC-Vendas-SDR]] — Mapa de vendas
 - [[MOC-Tecnologia-IA]] — Stack de automacao
-- [[Prospeccao-Campanha]] — Campanha B2B ativa
+- [[wiki/sources/projetos/Prospeccao-Campanha]] — Campanha B2B ativa

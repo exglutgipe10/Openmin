@@ -1,9 +1,11 @@
 ---
-
-tipo: project
-criado: 2026-04-14
+type: source
+title: "Prospeccao-Campanha"
+date_created: 2026-04-14
+date_updated: 2026-04-28
 source_count: 4
-tags: [prospeccao, b2b]
+tags: [prospeccao, b2b, campanha]
+status: stable
 ---
 
 # Prospecção — Campanha Ativa

@@ -302,6 +302,10 @@ source_count: ~400+
 - `seja-foda` — Caio Carneiro
 - `superacao-pessoal` — Steve Allen
 
+- [[wiki/sources/livros/esteja-viva-permaneça-presente-moraes]] — 30 highlights, Joel Moraes, presenca/foco/disciplina
+- [[wiki/sources/livros/tecnicas-proibidas-allen]] — 11 highlights, Steve Allen, persuasao/PNL/linguagem
+- [[wiki/sources/livros/como-sair-da-zona-de-conforto-anderson]] — 2 highlights, Susan Anderson, superacao
+- [[wiki/sources/livros/aprendendo-inteligencia-piazzi]] — 1 highlight, Pierluigi Piazzi, aprendizado
 ### Livros Técnicos (LIVROS/)
 
 - `Influence-Cialdini` — Influência e Persuasão
