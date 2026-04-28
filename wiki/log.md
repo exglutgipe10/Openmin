@@ -157,3 +157,19 @@
 - **Arquivos ignorados (vazios):** Nota Diária2.md, Prompt.md, Transcrição.md
 - **Diretórios criados:** wiki/sources/highlights-kindle/, livros/, modelos/, youtube/, audiobook/
 - **Index atualizado:** nova seção "Sources — Recursos" com 6 subcategorias
+
+---
+
+## 2026-04-28 — ingest | BootCamp BC files (4 new + index update)
+
+- **Contexto:** 4 arquivos BC lidos e criados + index.md atualizado com ~45 entradas bootcamp
+- **Ações:** 4 wiki/sources/bootcamp/ criados
+- **Pages criadas:**
+  1. bc-notas-de-estudo.md — Notas de estudo sobre conhecimento prático de negócios
+  2. bc-perguntas-e-respostas.md — Quiz Ciclo 1 + glossário 30 termos
+  3. bc-guia-pratico-ciclo-2-introducao-parte-1.md — Intro Ciclo 2, 6 módulos, filosofia de estudo
+  4. bc-guia-pratico-ciclo-2-introducao-parte-2.md — Guia dia-a-dia 14 dias Ciclo 2, exercícios, livros
+- **Arquivos expandidos/atualizados:** bc-live-28.md (conteúdo completo), bc-ciclo-1.md, bc-ciclo-2.md (stubs já existiam)
+- **Arquivos resumos criados:** bc-resumo-bc-live-28.md, bc-resumo-bc-live-35.md, bc-resumo-bc-live-36.md
+- **Index atualizado:** Nova seção "BootCamp — Fontes" com 45 entries em wiki/index.md
+- **Pendências:** ~100+ arquivos BC restantes (Checkpoints 003-034, Aulas 01-29, Áudios)
