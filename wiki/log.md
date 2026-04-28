@@ -745,3 +745,16 @@ _(append-only — novas entradas acima)_
 - Influence-Cialdini e The-Ultimate-Sales-Letter-Dan-Lok ja existiam como notes geradas pelo agente (tipo: nota), convertidas para source pages padrao
 - Aprendendo-inteligencia-Piazzi tem apenas 1 highlight — livro requer releitura para extrair mais valor
 - Como-Sair-Da-Zona-De-Conforto-Anderson tem apenas 2 highlights — mesmo caso
+
+## 2026-04-28 — ingest | 4 agents/skills wiki-izados
+
+### Fontes Criadas
+
+- [[wiki/sources/agents/sdr-clone]] — SDR LinkedIn outbound, Kelvin Cleto + Ayush Singh, squad VENDAS
+- [[wiki/sources/agents/success-clone]] — Customer Success/Retention, squad VENDAS, @victor lider
+- [[wiki/sources/skills/digital-products-pipeline]] — Iman Gadzhi pipeline, Gumroad monetization
+- [[wiki/sources/skills/ui-ux-pro-max]] — Design intelligence skill, 50+ estilos, 10 stacks
+
+### Pages Tocadas
+
+- [[wiki/index]] — adicionadas entradas em agents/ e skills/

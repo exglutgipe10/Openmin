@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Diário/2026-04-28.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-04-27"
+              "title": "2026-04-28"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Diário/2026-04-27.md",
+                "file": "raw/Diário/2026-04-28.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de 2026-04-27"
+              "title": "Gráfico de 2026-04-28"
             }
           },
           {
@@ -236,6 +236,7 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Diário/2026-04-27.md",
     "wiki/sources/skills/ui-ux-pro-max.md",
     "wiki/sources/skills/digital-products-pipeline.md",
     "wiki/sources/skills",
@@ -263,7 +264,6 @@
     "raw/Recursos/Modelos/Planejamento - Hierarquia de Metas.md",
     "raw/Recursos/Modelos/📋 Planner Semanal.md",
     "raw/Recursos/Modelos/Planner Semanal.md",
-    "raw/Diário/2026-04-27.md",
     "raw/Diário/2026-04-26.md",
     "raw/Diário/2026-04-23.md",
     "raw/Diário/2026-04-22.md",

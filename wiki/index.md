@@ -163,6 +163,8 @@ source_count: ~400+
   - Táticas: check-in dia 7, review dia 30, surpresa dia 60, upsell dia 90
 
 ### Skills Spartano (SKILLS/)
+- [[wiki/sources/skills/digital-products-pipeline]] — Iman Gadzhi pipeline, Gumroad
+- [[wiki/sources/skills/ui-ux-pro-max]] — Design intelligence, 50+ estilos
 
 - [[raw/1. Projetos/SKILLS/digital-products-pipeline/SKILL]] — **Digital Products Pipeline** — Criar e monetizar digital products com AI (Iman Gadzhi method)
   - Pipeline: Identificar oportunidade → Criar com AI → Distribution via Gumroad/Udemy
