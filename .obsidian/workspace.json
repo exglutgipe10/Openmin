@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/MANIFEST.md",
+                "file": "wiki/sources/anotacoes/abordagem-consultiva-em-vendas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MANIFEST"
+              "title": "abordagem-consultiva-em-vendas"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/MANIFEST.md",
+                "file": "wiki/sources/anotacoes/abordagem-consultiva-em-vendas.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de MANIFEST"
+              "title": "Gráfico de abordagem-consultiva-em-vendas"
             }
           },
           {
@@ -236,6 +236,9 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "wiki/sources/anotacoes/a-nova-comunicacao-ia.md",
+    "wiki/sources/anotacoes/6-sistemas-mentais-transformar-caos-em-clareza.md",
+    "raw/MANIFEST.md",
     "raw/Youtube/Vou gerar R$33 milhões pelo Instagram seguindo esses 6 passos.md",
     "raw/Youtube/How to make MONEY with AI.md",
     "raw/Youtube/Easiest Way to Make Money with AI Now (Zero Code).md",
@@ -261,9 +264,6 @@
     "wiki/sources/anotacoes/obsidian-ferramenta-ideal-segundo-cerebro.md",
     "wiki/sources/anotacoes/o-profissional-acima-da-media.md",
     "wiki/sources/daily/2026-04-28.md",
-    "wiki/sources/anotacoes/roteiro-argumentar-preco-valor-percebido.md",
-    "wiki/sources/anotacoes/retencao-clientes.md",
-    "wiki/sources/anotacoes/relevancia-estatistica.md",
     "wiki/sources/bootcamp",
     "wiki/questions",
     "wiki/entities",
