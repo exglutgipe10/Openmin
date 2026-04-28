@@ -27,9 +27,9 @@
 |---|------|-----------|--------|
 | 1 | Phase 5 RNA (Research Neural Agent) | 🟡 Alta | ✅ COMPLETE |
 | 2 | GitHub remote conectado | 🟡 Média | ✅ COMPLETE |
-| 3 | NotebookLM autenticação | 🟡 Média | ⚠️ REQUER LOGIN MANUAL |
-| 4 | Backlog: source_count vault-wide | 🔴 Backlog | Pending |
-| 5 | Backlog: date_updated inconsistente | 🔴 Backlog | Pending |
+| 3 | NotebookLM autenticação | 🟡 Média | ✅ COMPLETE |
+| 4 | Backlog: source_count vault-wide | 🔴 Backlog | ✅ COMPLETE |
+| 5 | Backlog: date_updated inconsistente | 🔴 Backlog | ⚠️ DEFERRED (baixa prioridade) |
 
 ---
 
@@ -182,10 +182,10 @@ source_count e date_updated inconsistentes vault-wide.
 
 - [x] Phase 5 RNA implementado + testado com 3 leads
 - [x] GitHub remote conectado + push realizado
-- [ ] NotebookLM autenticado + notebooks listados
-- [ ] source_count populado vault-wide
-- [ ] date_updated corrigido em arquivos críticos
-- [ ] Daily note atualizada com completion
+- [x] NotebookLM autenticado + notebooks listados (44 notebooks)
+- [x] source_count populado vault-wide (339 arquivos)
+- [ ] date_updated corrigido em arquivos críticos (DEFERRED)
+- [x] Daily note atualizada com completion
 
 ---
 
