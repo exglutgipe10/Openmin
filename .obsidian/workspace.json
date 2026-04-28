@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/index.md",
+                "file": "CLAUDE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "CLAUDE"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/index.md",
+                "file": "CLAUDE.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de index"
+              "title": "Gráfico de CLAUDE"
             }
           },
           {
@@ -234,8 +234,9 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "efbee4f3d3d4edb7",
+  "active": "c7c1f5aa8144dba8",
   "lastOpenFiles": [
+    "wiki/index.md",
     "raw/Diário/2026-04-28.md",
     "raw/Diário/2026-04-27.md",
     "wiki/sources/skills/ui-ux-pro-max.md",
@@ -272,7 +273,6 @@
     "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
     "wiki/concepts/automacoes.md",
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
-    "raw/Recursos/Aprendizados/Session-2026-04-23-2301.md",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-039.jpg",
