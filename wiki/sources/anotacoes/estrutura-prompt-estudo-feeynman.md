@@ -43,7 +43,6 @@ Guia para conduzir estudos usando o método Feynman integrado ao Obsidian/Zettel
 ## Entities
 
 - [[wiki/concepts/segundo-cerebro]] — Segundo cérebro como sistema de notas
-- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]] — LLM Wiki Karpathy (padrão de estudo similar)
 - [[wiki/concepts/gestao-de-resultados]] — Gestão de resultados aplicada
 
 ## Open Questions

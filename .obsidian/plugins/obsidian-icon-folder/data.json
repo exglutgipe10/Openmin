@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiCpu",
       "LiMemoryStick",
       "LiPen",
       "LiFlaskConical",
-      "LiRocket",
-      "LiRecycle"
+      "LiRocket"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -44,5 +44,6 @@
   "raw/1. Projetos": "LiRocket",
   "raw/Anotações": "LiNotebookTabs",
   "raw/transcricao": "LiPen",
-  "wiki/Aprendizados": "LiMemoryStick"
+  "wiki/Aprendizados": "LiMemoryStick",
+  "wiki/concepts": "LiCpu"
 }

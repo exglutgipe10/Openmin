@@ -414,7 +414,6 @@
 
 ### Misc
 - [[wiki/sources/Caixa-Rapido]] — Caixa Rápido: projeto operacional
-- [[wiki/sources/LLM-Wiki-Karpathy-Video-Oqt8mvLa5Jg]] — LLM Wiki Karpathy Video: Andrej Karpathy on LLM Wiki
 - [[wiki/sources/projetos/Caixa-Rapido]] — Projetos / Caixa Rápido
 
 ---
