@@ -758,3 +758,21 @@ _(append-only — novas entradas acima)_
 ### Pages Tocadas
 
 - [[wiki/index]] — adicionadas entradas em agents/ e skills/
+
+## 2026-04-28 — vault cleanup | Question stubs resolved
+
+### Ações
+
+- **Deleted (5 duplicates):** caixa-rapido, cerebro-spartano-status, dores-nicho-oticas, prospeccao-campanha, prospeccao-fanatica
+  - Todos tinham source pages completas em wiki/sources/ ou root
+
+### Preenchidos (3 genuínos questions):
+
+- [[wiki/questions/spartano-auto-evolution]] — status: open | Vault Keeper nao existe, auto-evolution nao implementado
+- [[wiki/questions/spartano-telegram]] — status: open | Setup Telegram nao documentado, comunicação com William via Telegram
+- [[wiki/questions/spartano-vault]] — status: redirect | Hub com links para spartano-intelligence, Ingest-System, ARCHITECTURE
+
+### Observação
+
+- source_count elevado nos stubs deleted reflete backlinks de projects, nao conteúdo real
+- spartano-auto-evolution e spartano-telegram são questoes reais que precisam de implementation/setup
