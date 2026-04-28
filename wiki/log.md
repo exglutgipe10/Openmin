@@ -114,3 +114,46 @@
 - **Arquivos não encontrados:** "Os 5 A's do Marketing.md", "Philip Kotler, Hermawan Kartajaya, Iwan Setiawan.md" (o segundo tinha erro no frontmatter raw)
 - **Entities criados:** lucas-felix, gary-bencivenga, marcus-natsuke, willian, philip-kotler
 - **Nota:** index.md atualizado com entrada para batch 7
+
+---
+
+## 2026-04-28 — ingest | Projetos batch (Agents/Agência/SKILLS/SQUADS/EVD/BootCamp/IA/SeuCostela)
+
+- **Contexto:** 29 arquivos raw/1. Projetos processados
+- **Ações:** 27 wiki/sources/ criados (2 skipados: sdr-clone e karpathy-guidelines já existiam)
+- **Pages criadas:**
+
+**Agents (2):** sdr-outreach-templates, success-churn-signals
+
+**Agência Spartana (3):** offer-oticas, portfolio-servicos-oticas-v2, portfolio-servicos-oticas
+
+**IA (4):** citizenbot, sinerg-ia, comfyui-pro, comfyui
+
+**BootCamp (1):** guia-pratico-do-zero-aos-15k
+
+**EVD (6):** a-ferramenta-mais-importante-do-jogo, nivel-1-a-venda, nivel-2-cenarios-de-compras, nivel-3-facebook-ads-setup-escala-contingencia, venda-raiz, persona-com-chatgpt
+
+**Seu Costela (1):** lista-de-conferencia-seu-costela
+
+**SKILLS (5):** index, instagram-intelligence-suite, instagram-followers-scraper, instagram-comments-scraper, instagram-hashtag-scraper
+
+**SQUADS (5):** registry, squad-conteudo, squad-inteligencia, squad-midia-paga, squad-vendas
+
+- **Diretórios criados:** agents/, agencia-spartana/, ia/, bootcamp/, evd/, seu-costela/, skills/, squads/
+- **Skipped:** sdr-clone/AGENT.md (já existia), karpathy-guidelines/SKILL.md (já existia)
+- **Index atualizado:** 27 entries adicionadas ao wiki/index.md
+
+---
+
+## 2026-04-28 — ingest | Recursos (Highlights Kindle, Livros, Modelos, Youtube, Audiobook)
+
+- **Contexto:** 37 arquivos raw/Recursos processados — Highlights Kindle (8 feitos), Livros (5), Modelos (16, 3 vazios ignorados), Youtube (6), Audiobook (1)
+- **Ações:** 34 wiki/sources/ criados
+- **Highlights Kindle (8):** como-viver-com-24-horas-bennett, me-poupe-arcuri, o-poder-do-foco-sallow, penso-e-acontece-proctor-reid, procrastinacao-soares, roube-como-artista-kleon, seja-foda-carneiro, superacao-pessoal-allen-ribeiro
+- **Livros (5):** biblia-de-vendas, magica-pensar-grande, mais-esperto-que-o-diabo, marketing-4-0, ultra-aprendizado
+- **Modelos (14):** nota-diaria, nota-diaria-funcionando, missao-4k-mensais, checkpoint, autor, livro, blackcamp-dia, estudo-richard-feynman, planejamento-hierarquia-metas, planner-semanal, planner-semanal-dataview, prompt, transcricao, pessoa
+- **Audiobook (1):** mais-esperto-que-o-diabo-audiobook
+- **Youtube (6):** 6-sistemas-mentais-transformar-caos-clareza, how-to-make-money-with-ai-ayush-singh, como-eu-fiz-100k-com-cold-email-joao-alves, criar-sites-animados-gustavo-campelo, easiest-way-make-money-ai-iman-gadzhi, vou-gerar-33-milhoes-instagram
+- **Arquivos ignorados (vazios):** Nota Diária2.md, Prompt.md, Transcrição.md
+- **Diretórios criados:** wiki/sources/highlights-kindle/, livros/, modelos/, youtube/, audiobook/
+- **Index atualizado:** nova seção "Sources — Recursos" com 6 subcategorias

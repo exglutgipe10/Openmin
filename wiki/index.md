@@ -84,6 +84,55 @@
 - [[wiki/sources/bootcamp/modulo-geracao-de-resultados|Módulo - Geração de Resultados]]
 - [[wiki/sources/bootcamp/modulo-lives-semanais|Módulo - Lives Semanais]]
 
+### BootCamp — Fontes
+- [[wiki/sources/bootcamp/bc-acao-01]] — Ação 01: 5 estágio da jornada do consumidor para cada negócio
+- [[wiki/sources/bootcamp/bc-acao-02]] — Ação 02: Proposta de valor com 4 critérios
+- [[wiki/sources/bootcamp/bc-acao-03]] — Ação 03: Escolha do cliente ideal
+- [[wiki/sources/bootcamp/bc-acao-04]] — Ação 04: Criar perfil de cliente ideal
+- [[wiki/sources/bootcamp/bc-acao-05]] — Ação 05: 5 perguntas para qualificar cliente
+- [[wiki/sources/bootcamp/bc-acao-06]] — Ação 06: Estrutura de reunião de qualificação
+- [[wiki/sources/bootcamp/bc-acao-07]] — Ação 07: Posicionamento e diferenciação
+- [[wiki/sources/bootcamp/bc-acao-08]] — Ação 08: Script de pré-venda com método BANT
+- [[wiki/sources/bootcamp/bc-acao-09]] — Ação 09: Calcular CAC e ticket médio
+- [[wiki/sources/bootcamp/bc-acao-10]] — Ação 10: Definir metricas e KPIs principais
+- [[wiki/sources/bootcamp/bc-acao-11]] — Ação 11: Criar primeiro calendário editorial
+- [[wiki/sources/bootcamp/bc-acao-12]] — Ação 12: Configurar conta de anúncios
+- [[wiki/sources/bootcamp/bc-acao-13]] — Ação 13: Criar primeiro anuncio
+- [[wiki/sources/bootcamp/bc-acao-14]] — Ação 14: Planejar reuniao semanal com cliente
+- [[wiki/sources/bootcamp/bc-audio-1]] — Áudio 1: Ordem de aprendizado para resultado rápido
+- [[wiki/sources/bootcamp/bc-audio-2]] — Áudio 2: 4 variáveis que fazem perder clientes
+- [[wiki/sources/bootcamp/bc-audio-17]] — Áudio 17: Repertório que separa bom do excepcional
+- [[wiki/sources/bootcamp/bc-ciclo-1]] — Ciclo 1: Construindo o Alicerce (7 dias)
+- [[wiki/sources/bootcamp/bc-ciclo-2]] — Ciclo 2: Excelência em Gestão e Geração de Resultados
+- [[wiki/sources/bootcamp/bc-exercicio-a8]] — Exercício A8: 8 critérios aplicados à Barbearia Winchester
+- [[wiki/sources/bootcamp/bc-exploracao-na-pratica-criativos]] — Exploração na prática: processo criativo
+- [[wiki/sources/bootcamp/bc-framework-ciclo-1]] — Framework Ciclo 1: 5 As, funil, método 4 etapas
+- [[wiki/sources/bootcamp/bc-guia-pratico-ciclo-2-introducao-parte-1]] — Guia Ciclo 2 Parte 1: intro e 6 módulos
+- [[wiki/sources/bootcamp/bc-guia-pratico-ciclo-2-introducao-parte-2]] — Guia Ciclo 2 Parte 2: dia-a-dia dos 14 dias
+- [[wiki/sources/bootcamp/bc-live-28]] — Live 28: Repertório que separa bom do excepcional
+- [[wiki/sources/bootcamp/bc-live-35]] — Live 35: Atendimento de cliente de R$3k mensais
+- [[wiki/sources/bootcamp/bc-live-36]] — Live 36: Como treinar um time comercial
+- [[wiki/sources/bootcamp/bc-live-4]] — Live 4: Jornada do Consumidor
+- [[wiki/sources/bootcamp/bc-live-5]] — Live 5: Como entregar resultados para qualquer cliente
+- [[wiki/sources/bootcamp/bc-live-55]] — Live 55: Etapas de um contrato R$3k da prospecção a gestão
+- [[wiki/sources/bootcamp/bc-live-56]] — Live 56: Reuniões semanais para reter clientes
+- [[wiki/sources/bootcamp/bc-live-79]] — Live 79: 2 serviços simples para fazer R$1k em 15 dias
+- [[wiki/sources/bootcamp/bc-live-98]] — Live 98: Gestão do tempo, rotina e produtividade
+- [[wiki/sources/bootcamp/bc-missao-1-construindo-o-alicerce]] — Missão 1: Fluxos de 5 etapas para 5 empresas
+- [[wiki/sources/bootcamp/bc-notas-de-estudo]] — Notas de estudo: importância do conhecimento prático
+- [[wiki/sources/bootcamp/bc-perguntas-e-respostas]] — Quiz Ciclo 1 + glossário de 30 termos
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-001]] — Checkpoint 001: Fundamentos do Growth Advisor
+- [[wiki/sources/bootcamp/bc-checkpoint-do-conhecimento-002]] — Checkpoint 002: Os 5 A's do Marketing
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-28]] — Resumo Live 28: Repertório como diferencial
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-35]] — Resumo Live 35: Atendimento e evidência de progresso
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-36]] — Resumo Live 36: Treinar time comercial do cliente
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-4]] — Resumo Live 4: Jornada do Consumidor
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-5]] — Resumo Live 5: Entregar resultados para qualquer cliente
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-55]] — Resumo Live 55: Etapas contrato R$3k
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-56]] — Resumo Live 56: Reuniões semanais
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-79]] — Resumo Live 79: 2 serviços para R$1k em 15 dias
+- [[wiki/sources/bootcamp/bc-resumo-bc-live-98]] — Resumo Live 98: Gestão do tempo e produtividade
+
 ### Ferramentas & Tecnologia
 - [[wiki/sources/anotacoes/n8n|N8N]] — Automação visual via workflows de nós
 - [[wiki/sources/anotacoes/no-code|No-Code]] — Criação de tecnologia sem programar
@@ -112,6 +161,51 @@
 
 ---
 
+### Agents — SDR & Success Clones
+- [[wiki/sources/agents/sdr-outreach-templates]] — LinkedIn templates, ICP checklist, follow-up sequences, métricas SDR
+- [[wiki/sources/agents/success-churn-signals]] — Churn signals, check-in scripts, NPS/CSAT, retention playbook
+
+### Agência Spartana — Óticas
+- [[wiki/sources/agencia-spartana/offer-oticas]] — Clube do Ótico Digital: oferta completa, módulos, pricing R$497-897/mês, garantia 90d
+- [[wiki/sources/agencia-spartana/portfolio-servicos-oticas-v2]] — Portfolio v2.0: 8 projetos fechados com marcos, fórmula de preço
+- [[wiki/sources/agencia-spartana/portfolio-servicos-oticas]] — Catálogo 17 serviços: gaps × serviços × preços, packages, matriz
+
+### BootCamp — Agência Domínio Espartano
+- [[wiki/sources/bootcamp/guia-pratico-do-zero-aos-15k]] — Rota R$15k/mês, 4 ciclos (28 dias), missões ClickUp
+
+### EVD — Aqui Primeiro / Marcio Marçal
+- [[wiki/sources/evd/a-ferramenta-mais-importante-do-jogo]] — Hierarquia Meta Ads: perfil→BM→FP/INSTA→conta→campanha→conjunto→anúncio
+- [[wiki/sources/evd/nivel-1-a-venda]] — Nível 1: persona, mapa da empatia, 5 medos, BIG 3, atalhos cognitivos, dor X transformação
+- [[wiki/sources/evd/nivel-2-cenarios-de-compras]] — Nível 2: domínio/hospedagem, WordPress/Elementor, Pixel, SSL, aquecimento
+- [[wiki/sources/evd/nivel-3-facebook-ads-setup-escala-contingencia]] — Nível 3: setup técnico, BM, meios de pagamento, crescimento perfil
+- [[wiki/sources/evd/venda-raiz]] — MasterClass: vida é venda, dores frias/mornas/latentes, aceitação social
+- [[wiki/sources/evd/persona-com-chatgpt]] — Método construção persona: 30 dores, 5 medos, 20 transformações, frustrações, 50 conteúdos
+
+### IA — Automações & ComfyUI
+- [[wiki/sources/ia/citizenbot]] — Automação atendimento: chatbot N8N + EvolutionAPI + OpenAI
+- [[wiki/sources/ia/sinerg-ia]] — Sinerg.IA: princípios IA negócio + prospecção leads com IA
+- [[wiki/sources/ia/comfyui-pro]] — Curso ComfyUI PRO: 5 módulos (Inputs/Samplers/Outputs/Workflows/Extras), RunPod/Nordy
+- [[wiki/sources/ia/comfyui]] — Interface node-based Stable Diffusion, lógica base: Modelo→Codificação→Decodificação→Output
+
+### Seu Costela
+- [[wiki/sources/seu-costela/lista-de-conferencia-seu-costela]] — Checklist conferência semanal: temperos/embalagens/carnes/adicionais
+
+### SKILLS — Instagram Intelligence Suite
+- [[wiki/sources/skills/index]] — Catálogo: Suite Instagram, Spartano legacy, AIOX God Mode, Coding Guidelines, integrações
+- [[wiki/sources/skills/instagram-intelligence-suite]] — Suite completa: followers ($0.00085/sc) + comments ($0.0026/c) + hashtags ($0.00085/post)
+- [[wiki/sources/skills/instagram-followers-scraper]] — Actor: scraping_solutions/instagram-scraper-followers-following-no-cookies
+- [[wiki/sources/skills/instagram-comments-scraper]] — Actor: apify/instagram-comment-scraper; classificação QUENTE/MORNO/FRIO
+- [[wiki/sources/skills/instagram-hashtag-scraper]] — Hashtags COM # no input; estratégia long-tail e dor
+
+### SQUADS — Registry & Configs
+- [[wiki/sources/squads/registry]] — Registry completo: 5 squads (COMMAND/INTELIGENCIA/VENDAS/CONTEUDO/MIDIA-PAGA), pipeline EVY→ORION
+- [[wiki/sources/squads/squad-conteudo]] — @uma: copy/blog/social, hashtag discovery + engagement intelligence
+- [[wiki/sources/squads/squad-inteligencia]] — @atlas: followers + hashtag intelligence, competitivo
+- [[wiki/sources/squads/squad-midia-paga]] — @morgan: audience building, lookalike discovery, ROAS
+- [[wiki/sources/squads/squad-vendas]] — @victor: comments lead generation, classificação QUENTE/MORNO/FRIO
+
+---
+
 ## Daily
 
 - [[wiki/sources/daily/2026-04-22]] — Execução vs pensamento; vídeo El Profesor
@@ -121,3 +215,51 @@
 - [[wiki/sources/daily/2026-04-26]] — Boilerplate (sem eventos registrados)
 - [[wiki/sources/daily/2026-04-27]] — BlackCamp: módulo Segundo Cérebro concluído, Obsidian configurado
 - [[wiki/sources/daily/2026-04-28]] — Batch ingest 4 batches (C-P), 61 wiki pages criadas, index.md corrigido
+
+---
+
+## Sources — Recursos
+
+### Highlights Kindle
+- [[wiki/sources/highlights-kindle/como-viver-com-24-horas-bennett]] — Arnold Bennett: tempo民主, organizar "dia dentro do dia"
+- [[wiki/sources/highlights-kindle/me-poupe-arcuri]] — Nathalia Arcuri: autodisciplina como habilidade central, consumerism traps
+- [[wiki/sources/highlights-kindle/o-poder-do-foco-sallow]] — Louise Sallow: foco como habilidade aprendida, metas claras + priorização
+- [[wiki/sources/highlights-kindle/penso-e-acontece-proctor-reid]] — Proctor & Reid: pensadores se tornam bem-sucedidos habituando-se a pensar como tal
+- [[wiki/sources/highlights-kindle/procrastinacao-soares]] — Lilian Soares: recompensas de longo prazo não motivam o "eu presente"
+- [[wiki/sources/highlights-kindle/roube-como-artista-kleon]] — Austin Kleon: originalidade é plágio não detectado, genealogia de ideias
+- [[wiki/sources/highlights-kindle/seja-foda-carneiro]] — Caio Carneiro: FODA = Feliz/Otimista/Determinado/Abundante, execução > conocimiento
+- [[wiki/sources/highlights-kindle/superacao-pessoal-allen-ribeiro]] — Allen & Ribeiro: dor/prazer como driver, zona de conforto = crescimento
+
+### Livros
+- [[wiki/sources/livros/biblia-de-vendas]] — Jeffrey Gitomer: bíblia de vendas, atitude tudo, prospecção é vida, relationships > transactions
+- [[wiki/sources/livros/magica-pensar-grande]] — David Schwartz: pensar grande = resultados grandes, autoconfiança + ação
+- [[wiki/sources/livros/mais-esperto-que-o-diabo]] — Napoleon Hill: o Diabo controla via 6 medos, "deriva" como estado de prisão mental
+- [[wiki/sources/livros/marketing-4-0]] — Kotler: transição para marketing digital, framework 5As, convergência online/offline
+- [[wiki/sources/livros/ultra-aprendizado]] — Scott Young: 9 princípios ultralearning, metalearning → drill → retrieval → experimentação
+
+### Modelos (Obsidian Templates)
+- [[wiki/sources/modelos/nota-diaria]] — Template Obsidian Nota Diária com quotes, Tasks plugin, Templater dates
+- [[wiki/sources/modelos/nota-diaria-funcionando]] — Versão mission-focused: Missão 4K/mês, streak, gamificação
+- [[wiki/sources/modelos/missao-4k-mensais]] — Missão +R$4K/mês além delivery, tracking projetos, conquistas
+- [[wiki/sources/modelos/checkpoint]] — Checkpoint de conhecimento: perguntas + avaliação focada
+- [[wiki/sources/modelos/autor]] — Perfil de autor/escritor com Dataview query
+- [[wiki/sources/modelos/livro]] — Template completo para notas de livro com cover, sumário, citações
+- [[wiki/sources/modelos/blackcamp-dia]] — BlackCamp: log diário execução (feito/falhou/melhorar)
+- [[wiki/sources/modelos/estudo-richard-feynman]] — Método Feynman aplicado: mapa da aula, conceitos, checkpoint
+- [[wiki/sources/modelos/planejamento-hierarquia-metas]] — Hierarquia: Ano → Semestre → Mês → Semana → Hoje
+- [[wiki/sources/modelos/planner-semanal]] — Planner semanal com seções para cada dia + metas
+- [[wiki/sources/modelos/planner-semanal-dataview]] — Planner via Dataview queries (tarefas dinâmicas por status)
+- [[wiki/sources/modelos/prompt]] — Template minimalista para captura de prompts
+- [[wiki/sources/modelos/transcricao]] — Template para transcrições de aula (links BC, checkpoint, ciclo)
+- [[wiki/sources/modelos/pessoa]] — Perfil de pessoa/contato com auto-move para Recursos/Pessoas
+
+### Audiobook
+- [[wiki/sources/audiobook/mais-esperto-que-o-diabo-audiobook]] — Napoleon Hill audiobook por Thiago Negro (O Primo Rico)
+
+### Youtube
+- [[wiki/sources/youtube/6-sistemas-mentais-transformar-caos-clareza]] — Giovanni Begossi: 6 sistemas mentais философия antiga (Sócrates/Platão/Aristóteles/Marco Aurélio)
+- [[wiki/sources/youtube/how-to-make-money-with-ai-ayush-singh]] — Ayush Singh: AI consulting para "boring businesses", LinkedIn outbound math
+- [[wiki/sources/youtube/como-eu-fiz-100k-com-cold-email-joao-alves]] — João Alves: sistema cold email R$100k, GoHighLevel, copy structure, warm up
+- [[wiki/sources/youtube/criar-sites-animados-gustavo-campelo]] — Gustavo Campelo: video background + lazy load JS, Handbrake compression
+- [[wiki/sources/youtube/easiest-way-make-money-ai-iman-gadzhi]] — Iman Gadzhi: AI + digital products, specialized vs generic AI tools
+- [[wiki/sources/youtube/vou-gerar-33-milhoes-instagram]] — 6 passos para R$33M via Instagram (conteúdo minimal)
