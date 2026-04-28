@@ -1,10 +1,10 @@
 ---
 type: source
-title: "BootCamp - Módulo: Fluxo de Atendimento"
-source_file: "raw/Anotações/Módulo - Fluxo de Atendimento.md"
-date_ingested: 2026-04-28
+title: "Módulo - Fluxo de Atendimento"
+date_created: 2026-04-28
+date_updated: 2026-04-28
 source_count: 0
-tags: [bootcamp, modulo, atendimento, conversão, retenção]
+tags: [bootcamp, bc, modulo]
 status: draft
 ---
 

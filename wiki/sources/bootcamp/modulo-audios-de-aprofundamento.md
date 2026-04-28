@@ -1,10 +1,10 @@
 ---
 type: source
-title: "BootCamp - Módulo: Áudios de Aprofundamento"
-source_file: "raw/Anotações/Módulo - Áudios de Aprofundamento.md"
-date_ingested: 2026-04-28
+title: "Módulo - Áudios de Aprofundamento"
+date_created: 2026-04-28
+date_updated: 2026-04-28
 source_count: 0
-tags: [bootcamp, modulo, audios, aprofundamento]
+tags: [bootcamp, bc, modulo]
 status: draft
 ---
 

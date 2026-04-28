@@ -1,10 +1,10 @@
 ---
 type: source
-title: "BootCamp - Módulo: Construindo o Alicerce"
-source_file: "raw/Anotações/Módulo - Construindo o Alicerce.md"
-date_ingested: 2026-04-28
+title: "Módulo - Construindo o Alicerce"
+date_created: 2026-04-28
+date_updated: 2026-04-28
 source_count: 0
-tags: [bootcamp, modulo, fundamentos, posicionamento, proposta-de-valor]
+tags: [bootcamp, bc, modulo]
 status: draft
 ---
 

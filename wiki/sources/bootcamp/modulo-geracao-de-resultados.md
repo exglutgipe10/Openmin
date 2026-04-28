@@ -1,10 +1,10 @@
 ---
 type: source
-title: "BootCamp - Módulo: Geração de Resultados"
-source_file: "raw/Anotações/Módulo - Geração de Resultados.md"
-date_ingested: 2026-04-28
+title: "Módulo - Geração de Resultados"
+date_created: 2026-04-28
+date_updated: 2026-04-28
 source_count: 0
-tags: [bootcamp, modulo, resultados, métricas, reporting]
+tags: [bootcamp, bc, modulo]
 status: draft
 ---
 

@@ -1,10 +1,10 @@
 ---
 type: source
-title: "BootCamp - Módulo: Lives Semanais"
-source_file: "raw/Anotações/Módulo - Lives Semanais.md"
-date_ingested: 2026-04-28
+title: "Módulo - Lives Semanais"
+date_created: 2026-04-28
+date_updated: 2026-04-28
 source_count: 0
-tags: [bootcamp, modulo, lives, engajamento, conversão]
+tags: [bootcamp, bc, modulo]
 status: draft
 ---
 
