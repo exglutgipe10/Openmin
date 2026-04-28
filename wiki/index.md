@@ -93,3 +93,19 @@
 ### Pensadores & Metodologia
 - [[wiki/sources/anotacoes/napoleon-hill|Napoleon Hill]] — Desenvolvimento pessoal, Think and Grow Rich
 - [[wiki/sources/anotacoes/nimotto-reuniao-perfeita|Nimotto - Reunião Perfeita]] — Metodologia 40-50min para Growth Advisors
+
+### Batch 7 (O–P) — 2025-04-28
+- [[wiki/sources/anotacoes/o-profissional-acima-da-media]] — Growth Advisor: arquiteto vs pedreiro, posicionamento
+- [[wiki/sources/anotacoes/obsidian-ferramenta-ideal-segundo-cerebro]] — Comparação vs Notion/Evernote/Roam
+- [[wiki/sources/anotacoes/obsidian-bootcamp-growth-advisor]] — Stub, módulos do Bootcamp
+- [[wiki/sources/anotacoes/os-8-pilares-produto-perfeito]] — Gary Bencivenga: 8 critérios de validação
+- [[wiki/sources/anotacoes/osint-inteligencia-fontes-abertas]] — OSINT: Maltego, SpiderFoot, Python, ética
+- [[wiki/sources/anotacoes/perfil-persona-marcus-natsuke]] — Persona R$2.500/mês, Método Feynman adaptado
+- [[wiki/sources/anotacoes/persona-com-gemini-1206]] — Stub, referências Obsidian
+- [[wiki/sources/anotacoes/persona-willian-jornada-vitalicia]] — Willian 35a, jornada 6→35a, EJACA
+- [[wiki/sources/anotacoes/planejamento-mensal]] — Funil agência: ligações → reuniões → vendas
+- [[wiki/sources/anotacoes/planejamento-semanal]] — Template tarefas Obsidian
+- [[wiki/sources/anotacoes/geralistas-vencem-mundo-especialistas]] — Precificação como cirurgião vs balconista
+- [[wiki/sources/anotacoes/philip-kotler-marketing-4-0]] — Stub, Marketing 4.0
+- [[wiki/sources/anotacoes/precificacao-estrategica-servicos]] — Abordagens: valor, custo-plus, dinâmica, freemium
+- [[wiki/sources/anotacoes/precificacao-estrategica]] — Precificação por complexidade e valor entregue

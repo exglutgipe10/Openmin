@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/Anotações/Links-Referencia.md",
+                "file": "raw/MANIFEST.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Links-Referencia"
+              "title": "MANIFEST"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/Anotações/Links-Referencia.md",
+                "file": "raw/MANIFEST.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Links-Referencia"
+              "title": "Gráfico de MANIFEST"
             }
           },
           {
@@ -234,8 +234,15 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "c7c1f5aa8144dba8",
+  "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/Youtube/Vou gerar R$33 milhões pelo Instagram seguindo esses 6 passos.md",
+    "raw/Youtube/How to make MONEY with AI.md",
+    "raw/Youtube/Easiest Way to Make Money with AI Now (Zero Code).md",
+    "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
+    "raw/Youtube/Como eu fiz R$100k com Cold Email (curso grátis).md",
+    "raw/Youtube/6 SISTEMAS MENTAIS Para TRANSFORMAR Caos em CLAREZA (filosofia aplicada).md",
+    "raw/Anotações/Links-Referencia.md",
     "raw/Anotações/BC - Ação 02.md",
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
     "wiki/Aprendizados",
@@ -257,12 +264,6 @@
     "wiki/sources/anotacoes/roteiro-argumentar-preco-valor-percebido.md",
     "wiki/sources/anotacoes/retencao-clientes.md",
     "wiki/sources/anotacoes/relevancia-estatistica.md",
-    "wiki/sources/anotacoes/redes-neurais.md",
-    "wiki/sources/anotacoes/crm-customer-relationship-management.md",
-    "wiki/sources/anotacoes/recursos-avancados-markdown-obsidian.md",
-    "wiki/sources/anotacoes/criando-seu-primeiro-projeto-vibe-coding-stack.md",
-    "wiki/sources/anotacoes/qualificacao-leads.md",
-    "wiki/sources/anotacoes/comunicacao-magnetica.md",
     "wiki/sources/bootcamp",
     "wiki/questions",
     "wiki/entities",
