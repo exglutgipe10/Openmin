@@ -45,7 +45,7 @@ Após resposta → follow-up estruturado (BlackBook Actions 17-18).
 ## Framework Usado
 
 - [[BlackBook-Vendas-e-Prospeccao]] — Ações 8-15 (preparação) + 16-24 (volume).
-- [[wiki/PROJECTS/Caixa-Rapido/PROSPECCAO-FANATICA]] — Resumo Jeb Blount.
+- [[wiki/sources/projetos/Caixa-Rapido/PROSPECCAO-FANATICA]] — Resumo Jeb Blount.
 
 ## Referências
 

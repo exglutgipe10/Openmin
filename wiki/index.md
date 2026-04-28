@@ -582,5 +582,5 @@ source_count: ~400+
 - [[wiki/questions/spartano-vault]] — Stub — arquitetura do vault
 - [[wiki/questions/spartano-auto-evolution]] — Stub — workflow auto-evolução
 - [[wiki/questions/spartano-telegram]] — Stub — setup Telegram
-- [[wiki/questions/prospeccao-fanatica]] — Stub — prospecção Jeb Blount
+- [[PROSPECCAO-FANATICA]] — Stub — prospecção Jeb Blount
 - [[wiki/questions/dores-nicho-oticas]] — Stub — dores nicho ópticas

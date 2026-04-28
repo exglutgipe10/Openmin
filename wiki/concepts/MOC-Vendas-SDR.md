@@ -28,7 +28,7 @@ O funil de vendas da [[wiki/entities/organizacoes/agencia-spartana]] é alimenta
 
 ## Fontes de Conhecimento
 
-- [[wiki/questions/prospeccao-fanatica]] — Resumo Jeb Blount sobre prospecção
+- [[PROSPECCAO-FANATICA]] — Resumo Jeb Blount sobre prospecção
 - [[wiki/questions/dores-nicho-oticas]] — Dores específicas do nicho de oticas
 - [[LLM-WIKI]] — �ndice do LLM Wiki
 

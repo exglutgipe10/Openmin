@@ -156,4 +156,4 @@ CREATE TABLE followups (
 ## Links
 [[LLM-WIKI]]
 [[03-Mensagem-Envio]]
-[[wiki/questions/prospeccao-fanatica]]
+[[PROSPECCAO-FANATICA]]

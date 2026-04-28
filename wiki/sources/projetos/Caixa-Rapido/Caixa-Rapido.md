@@ -45,8 +45,8 @@ postgresql/ → follow-up tracking
 || Fonte | Tipo | Status |
 ||-------|------|--------|
 || [[LLM-Wiki-Pattern]] | PERMANENT | Pronto — índice do padrão |
-|| [[wiki/PROJECTS/Caixa-Rapido/PROSPECCAO-FANATICA]] | LEARNING | Pronto — resumo Jeb Blount |
-|| [[wiki/PROJECTS/Caixa-Rapido/DORES-Nicho-Oticas]] | LEARNING | Pronto — dores nicho oticas |
+|| [[PROSPECCAO-FANATICA]] | LEARNING | Pronto — resumo Jeb Blount |
+|| [[DORES-Nicho-Oticas]] | LEARNING | Pronto — dores nicho oticas |
 
 ## Workflows N8N
 
@@ -75,4 +75,4 @@ postgresql/ → follow-up tracking
 
 - [[MOC-Vendas-SDR]] — Mapa de vendas
 - [[MOC-Tecnologia-IA]] — Stack de automacao
-- [[wiki/Prospeccao-Campanha]] — Campanha B2B ativa
+- [[Prospeccao-Campanha]] — Campanha B2B ativa
