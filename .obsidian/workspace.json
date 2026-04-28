@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CLAUDE"
+              "title": "Criar Sites Animados Nunca Foi Tão Rápido"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "CLAUDE.md",
+                "file": "raw/Youtube/Criar Sites Animados Nunca Foi Tão Rápido.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de CLAUDE"
+              "title": "Gráfico de Criar Sites Animados Nunca Foi Tão Rápido"
             }
           },
           {
@@ -236,6 +236,9 @@
   },
   "active": "c7c1f5aa8144dba8",
   "lastOpenFiles": [
+    "wiki/concepts/colorimetria.md",
+    "wiki/concepts/Colorimetria.md",
+    "CLAUDE.md",
     "wiki/index.md",
     "raw/Diário/2026-04-28.md",
     "raw/Diário/2026-04-27.md",
@@ -269,9 +272,6 @@
     "raw/Diário/2026-04-23.md",
     "raw/Diário/2026-04-22.md",
     "raw/1. Projetos/Marketing e Vendas/EVD/Aqui primeiro/Nível 3 - Facebook Ads. Setup, Escala e Contingência.md",
-    "raw/Recursos/Modelos/Nota.md",
-    "raw/1. Projetos/SKILLS/instagram-hashtag-scraper/SKILL.md",
-    "wiki/concepts/automacoes.md",
     "raw/Recursos/Excalidraw/Scripts/Downloaded/Invert colors.svg",
     "raw/Recursos/Sem título.canvas",
     "raw/PROJECTS/iluminart-site/public/ezgif-8b96c9632a264bbe-jpg/ezgif-frame-040.jpg",
