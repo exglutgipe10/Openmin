@@ -35,8 +35,8 @@ Conteúdo de qualificação é estrategicamente plantado — não jogado ao vent
 
 ## Concepts
 
-- [[wiki/concepts/conteúdo-de-qualificação]]
-- [[wiki/concepts/objeções]]
+- [[wiki/concepts/conteudo-de-qualificacao|Conteúdo de Qualificação]]
+- [[wiki/concepts/objeccoes|Objeções]]
 - [[wiki/concepts/inversao-de-culpa]]
 
 ## Open Questions

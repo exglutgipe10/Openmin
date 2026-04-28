@@ -30,7 +30,7 @@ Imagem de capa do livro Marketing 4.0 de Philip Kotler, Hermawan Kartajaya e Iwa
 
 - [[wiki/entities/philip-kotler]]
 - [[wiki/entities/hermawan-kartajaya]]
-- [[wiki/entities Iwan Setiawan]]
+- [[wiki/entities/Iwan-setiawan|Iwan Setiawan]]
 
 ---
 

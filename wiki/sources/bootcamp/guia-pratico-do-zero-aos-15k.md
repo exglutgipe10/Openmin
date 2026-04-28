@@ -26,7 +26,7 @@ Guia prático do BootCamp da Agência Domínio Espartano (Luciano/BootCamp Growt
 
 - [[wiki/concepts/bootcamp|BootCamp]]
 - [[wiki/concepts/growth-advisor|Growth Advisor]]
-- [[wiki/concepts/lucas-felix|Lucas Felix]] — autor do curso
+- [[wiki/entities/lucas-felix|Lucas Felix]] — autor do curso
 
 ## Links
 

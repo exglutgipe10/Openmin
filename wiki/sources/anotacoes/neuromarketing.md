@@ -29,7 +29,7 @@ Uso da neurociência para entender como o cérebro reage a estímulos de marketi
 
 ## Concepts
 
-- [[wiki/concepts/atenção]]
+- [[wiki/concepts/atencao|Atenção]]
 - [[wiki/concepts/emocao|Emoção]]
 - [[wiki/concepts/memoria|Memória]]
 - [[wiki/concepts/gatilhos-mentais]]

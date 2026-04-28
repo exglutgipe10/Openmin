@@ -32,8 +32,8 @@ Aquisição é a arte de capturar atenção real antes de qualquer lead ou cliqu
 
 ## Concepts
 
-- [[wiki/concepts/atenção]]
-- [[wiki/concepts/tráfego-de-ataque]]
+- [[wiki/concepts/atencao|Atenção]]
+- [[wiki/concepts/trafego-de-ataque|Tráfego de Ataque]]
 - [[wiki/concepts/colapso-cognitivo]]
 
 ## Open Questions
