@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/index.md",
+                "file": "raw/1. Projetos/Marketing e Vendas/EVD/Persona com ChatGPT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "Persona com ChatGPT"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/index.md",
+                "file": "raw/1. Projetos/Marketing e Vendas/EVD/Persona com ChatGPT.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -177,12 +177,12 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.7132754626224436,
+                  "scale": 0.25883865621816343,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de index"
+              "title": "Gráfico de Persona com ChatGPT"
             }
           },
           {
@@ -236,6 +236,9 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/1. Projetos/Marketing e Vendas/EVD/MasterClass Venda Raiz/Venda Raiz.md",
+    "raw/1. Projetos/Marketing e Vendas/BootCamp - Agencia Domínio Espartano/Guia prático do zero aos 15k.md",
+    "wiki/index.md",
     "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.md",
     "raw/transcricao/02 - Analisando a performance de Strider e captando leads de forma interativa.md",
     "wiki/concepts/agencia-spartana.md",
@@ -260,9 +263,6 @@
     "wiki/sources/agencia-spartana/portfolio-servicos-oticas-v2.md",
     "wiki/sources/agencia-spartana/portfolio-servicos-oticas.md",
     "wiki/sources/agencia-spartana/offer-oticas.md",
-    "wiki/entities/willian.md",
-    "wiki/entities/philip-kotler.md",
-    "wiki/entities/marcus-natsuke.md",
     "wiki/index.md.tmp.28652.1777418937968",
     "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.srt",
     "raw/transcricao",
