@@ -49,5 +49,5 @@ Framework de automação (Pareto ao Cubo):
 - [[wiki/sources/anotacoes/eficiencia-operacional|Eficiência Operacional]] — Revisar, automatizar, eliminar tarefas inúteis
 - [[wiki/sources/anotacoes/lei-de-pareto-cubado|Lei de Pareto ao Cubo]] — Framework de classificação para automação
 - [[wiki/sources/anotacoes/lei-de-pareto-ao-cubo-insights-essenciais|Lei de Pareto ao Cubo Insights]] — Uso estratégico de IA para automatização
-- [[wiki/sources/anotacoes/live-automacoes-make-paginas-captcha|Live - Automações com Make]] — Automatizar landing pages e captura de leads
+- [[wiki/sources/anotacoes/live-automacoes-make-paginas-captura|Live - Automações com Make]] — Automatizar landing pages e captura de leads
 - [[wiki/sources/agencia-spartana/portfolio-servicos-oticas|Portfolio Serviços Óticas — Spartana]] — WhatsApp automatizado como serviço (R$200-400/mês)
