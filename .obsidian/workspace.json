@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/concepts/agencia-spartana.md",
+                "file": "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "agencia-spartana"
+              "title": "01 - Você é a pessoa transformada ou em transformação"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "wiki/concepts/agencia-spartana.md",
+                "file": "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de agencia-spartana"
+              "title": "Gráfico de 01 - Você é a pessoa transformada ou em transformação"
             }
           },
           {
@@ -215,7 +215,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 690.5
+    "width": 645.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,8 +234,9 @@
       "obsidian-book-search-plugin:Create new book note": false
     }
   },
-  "active": "c7c1f5aa8144dba8",
+  "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "wiki/concepts/agencia-spartana.md",
     "raw/transcricao/02 - Analisando a performance de Strider e captando leads de forma interativa.md",
     "raw/transcricao/02 - Analisando a performance de Strider e captando leads de forma interativa.srt",
     "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.md",
@@ -262,7 +263,6 @@
     "wiki/entities/willian.md",
     "wiki/entities/philip-kotler.md",
     "wiki/entities/marcus-natsuke.md",
-    "wiki/entities/lucas-felix.md",
     "wiki/index.md.tmp.28652.1777418937968",
     "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.srt",
     "raw/transcricao",
