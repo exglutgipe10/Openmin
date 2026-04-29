@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "raw/1. Projetos/Marketing e Vendas/EVD/Persona com ChatGPT.md",
+                "file": "wiki/sources/anotacoes/importancia-conhecimento-pratico-negocios-growth-advisor.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Persona com ChatGPT"
+              "title": "importancia-conhecimento-pratico-negocios-growth-advisor"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "raw/1. Projetos/Marketing e Vendas/EVD/Persona com ChatGPT.md",
+                "file": "wiki/sources/anotacoes/importancia-conhecimento-pratico-negocios-growth-advisor.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -182,7 +182,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Gráfico de Persona com ChatGPT"
+              "title": "Gráfico de importancia-conhecimento-pratico-negocios-growth-advisor"
             }
           },
           {
@@ -236,6 +236,7 @@
   },
   "active": "efbee4f3d3d4edb7",
   "lastOpenFiles": [
+    "raw/1. Projetos/Marketing e Vendas/EVD/Persona com ChatGPT.md",
     "raw/1. Projetos/Marketing e Vendas/EVD/MasterClass Venda Raiz/Venda Raiz.md",
     "raw/1. Projetos/Marketing e Vendas/BootCamp - Agencia Domínio Espartano/Guia prático do zero aos 15k.md",
     "wiki/index.md",
@@ -262,7 +263,6 @@
     "wiki/sources/agents/sdr-outreach-templates.md",
     "wiki/sources/agencia-spartana/portfolio-servicos-oticas-v2.md",
     "wiki/sources/agencia-spartana/portfolio-servicos-oticas.md",
-    "wiki/sources/agencia-spartana/offer-oticas.md",
     "wiki/index.md.tmp.28652.1777418937968",
     "raw/transcricao/01 - Você é a pessoa transformada ou em transformação.srt",
     "raw/transcricao",
